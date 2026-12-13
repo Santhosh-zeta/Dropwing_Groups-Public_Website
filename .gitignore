@@ -22,4 +22,4 @@ dist-ssr
 *.sln
 *.sw?
 capture-screenshots.js
-config.bat
+.env
