@@ -24,4 +24,4 @@ dist-ssr
 capture-screenshots.js
 
 # Environment secrets
-config.bat
+.env
