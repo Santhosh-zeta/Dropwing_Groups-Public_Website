@@ -29,7 +29,7 @@ export function Header() {
     <header
       className={cn(
         "fixed inset-x-0 top-0 z-50 transition-[background,border,backdrop-filter] duration-500",
-        light ? "border-b border-ink/5 bg-paper/80 backdrop-blur-xl" : "border-b border-transparent bg-transparent",
+        light ? "border-b border-ink/5 bg-paper/90 backdrop-blur-xl" : "border-b border-transparent bg-transparent",
       )}
     >
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:rounded-full focus:bg-white focus:px-4 focus:py-2 focus:text-ink">
