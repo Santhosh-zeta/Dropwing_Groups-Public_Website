@@ -41,7 +41,7 @@ export function RiseText({ text, className, delay = 0 }: { text: string; classNa
   return (
     <span className={className} aria-label={text}>
       {words.map((w, i) => (
-        <span key={i} className="inline-block overflow-hidden pb-[0.12em] align-bottom" aria-hidden>
+        <span key={i} className="-mb-[0.14em] inline-block overflow-hidden pb-[0.2em] align-bottom" aria-hidden>
           <motion.span
             className="inline-block"
             initial={{ y: "110%" }}

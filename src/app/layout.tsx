@@ -12,6 +12,9 @@ import { JsonLd } from "@/components/JsonLd";
 import { organizationLd } from "@/lib/seo";
 import { WhatsAppIcon } from "@/components/ui";
 
+// Set NEXT_PUBLIC_PREVIEW=1 when building for preview.dropwinggroups.com so it never competes with the live site in search.
+const isPreview = process.env.NEXT_PUBLIC_PREVIEW === "1";
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: `${site.name} | Design, Software, AI & Marketing in Chennai`, template: `%s | ${site.name}` },
@@ -24,7 +27,9 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: site.name, description: site.description, images: ["/og.png"] },
   icons: { icon: [{ url: "/favicon.ico", sizes: "any" }, { url: "/icon-192.png", type: "image/png", sizes: "192x192" }], apple: "/apple-touch-icon.png" },
   manifest: "/site.webmanifest",
-  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
+  robots: isPreview
+    ? { index: false, follow: false }
+    : { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
   formatDetection: { telephone: false },
 };
 

@@ -30,7 +30,9 @@ export function Hero() {
       <motion.div aria-hidden style={{ x: gx, y: gy }} className="absolute right-[-15%] top-[5%] h-[70vmin] w-[70vmin] rounded-full bg-violet opacity-50 blur-[140px]" />
       <motion.div aria-hidden style={{ x: gx, y: gy }} className="absolute bottom-[-20%] left-[-10%] h-[50vmin] w-[50vmin] rounded-full bg-[#1d5bff] opacity-20 blur-[140px]" />
 
-      <div className="container-x relative grid min-h-[100svh] items-center gap-12 pb-28 pt-32 lg:grid-cols-[1.15fr_0.85fr] lg:pb-24">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src="/brand/emblem-white.webp" alt="" aria-hidden className="pointer-events-none absolute -right-[18%] top-28 w-[78vw] max-w-[520px] opacity-[0.07] lg:hidden" />
+      <div className="container-x relative grid min-h-[100svh] items-center gap-12 pb-28 pt-32 lg:grid-cols-[1.4fr_0.6fr] lg:pb-24">
         <div className="relative z-10">
           <motion.p
             className="eyebrow mb-8 text-white/60"
@@ -44,10 +46,10 @@ export function Hero() {
             </span>
             Taking on new projects · {site.city}, {site.country}
           </motion.p>
-          <h1 className="h-display text-[3.1rem] min-[400px]:text-[3.5rem] sm:text-7xl xl:text-[6.2rem]">
+          <h1 className="h-display text-[2.9rem] min-[400px]:text-[3.3rem] sm:text-[4.2rem] lg:text-[4.5rem] xl:text-[5.1rem]">
             <RiseText text="One group." className="block" />
             <RiseText text="Every capability" className="block" delay={0.15} />
-            <RiseText text="your business needs." className="serif-accent block text-violet-3" delay={0.3} />
+            <RiseText text="your business needs." className="serif-accent block text-[1.08em] leading-[1.05] text-violet-3" delay={0.3} />
           </h1>
           <motion.p
             className="mt-8 max-w-xl text-lg leading-relaxed text-white/70 sm:text-xl"
@@ -76,7 +78,7 @@ export function Hero() {
 
         {/* Emblem with orbiting companies */}
         <motion.div
-          className="relative mx-auto aspect-square w-[min(78vw,520px)] lg:w-full"
+          className="relative mx-auto hidden aspect-square w-full max-w-[460px] lg:block"
           initial={{ opacity: 0, scale: 0.92 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1.6, delay: 0.2, ease }}
