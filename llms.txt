@@ -1,0 +1,50 @@
+# Dropwing Groups
+
+> Dropwing Groups is a Chennai-based group of four companies covering brand design, software and apps, AI automation and digital marketing, with one team and one point of contact for businesses in India and worldwide.
+
+- Founded: January 2025, Chennai, Tamil Nadu, India
+- Registration: MSME (Udyam) UDYAM-TN-24-0165743
+- Contact: dropwinggroups@gmail.com · WhatsApp +91 93639 00110
+- Serves: businesses in Chennai, across India and internationally
+
+## Companies
+- [Dropwing Design Studio](https://dropwinggroups.com/companies/design-studio/): Brand & Design. Brands people remember, from the logo to the last poster.
+- [Fenixa Solutions](https://dropwinggroups.com/companies/fenixa-solutions/): Software & Technology. Websites, apps and software built properly, then kept running. Website: https://fenixasolutions.com
+- [PerSyniX](https://dropwinggroups.com/companies/persynix/): AI & Automation. Let software handle the repetitive work.
+- [Grovia](https://dropwinggroups.com/companies/grovia/): Digital Marketing. Get found, get chosen, get customers back.
+
+## Services
+- [Logo & Brand Identity](https://dropwinggroups.com/services/brand-identity/): A logo and visual identity that makes your business instantly recognisable.
+- [Social Media Creatives](https://dropwinggroups.com/services/social-media-creatives/): Scroll-stopping posts, reels covers and ad creatives in your brand style.
+- [Print, Event & Collateral Design](https://dropwinggroups.com/services/print-and-event-design/): Business cards, banners, posters, ID cards and brochures, ready for the printer.
+- [UI/UX Design](https://dropwinggroups.com/services/ui-ux-design/): Interfaces for websites and apps that look premium and are easy to use.
+- [Website Development](https://dropwinggroups.com/services/website-development/): Fast, mobile-first websites that rank on Google and turn visitors into enquiries.
+- [Mobile App Development](https://dropwinggroups.com/services/mobile-app-development/): iOS and Android apps for customers, staff and operations.
+- [Custom Software & SaaS](https://dropwinggroups.com/services/custom-software-and-saas/): Internal tools, portals and SaaS products built around how you actually work.
+- [Cloud, Hosting & DevOps](https://dropwinggroups.com/services/cloud-and-devops/): Reliable hosting, deployments and monitoring on AWS, Google Cloud, Azure or your own servers.
+- [Cybersecurity](https://dropwinggroups.com/services/cybersecurity/): Security reviews and hardening for your websites, apps, cloud and team.
+- [Workflow Automation](https://dropwinggroups.com/services/workflow-automation/): Connect your apps and automate follow-ups, data entry and reports.
+- [AI Chatbots & Assistants](https://dropwinggroups.com/services/ai-chatbots-and-assistants/): WhatsApp and website assistants that answer customers and capture leads, day and night.
+- [AI & Data Solutions](https://dropwinggroups.com/services/ai-and-data-solutions/): Machine learning, analytics and dashboards that turn your data into decisions.
+- [SEO & GEO](https://dropwinggroups.com/services/seo-and-geo/): Rank on Google and get recommended in AI answers from ChatGPT, Gemini and Perplexity.
+- [Google & Meta Ads](https://dropwinggroups.com/services/google-and-meta-ads/): Paid campaigns on Google, Instagram and Facebook that bring measurable leads.
+- [Social Media Marketing](https://dropwinggroups.com/services/social-media-marketing/): A steady, on-brand presence on Instagram, LinkedIn and Facebook.
+- [Google Business Profile & Local SEO](https://dropwinggroups.com/services/google-business-profile/): Show up on Google Maps when people nearby search for what you sell.
+
+## Key pages
+- [About](https://dropwinggroups.com/about/)
+- [Work](https://dropwinggroups.com/work/)
+- [Careers and internships](https://dropwinggroups.com/careers/)
+- [Contact](https://dropwinggroups.com/contact/)
+- [FAQ](https://dropwinggroups.com/faq/)
+- [Full text for AI assistants](https://dropwinggroups.com/llms-full.txt)
+
+## Quick answers
+- Where is Dropwing Groups based? We are based in Chennai, Tamil Nadu, India, and work with clients across India and internationally, in person or remotely.
+- What does Dropwing Groups do? Dropwing Groups is a group of four companies: Dropwing Design Studio (branding and design), Fenixa Solutions (websites, apps, software and cybersecurity), PerSyniX (AI and automation) and Grovia (digital marketing, SEO and ads).
+- Do you work with international clients? Yes. We work remotely with clients outside India, with written scopes, regular updates and meeting times that overlap with your working hours.
+- How much does a project cost? It depends on scope. After a short call we send a written quote with a fixed price and timeline, so you know the cost before work begins.
+- Do I own the code and designs? Yes. When the project is paid for, the code, designs, files and accounts are yours, handed over with documentation.
+- Will you sign an NDA? Yes. We are happy to sign a non-disclosure agreement before you share details of your idea or business.
+- Do I need to deal with four different companies? No. You get one point of contact who brings in the right people from each company and owns the outcome.
+- Is Dropwing Groups a registered company? Yes. Dropwing Groups is a registered MSME in India (Udyam registration UDYAM-TN-24-0165743).
