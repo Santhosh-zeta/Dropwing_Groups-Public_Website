@@ -1,0 +1,96 @@
+import Link from "next/link";
+import type { ReactNode } from "react";
+
+export function cn(...c: (string | false | null | undefined)[]) {
+  return c.filter(Boolean).join(" ");
+}
+
+export function ArrowRight({ className = "" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 20 20" fill="none" aria-hidden className={cn("h-4 w-4", className)}>
+      <path d="M4 10h11m0 0-4.5-4.5M15 10l-4.5 4.5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+export function ArrowUpRight({ className = "" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 20 20" fill="none" aria-hidden className={cn("h-4 w-4", className)}>
+      <path d="M6 14 14 6m0 0H7.5M14 6v6.5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+export function WhatsAppIcon({ className = "" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden className={cn("h-4 w-4", className)} fill="currentColor">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm5.8 14.05c-.24.68-1.42 1.3-1.95 1.34-.5.05-.97.23-3.27-.68-2.77-1.09-4.52-3.92-4.66-4.1-.13-.18-1.11-1.48-1.11-2.82 0-1.34.7-2 .95-2.28.25-.27.54-.34.72-.34h.52c.17 0 .4-.06.62.47.24.56.79 1.92.86 2.06.07.14.11.3.02.48-.09.18-.14.3-.27.46l-.41.48c-.14.14-.28.29-.12.57.16.27.72 1.19 1.55 1.93 1.07.95 1.97 1.24 2.25 1.38.27.14.44.12.6-.07.16-.18.7-.81.88-1.09.18-.27.37-.23.62-.14.25.09 1.6.75 1.87.89.27.14.46.2.52.32.07.11.07.66-.17 1.33Z" />
+    </svg>
+  );
+}
+
+type BtnProps = {
+  href: string;
+  children: ReactNode;
+  variant?: "primary" | "light" | "dark" | "ghost" | "ghost-dark";
+  className?: string;
+  external?: boolean;
+};
+
+export function Button({ href, children, variant = "primary", className, external }: BtnProps) {
+  const base =
+    "group relative inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-[0.95rem] font-medium transition-all duration-300 will-change-transform active:scale-[0.98]";
+  const styles = {
+    primary: "bg-violet text-white shadow-[0_10px_30px_-10px_rgba(91,43,214,0.8)] hover:bg-violet-2 hover:shadow-[0_16px_40px_-12px_rgba(91,43,214,0.9)]",
+    light: "bg-white text-ink hover:bg-paper-2",
+    dark: "bg-ink text-white hover:bg-ink-3",
+    ghost: "border border-white/20 text-white hover:border-white/50 hover:bg-white/5",
+    "ghost-dark": "border border-ink/15 text-ink hover:border-ink/40 hover:bg-ink/[0.03]",
+  }[variant];
+  const inner = (
+    <>
+      {children}
+    </>
+  );
+  if (external) {
+    return (
+      <a href={href} target="_blank" rel="noopener noreferrer" className={cn(base, styles, className)}>
+        {inner}
+      </a>
+    );
+  }
+  return (
+    <Link href={href} className={cn(base, styles, className)}>
+      {inner}
+    </Link>
+  );
+}
+
+export function SectionHeading({
+  eyebrow,
+  title,
+  lead,
+  dark,
+  align = "left",
+  className,
+}: {
+  eyebrow?: string;
+  title: ReactNode;
+  lead?: ReactNode;
+  dark?: boolean;
+  align?: "left" | "center";
+  className?: string;
+}) {
+  return (
+    <div className={cn(align === "center" && "mx-auto text-center", "max-w-3xl", className)}>
+      {eyebrow && (
+        <p className={cn("eyebrow mb-5", dark ? "text-violet-3" : "text-violet")}>
+          <span className={cn("h-px w-6", dark ? "bg-violet-3" : "bg-violet")} />
+          {eyebrow}
+        </p>
+      )}
+      <h2 className={cn("h-display text-[2.3rem] sm:text-5xl md:text-[3.4rem]", dark ? "text-white" : "text-ink")}>{title}</h2>
+      {lead && <p className={cn("mt-6 text-lg leading-relaxed", dark ? "text-muted-dark" : "text-muted", align === "center" && "mx-auto max-w-2xl")}>{lead}</p>}
+    </div>
+  );
+}

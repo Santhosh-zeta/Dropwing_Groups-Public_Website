@@ -1,0 +1,75 @@
+import Link from "next/link";
+import { companies, site, services, waLink } from "@/content/site";
+import { Logo } from "./Logo";
+import { ArrowUpRight } from "./ui";
+
+export function Footer() {
+  const year = new Date().getFullYear();
+  return (
+    <footer className="relative overflow-hidden bg-ink text-white">
+      <div className="container-x relative pt-20 pb-10">
+        <div className="grid gap-12 lg:grid-cols-[1.3fr_1fr_1fr_1fr]">
+          <div>
+            <Logo />
+            <p className="mt-6 max-w-sm leading-relaxed text-muted-dark">
+              Four companies, one team: brand design, software, AI automation and digital marketing for businesses in Chennai and around the world.
+            </p>
+            <div className="mt-8 space-y-2 text-[0.95rem]">
+              <a className="link-underline block w-fit text-white" href={`mailto:${site.email}`}>{site.email}</a>
+              <a className="link-underline block w-fit text-white" href={waLink()} target="_blank" rel="noopener noreferrer">WhatsApp {site.whatsappDisplay}</a>
+              <p className="text-muted-dark">{site.city}, {site.region}, {site.country}</p>
+            </div>
+          </div>
+          <FooterCol title="Companies" links={companies.map((c) => ({ href: `/companies/${c.slug}/`, label: c.name }))} />
+          <FooterCol title="Popular services" links={services.filter((_, i) => [0, 4, 5, 9, 10, 12].includes(i)).map((s) => ({ href: `/services/${s.slug}/`, label: s.name }))} />
+          <FooterCol
+            title="Group"
+            links={[
+              { href: "/about/", label: "About us" },
+              { href: "/work/", label: "Our work" },
+              { href: "/careers/", label: "Careers & internships" },
+              { href: "/contact/", label: "Contact" },
+              { href: "/faq/", label: "FAQ" },
+            ]}
+          />
+        </div>
+
+        <div aria-hidden className="pointer-events-none mt-20 select-none font-display text-[15.5vw] font-semibold leading-none tracking-[0.04em] text-white/[0.04] lg:text-[11.5rem]">
+          DROPWING
+        </div>
+
+        <div className="mt-6 flex flex-col gap-6 border-t border-white/10 pt-8 text-sm text-muted-dark md:flex-row md:items-center md:justify-between">
+          <p>
+            © {year} {site.name}. Registered MSME, {site.udyam}. Est. {site.founded}, {site.city}.
+          </p>
+          <div className="flex flex-wrap items-center gap-5">
+            {Object.entries(site.social).map(([k, v]) => (
+              <a key={k} href={v} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 capitalize hover:text-white">
+                {k} <ArrowUpRight className="h-3.5 w-3.5" />
+              </a>
+            ))}
+            <Link href="/privacy/" className="hover:text-white">Privacy</Link>
+            <Link href="/terms/" className="hover:text-white">Terms</Link>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
+
+function FooterCol({ title, links }: { title: string; links: { href: string; label: string }[] }) {
+  return (
+    <div>
+      <p className="eyebrow text-white/40">{title}</p>
+      <ul className="mt-5 space-y-3">
+        {links.map((l) => (
+          <li key={l.href}>
+            <Link href={l.href} className="link-underline text-[0.95rem] text-white/80 hover:text-white">
+              {l.label}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
