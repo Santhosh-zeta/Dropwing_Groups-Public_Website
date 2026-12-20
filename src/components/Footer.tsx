@@ -26,6 +26,7 @@ export function Footer() {
             title="Group"
             links={[
               { href: "/about/", label: "About us" },
+              { href: "/industries/", label: "Industries" },
               { href: "/work/", label: "Our work" },
               { href: "/careers/", label: "Careers & internships" },
               { href: "/contact/", label: "Contact" },

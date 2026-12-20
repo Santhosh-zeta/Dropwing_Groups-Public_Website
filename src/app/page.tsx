@@ -8,7 +8,7 @@ import { Faq } from "@/components/Faq";
 import { CtaBand } from "@/components/CtaBand";
 import { Reveal, Counter, Spotlight } from "@/components/motion";
 import { SectionHeading, ArrowRight, ArrowUpRight } from "@/components/ui";
-import { audiences, companies, faqs, principles, services, site, work } from "@/content/site";
+import { audiences, companies, faqs, industries, principles, services, site, work } from "@/content/site";
 
 export default function Home() {
   return (
@@ -87,6 +87,29 @@ export default function Home() {
                   ))}
                 </ul>
               </Spotlight>
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
+      {/* Industries */}
+      <section className="container-x pb-24 sm:pb-32">
+        <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+          <SectionHeading eyebrow="Industries" title={<>Who we <span className="serif-accent text-violet">build for.</span></>} />
+          <Link href="/industries/" className="group inline-flex shrink-0 items-center gap-2 font-medium">
+            All industries <ArrowRight className="transition-transform group-hover:translate-x-1" />
+          </Link>
+        </div>
+        <div className="mt-12 grid grid-cols-1 gap-px overflow-hidden rounded-[1.75rem] border border-ink/10 bg-ink/10 sm:grid-cols-2 lg:grid-cols-3">
+          {industries.map((ind, i) => (
+            <Reveal key={ind.slug} delay={(i % 3) * 0.05} className="bg-paper">
+              <Link href={`/industries/#${ind.slug}`} className="group flex h-full flex-col p-7 transition-colors duration-500 hover:bg-white sm:p-8">
+                <span className="flex items-center justify-between">
+                  <span className="text-xl font-semibold tracking-tight">{ind.name}</span>
+                  <ArrowUpRight className="text-ink/30 transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-violet" />
+                </span>
+                <span className="mt-3 text-[0.95rem] leading-relaxed text-muted">{ind.solution}</span>
+              </Link>
             </Reveal>
           ))}
         </div>

@@ -480,9 +480,55 @@ export const faqs = [
   { q: "Is Dropwing Groups a registered company?", a: `Yes. Dropwing Groups is a registered MSME in India (Udyam registration ${"UDYAM-TN-24-0165743"}).` },
 ];
 
+export const industries = [
+  {
+    slug: "restaurants-and-food",
+    name: "Restaurants & food brands",
+    problem: "Customers find you on Google Maps and Instagram first, then expect to order in a few taps.",
+    solution: "Menu and brand design, an ordering website or app, Google Business Profile, and Instagram that fills tables.",
+    services: ["brand-identity", "mobile-app-development", "google-business-profile", "social-media-marketing"],
+  },
+  {
+    slug: "retail-and-shops",
+    name: "Retail shops & showrooms",
+    problem: "Walk-ins depend on being found nearby, and repeat customers want to buy without visiting.",
+    solution: "Shop boards and print, an online store, local SEO and WhatsApp-based ordering and follow-ups.",
+    services: ["print-and-event-design", "website-development", "google-business-profile", "ai-chatbots-and-assistants"],
+  },
+  {
+    slug: "clinics-and-healthcare",
+    name: "Clinics & healthcare",
+    problem: "Patients search, compare reviews and want to book without calling during busy hours.",
+    solution: "A trustworthy website with appointment requests, a booking assistant, local SEO and careful data security.",
+    services: ["website-development", "ai-chatbots-and-assistants", "google-business-profile", "cybersecurity"],
+  },
+  {
+    slug: "schools-colleges-and-events",
+    name: "Schools, colleges & events",
+    problem: "Admissions and events need a strong identity, a clear website and lots of creatives, fast.",
+    solution: "Event identities, posters, ID cards and social campaigns, plus websites and registration systems.",
+    services: ["print-and-event-design", "social-media-creatives", "website-development", "workflow-automation"],
+  },
+  {
+    slug: "logistics-and-operations",
+    name: "Logistics & operations",
+    problem: "Bookings, tracking, billing and staff updates live in spreadsheets and phone calls.",
+    solution: "Custom portals and internal tools, automated updates to customers, dashboards and secure cloud hosting.",
+    services: ["custom-software-and-saas", "workflow-automation", "ai-and-data-solutions", "cloud-and-devops"],
+  },
+  {
+    slug: "startups-and-saas",
+    name: "Startups & SaaS",
+    problem: "You need a product, a brand and first customers, with a small budget and no time to manage five vendors.",
+    solution: "MVP design and build, AI features, launch branding and growth marketing from one accountable team.",
+    services: ["ui-ux-design", "custom-software-and-saas", "ai-and-data-solutions", "seo-and-geo"],
+  },
+];
+
 export const nav = [
   { href: "/companies/", label: "Companies" },
   { href: "/services/", label: "Services" },
+  { href: "/industries/", label: "Industries" },
   { href: "/work/", label: "Work" },
   { href: "/about/", label: "About" },
   { href: "/careers/", label: "Careers" },

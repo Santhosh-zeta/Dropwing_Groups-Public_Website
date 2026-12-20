@@ -1,4 +1,4 @@
-import { companies, faqs, services, site } from "@/content/site";
+import { companies, faqs, industries, services, site } from "@/content/site";
 
 export const dynamic = "force-static";
 
@@ -18,6 +18,9 @@ export function GET() {
     "",
     "## Services",
     ...services.map((s) => `- [${s.name}](${site.url}/services/${s.slug}/): ${s.summary}`),
+    "",
+    "## Industries",
+    ...industries.map((i) => `- ${i.name}: ${i.solution}`),
     "",
     "## Key pages",
     `- [About](${site.url}/about/)`,

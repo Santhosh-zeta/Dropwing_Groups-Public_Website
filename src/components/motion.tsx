@@ -83,14 +83,24 @@ export function Magnetic({ children, strength = 0.3 }: { children: ReactNode; st
 }
 
 export function Counter({ to, suffix = "", className }: { to: number; suffix?: string; className?: string }) {
+  // Server HTML carries the real number (for search engines and no-JS visitors);
+  // in the browser it counts up from zero when it scrolls into view.
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true });
-  const [v, setV] = useState(0);
+  const [v, setV] = useState(to);
+  const [armed, setArmed] = useState(false);
   useEffect(() => {
-    if (!inView) return;
+    const r = ref.current?.getBoundingClientRect();
+    if (r && r.top > window.innerHeight) {
+      setV(0);
+      setArmed(true);
+    }
+  }, []);
+  useEffect(() => {
+    if (!inView || !armed) return;
     const c = animate(0, to, { duration: 1.6, ease, onUpdate: (n) => setV(Math.round(n)) });
     return () => c.stop();
-  }, [inView, to]);
+  }, [inView, armed, to]);
   return (
     <span ref={ref} className={className}>
       {v}

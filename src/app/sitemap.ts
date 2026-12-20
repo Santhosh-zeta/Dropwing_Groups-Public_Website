@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["/", 1],
     ["/companies/", 0.9],
     ["/services/", 0.9],
+    ["/industries/", 0.8],
     ["/work/", 0.7],
     ["/about/", 0.7],
     ["/careers/", 0.6],
