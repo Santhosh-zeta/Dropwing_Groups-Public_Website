@@ -54,5 +54,6 @@ ErrorDocument 404 /404.html
   AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml application/javascript application/json image/svg+xml
 </IfModule>
 
-# Hide any Git metadata
-RedirectMatch 404 /\.git
+<IfModule mod_headers.c>
+  Header always set X-Robots-Tag "noindex, nofollow"
+</IfModule>
