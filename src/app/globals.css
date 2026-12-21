@@ -223,7 +223,8 @@
 .intro span { display:block; margin-top: 18px; font-family: var(--font-display); letter-spacing: 0.4em; color: rgb(255 255 255 / 0.7); font-size: 12px; opacity: 0; animation: intro-in 0.8s ease 0.35s forwards; text-align:center; }
 html.seen .intro { display: none; }
 /* Review mode (?qa): show every section at once, without entrance animations */
-html.qa main *:not(canvas) { opacity: 1 !important; filter: none !important; }
+html.qa main [style*="opacity"] { opacity: 1 !important; }
+html.qa main [style*="blur"] { filter: none !important; }
 html.qa [style*="translate"], html.qa [style*="scale"] { transform: none !important; }
 @keyframes intro-in { from { opacity: 0; transform: translateY(10px) scale(0.96); } to { opacity: 1; transform: none; } }
 @keyframes intro-out { to { transform: translateY(-100%); visibility: hidden; } }
