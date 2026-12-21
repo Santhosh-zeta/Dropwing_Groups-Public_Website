@@ -46,7 +46,7 @@ export function Hero() {
                     </span>
                     <span>
                       <span className="block font-medium leading-tight">{c.name}</span>
-                      <span className="block font-mono text-[10px] uppercase tracking-[0.14em] text-white/45">{c.discipline}</span>
+                      <span className="block font-mono text-[11px] uppercase tracking-[0.14em] text-white/45">{c.discipline}</span>
                     </span>
                   </Link>
                 </motion.div>
@@ -62,11 +62,11 @@ export function Hero() {
               </span>
               Taking on new projects · {site.city}, {site.country}
             </motion.p>
-            <h1 className="h-display text-[3.1rem] min-[400px]:text-[3.6rem] sm:text-[5rem] lg:text-[4.6rem] xl:text-[5.4rem]">
+            <h1 className="h-display text-display lg:text-[clamp(4rem,1.2rem+3.9vw,5.6rem)]">
               <RiseText text="One group." className="block" delay={1.25} />
               <RiseText text="Every capability." className="serif-accent text-gradient block pr-[0.06em] sm:whitespace-nowrap text-[1.06em] leading-[1]" delay={1.4} />
             </h1>
-            <motion.p className="mt-7 max-w-xl text-base leading-relaxed text-white/65 sm:text-lg" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1, delay: 1.7, ease }}>
+            <motion.p className="mt-7 max-w-xl text-lead text-white/65" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1, delay: 1.7, ease }}>
               Brand design, websites and apps, AI automation and digital marketing. Four specialist companies, one team, one point of contact.
             </motion.p>
             <motion.div className="mt-9 flex flex-wrap justify-center gap-3 lg:justify-start" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1, delay: 1.85, ease }}>

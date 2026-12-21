@@ -43,7 +43,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
 
       <section className="container-x grid gap-12 py-20 sm:py-28 lg:grid-cols-[1.1fr_0.9fr]">
         <Reveal>
-          <p className="text-[1.7rem] font-medium leading-snug tracking-tight sm:text-4xl">{c.pitch}</p>
+          <p className="text-[clamp(1.5rem,1.15rem+1.3vw,2.25rem)] font-medium leading-[1.25] tracking-[-0.03em]">{c.pitch}</p>
           <p className="mt-8 flex items-start gap-3 text-lg text-muted">
             <span className="mt-2.5 h-2 w-2 shrink-0 rotate-45" style={{ background: c.accent }} />
             {c.promise}
@@ -67,7 +67,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
                 <Link href={`/services/${s.slug}/`} className="group block h-full">
                   <Spotlight className="h-full card-light lift rounded-[1.5rem] p-8" color={`${c.accent}22`}>
                     <div className="flex items-start justify-between gap-6">
-                      <div className="flex items-center gap-4"><span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl text-white" style={{ background: c.accent }}><Icon name={s.slug} /></span><h3 className="text-2xl font-medium tracking-[-0.03em]">{s.name}</h3></div>
+                      <div className="flex items-center gap-4"><span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl text-white" style={{ background: c.accent }}><Icon name={s.slug} /></span><h3 className="text-h3 font-medium tracking-[-0.03em]">{s.name}</h3></div>
                       <ArrowUpRight className="h-5 w-5 shrink-0 text-ink/40 transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-ink" />
                     </div>
                     <p className="mt-3 leading-relaxed text-muted">{s.summary}</p>

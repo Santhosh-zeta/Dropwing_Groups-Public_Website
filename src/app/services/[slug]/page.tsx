@@ -44,7 +44,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
       <section className="container-x grid gap-14 py-20 sm:py-28 lg:grid-cols-[1.1fr_0.9fr]">
         <Reveal>
-          <p className="text-[1.6rem] font-medium leading-snug tracking-tight sm:text-[2.1rem]">{s.intro}</p>
+          <p className="text-[clamp(1.5rem,1.15rem+1.3vw,2.25rem)] font-medium leading-[1.25] tracking-[-0.03em]">{s.intro}</p>
           <div className="mt-12">
             <p className="eyebrow text-violet"><span className="h-px w-6 bg-violet" />Ideal for</p>
             <ul className="mt-5 flex flex-wrap gap-2">

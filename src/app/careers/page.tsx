@@ -50,7 +50,7 @@ export default function CareersPage() {
             <Reveal key={t.title} delay={(i % 2) * 0.06} className="card-light lift group relative overflow-hidden rounded-[1.5rem] p-8">
               <span aria-hidden className="absolute inset-x-0 top-0 h-[3px]" style={{ background: companies.find((c) => c.name === t.company)?.accent }} />
               <p className="inline-flex items-center gap-2 text-sm text-muted"><span className="h-2 w-2 rounded-full" style={{ background: companies.find((c) => c.name === t.company)?.accent }} />{t.company}</p>
-              <h3 className="mt-3 text-2xl font-medium tracking-[-0.03em]">{t.title}</h3>
+              <h3 className="mt-3 text-h3 font-medium tracking-[-0.03em]">{t.title}</h3>
               <p className="mt-3 text-muted">{t.text}</p>
             </Reveal>
           ))}
@@ -82,8 +82,8 @@ export default function CareersPage() {
           <Aurora />
           <div className="relative">
             <p className="eyebrow text-violet-3">Internships</p>
-            <h2 className="h-display mt-6 text-[2.8rem] sm:text-7xl">Ready to start? <span className="serif-accent text-gradient block pr-[0.06em]">Apply today.</span></h2>
-            <p className="mx-auto mt-6 max-w-md text-lg text-white/65">Send your name, skills and a portfolio or GitHub link. A real person reads every application.</p>
+            <h2 className="h-display mt-6 text-h1">Ready to start? <span className="serif-accent text-gradient block pr-[0.06em]">Apply today.</span></h2>
+            <p className="mx-auto mt-6 max-w-md text-lead text-white/65">Send your name, skills and a portfolio or GitHub link. A real person reads every application.</p>
             <div className="mt-10 flex flex-wrap justify-center gap-3">
               <Button href={waLink("Hi Dropwing Groups, I'd like to apply for an internship.")} external><WhatsAppIcon className="h-5 w-5" /> Apply on WhatsApp</Button>
               <Button href={`mailto:${site.email}?subject=${encodeURIComponent("Internship application")}`} external variant="ghost">Apply by email <ArrowRight /></Button>

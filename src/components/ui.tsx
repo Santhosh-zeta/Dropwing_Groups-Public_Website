@@ -126,8 +126,8 @@ export function SectionHeading({
           {eyebrow}
         </p>
       )}
-      <BlurIn className={cn("h-display text-[2.6rem] sm:text-6xl md:text-[4.2rem]", dark ? "text-white" : "text-ink")}>{title}</BlurIn>
-      {lead && <p className={cn("mt-6 text-lg leading-relaxed", dark ? "text-muted-dark" : "text-muted", align === "center" && "mx-auto max-w-2xl")}>{lead}</p>}
+      <BlurIn className={cn("h-display text-h2", dark ? "text-white" : "text-ink")}>{title}</BlurIn>
+      {lead && <p className={cn("mt-6 max-w-2xl text-lead", dark ? "text-muted-dark" : "text-muted", align === "center" && "mx-auto max-w-2xl")}>{lead}</p>}
     </div>
   );
 }

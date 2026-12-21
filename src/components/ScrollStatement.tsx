@@ -10,7 +10,7 @@ export function ScrollStatement({ text, accent }: { text: string; accent: string
   const acc = accent.split(" ");
   const total = words.length + acc.length;
   return (
-    <p ref={ref} className="max-w-[18ch] text-[2.3rem] font-medium leading-[1.08] tracking-[-0.04em] sm:max-w-[20ch] sm:text-6xl lg:text-[5.2rem]">
+    <p ref={ref} className="max-w-[20ch] text-[clamp(2.1rem,1.1rem+4.1vw,5rem)] font-medium leading-[1.08] tracking-[-0.04em]">
       {words.map((w, i) => (
         <Word key={i} p={scrollYProgress} range={[i / total, (i + 1) / total]}>
           {w}

@@ -31,7 +31,7 @@ function WebVisual() {
         {["#ff5f57", "#febc2e", "#28c840"].map((c) => (
           <span key={c} className="h-2 w-2 rounded-full" style={{ background: c }} />
         ))}
-        <span className="ml-3 h-4 flex-1 rounded bg-white/5 px-2 text-[9px] leading-4 text-white/40">yourbusiness.com</span>
+        <span className="ml-3 h-4 flex-1 rounded bg-white/5 px-2 text-[10px] leading-4 text-white/40">yourbusiness.com</span>
       </div>
       <div className="space-y-2.5 p-4">
         <motion.div className="h-3 rounded bg-white/80" initial={{ width: "0%" }} whileInView={{ width: "70%" }} viewport={{ once: true }} transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }} />
@@ -57,7 +57,7 @@ function AppVisual() {
     <div className="relative mx-auto h-full w-[150px] rounded-[1.6rem] border-[5px] border-ink bg-ink shadow-xl">
       <div className="absolute left-1/2 top-1.5 h-3 w-12 -translate-x-1/2 rounded-full bg-black" />
       <div className="h-full overflow-hidden rounded-[1.2rem] bg-gradient-to-b from-violet to-[#1d5bff] p-3 pt-7">
-        <motion.div className="rounded-xl bg-white/95 p-2 text-[9px] text-ink shadow" animate={{ y: [-40, 0, 0, -40], opacity: [0, 1, 1, 0] }} transition={{ duration: 4, times: [0, 0.15, 0.85, 1], ...loop }}>
+        <motion.div className="rounded-xl bg-white/95 p-2 text-[10px] text-ink shadow" animate={{ y: [-40, 0, 0, -40], opacity: [0, 1, 1, 0] }} transition={{ duration: 4, times: [0, 0.15, 0.85, 1], ...loop }}>
           <b>Order confirmed</b>
           <br />
           Arriving in 25 min
@@ -106,7 +106,7 @@ function FlowVisual() {
     <div className="flex h-full items-center justify-between gap-1">
       {nodes.map((n, i) => (
         <div key={n} className="flex flex-1 items-center">
-          <span className="whitespace-nowrap rounded-lg border border-ink/10 bg-white px-2 py-1.5 text-[10px] font-medium shadow-sm sm:text-[11px]">{n}</span>
+          <span className="whitespace-nowrap rounded-lg border border-ink/10 bg-white px-2 py-1.5 text-[11px] font-medium shadow-sm sm:text-[11px]">{n}</span>
           {i < nodes.length - 1 && (
             <span className="relative mx-1 h-px flex-1 overflow-hidden bg-ink/15">
               <motion.span className="absolute inset-y-0 w-4 bg-violet" animate={{ x: ["-100%", "400%"] }} transition={{ duration: 1.4, delay: i * 0.3, ...loop, ease: "linear" }} />
@@ -176,7 +176,7 @@ export function ServiceBento() {
                   </span>
                 </div>
                 <div className={cn("my-8 h-40 sm:h-44", t.span.includes("12") && "h-16 sm:h-16")}>{t.visual}</div>
-                <h3 className="mt-auto text-2xl font-medium tracking-[-0.03em] sm:text-[1.7rem]">{t.title}</h3>
+                <h3 className="mt-auto text-h3 font-medium tracking-[-0.03em] sm:text-[1.7rem]">{t.title}</h3>
                 <p className={cn("mt-2 max-w-sm", t.dark ? "text-white/60" : "text-muted")}>{t.text}</p>
               </Spotlight>
             </Link>

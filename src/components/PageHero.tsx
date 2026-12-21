@@ -40,7 +40,7 @@ export function PageHero({
           </ol>
         </nav>
         <p className="eyebrow mb-7 text-violet-3"><span className="h-px w-6 bg-violet-3" />{eyebrow}</p>
-        <h1 className="h-display max-w-5xl text-[2.9rem] sm:text-7xl lg:text-[6.2rem]">
+        <h1 className="h-display max-w-5xl text-h1">
           <RiseText text={title} />
           {accent && (
             <>
@@ -49,7 +49,7 @@ export function PageHero({
             </>
           )}
         </h1>
-        {lead && <div className="mt-9 max-w-2xl text-lg leading-relaxed text-white/65 sm:text-xl">{lead}</div>}
+        {lead && <div className="mt-8 max-w-2xl text-lead text-white/65">{lead}</div>}
         {children}
       </div>
       <JsonLd

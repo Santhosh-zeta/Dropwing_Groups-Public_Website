@@ -135,7 +135,7 @@ export default function Home() {
                     <span className="grid h-12 w-12 place-items-center rounded-2xl bg-ink text-white transition-colors duration-500 group-hover:bg-violet"><Icon name={principleIcons[i]} /></span>
                     <span className="font-mono text-xs text-ink/30">0{i + 1}</span>
                   </div>
-                  <h3 className="mt-10 text-2xl font-medium tracking-[-0.03em]">{p.title}</h3>
+                  <h3 className="mt-10 text-h3 font-medium tracking-[-0.03em]">{p.title}</h3>
                   <p className="mt-3 leading-relaxed text-muted">{p.text}</p>
                 </Spotlight>
               </Reveal>

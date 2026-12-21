@@ -19,11 +19,11 @@ export function CtaBand({ title = "Let's build", accent = "something great." }: 
         <div aria-hidden className="grid-lines absolute inset-0 opacity-50 [mask-image:radial-gradient(ellipse_at_center,black,transparent_70%)]" />
         <div className="relative flex flex-col items-center text-center">
           <p className="eyebrow text-violet-3">Start a project</p>
-          <h2 className="h-display mt-6 text-[3rem] sm:text-7xl lg:text-[7.5rem]">
+          <h2 className="h-display mt-6 text-[clamp(3rem,1.6rem+6vw,7.5rem)] leading-[0.95]">
             {title}
             <span className="serif-accent text-gradient block pr-[0.06em] leading-[1.02]">{accent}</span>
           </h2>
-          <p className="mt-7 max-w-lg text-lg text-white/65">A short call or a WhatsApp message is all it takes. You get a written plan and a fixed quote, with no obligation.</p>
+          <p className="mt-7 max-w-lg text-lead text-white/65">A short call or a WhatsApp message is all it takes. You get a written plan and a fixed quote, with no obligation.</p>
           <div className="mt-12 flex flex-col items-center gap-6 sm:flex-row">
             <Magnetic strength={0.4}>
               <Link href="/contact/" className="group relative grid h-40 w-40 place-items-center rounded-full bg-white text-ink transition-colors duration-500 hover:bg-violet hover:text-white sm:h-44 sm:w-44">

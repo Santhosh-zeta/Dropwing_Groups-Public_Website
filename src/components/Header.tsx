@@ -56,7 +56,7 @@ export function Header() {
               const mega = n.href === "/services/" || n.href === "/companies/";
               return (
                 <div key={n.href} className="relative" onMouseEnter={() => setMenu(mega ? n.href : null)} onFocus={() => setMenu(mega ? n.href : null)}>
-                  <Link href={n.href} aria-haspopup={mega || undefined} aria-expanded={mega ? menu === n.href : undefined} className={cn("relative flex items-center gap-1 rounded-full px-4 py-2 text-[0.9rem] transition-colors", active ? "text-white" : "text-white/60 hover:text-white")}>
+                  <Link href={n.href} aria-haspopup={mega || undefined} aria-expanded={mega ? menu === n.href : undefined} className={cn("relative flex items-center gap-1 rounded-full px-4 py-2 text-[0.95rem] transition-colors", active ? "text-white" : "text-white/60 hover:text-white")}>
                     {active && <motion.span layoutId="nav-pill" className="absolute inset-0 rounded-full bg-white/10" transition={{ type: "spring", stiffness: 400, damping: 35 }} />}
                     <span className="relative">{n.label}</span>
                     {mega && <svg viewBox="0 0 12 12" aria-hidden className={cn("relative h-2.5 w-2.5 transition-transform duration-300", menu === n.href && "rotate-180")}><path d="m3 4.5 3 3 3-3" stroke="currentColor" strokeWidth="1.4" fill="none" strokeLinecap="round" /></svg>}
@@ -79,7 +79,7 @@ export function Header() {
                       <div className="grid grid-cols-4 gap-2">
                         {companies.map((c) => (
                           <div key={c.slug} className="rounded-2xl bg-white/[0.03] p-4">
-                            <p className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.16em] text-white/45"><span className="h-1.5 w-1.5 rounded-full" style={{ background: c.accent }} />{c.discipline}</p>
+                            <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-white/45"><span className="h-1.5 w-1.5 rounded-full" style={{ background: c.accent }} />{c.discipline}</p>
                             <ul className="mt-3 space-y-0.5">
                               {servicesFor(c.slug).map((s) => (
                                 <li key={s.slug}>
@@ -98,7 +98,7 @@ export function Header() {
                         {companies.map((c) => (
                           <Link key={c.slug} href={`/companies/${c.slug}/`} className="group/m relative overflow-hidden rounded-2xl bg-white/[0.03] p-5 transition-colors hover:bg-white/[0.07]">
                             <span aria-hidden className="absolute -right-10 -top-10 h-28 w-28 rounded-full opacity-30 blur-2xl transition-opacity group-hover/m:opacity-60" style={{ background: c.accent }} />
-                            <span className="relative block font-mono text-[10px] uppercase tracking-[0.16em] text-white/45">{c.discipline}</span>
+                            <span className="relative block font-mono text-[11px] uppercase tracking-[0.16em] text-white/45">{c.discipline}</span>
                             <span className="relative mt-6 block text-lg font-medium tracking-[-0.02em] text-white">{c.name}</span>
                             <span className="relative mt-1.5 block text-sm leading-snug text-white/55">{c.oneLiner}</span>
                             <span className="relative mt-5 inline-flex items-center gap-1.5 text-sm text-white/70 group-hover/m:text-white">Explore <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover/m:translate-x-1" /></span>

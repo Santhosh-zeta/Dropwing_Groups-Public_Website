@@ -84,7 +84,7 @@ export default function AboutPage() {
           {principles.map((p, i) => (
             <div key={p.title} className="card-light lift rounded-[1.5rem] p-7">
               <span className="grid h-11 w-11 place-items-center rounded-2xl bg-violet-soft text-violet"><Icon name={principleIcons[i]} /></span>
-              <h3 className="mt-6 text-xl font-medium tracking-[-0.03em]">{p.title}</h3>
+              <h3 className="mt-6 text-h3 font-medium tracking-[-0.03em]">{p.title}</h3>
               <p className="mt-2 text-muted">{p.text}</p>
             </div>
           ))}
