@@ -110,10 +110,10 @@
     @apply rounded-[1.75rem] border border-ink/[0.07] bg-white shadow-[0_1px_0_rgba(255,255,255,0.8)_inset,0_24px_60px_-36px_rgba(7,7,10,0.25)];
   }
   .grid-lines {
-    background-image:
-      linear-gradient(to right, rgb(255 255 255 / 0.05) 1px, transparent 1px),
-      linear-gradient(to bottom, rgb(255 255 255 / 0.05) 1px, transparent 1px);
-    background-size: 64px 64px;
+    /* fine dot field: quieter and more refined than drawn lines */
+    background-image: radial-gradient(rgb(255 255 255 / 0.11) 1px, transparent 1.4px);
+    background-size: 26px 26px;
+    opacity: 0.55;
   }
   .grid-lines-light {
     background-image:
