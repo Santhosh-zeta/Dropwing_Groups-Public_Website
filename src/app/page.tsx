@@ -8,6 +8,7 @@ import { NeedsBuilder } from "@/components/NeedsBuilder";
 import { ProcessSteps } from "@/components/ProcessSteps";
 import { Faq } from "@/components/Faq";
 import { CtaBand } from "@/components/CtaBand";
+import { ToolStack } from "@/components/ToolStack";
 import { Aurora } from "@/components/Wings";
 import { Reveal, Counter, Spotlight } from "@/components/motion";
 import { SectionHeading, ArrowRight, ArrowUpRight, Icon, principleIcons } from "@/components/ui";
@@ -121,6 +122,17 @@ export default function Home() {
             </Reveal>
           ))}
         </ul>
+      </section>
+
+      {/* Tools */}
+      <section className="noise relative overflow-hidden rounded-[2rem] bg-ink py-24 text-white sm:mx-4 sm:rounded-[3rem] sm:py-32">
+        <div aria-hidden className="grid-lines absolute inset-0 [mask-image:radial-gradient(ellipse_at_top,black,transparent_70%)]" />
+        <div className="container-x relative">
+          <SectionHeading dark eyebrow="What we build with" title={<>Modern tools, <span className="serif-accent text-violet-3">used well.</span></>} lead="Each company works with the tools that fit its craft, from Figma and Next.js to PyTorch and Google Ads." />
+          <div className="mt-14">
+            <ToolStack />
+          </div>
+        </div>
       </section>
 
       {/* Principles */}

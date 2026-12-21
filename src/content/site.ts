@@ -68,7 +68,7 @@ export const companies: Company[] = [
     pitch:
       "Your brand is the first thing customers see. The studio designs logos, brand identities, social media creatives and everything you print, so your business looks as good as the work it does.",
     promise: "Every file is yours: source files, print-ready exports and a simple brand guide.",
-    services: ["brand-identity", "social-media-creatives", "print-and-event-design", "ui-ux-design"],
+    services: ["brand-identity", "social-media-creatives", "print-and-event-design", "ui-ux-design", "packaging-design", "pitch-decks", "motion-and-video", "illustration-and-icons"],
     outcomes: ["Logo and brand kit", "Social media templates", "Print-ready files", "Brand guidelines"],
     lead: "Johan J Anil",
   },
@@ -88,10 +88,16 @@ export const companies: Company[] = [
       "website-development",
       "mobile-app-development",
       "custom-software-and-saas",
+      "ecommerce-development",
+      "api-integrations",
       "cloud-and-devops",
+      "devsecops",
+      "cloud-migration",
       "cybersecurity",
+      "security-testing",
+      "maintenance-and-support",
     ],
-    outcomes: ["Fast, SEO-ready websites", "iOS and Android apps", "Dashboards and portals", "Security audits"],
+    outcomes: ["Fast, SEO-ready websites", "iOS and Android apps", "Dashboards and portals", "Automated, secure deployments", "Security testing reports", "Lower cloud bills"],
     externalUrl: "https://fenixasolutions.com",
     lead: "Ashwin Kumaran", // CHECK: confirm who is listed for Fenixa
   },
@@ -107,7 +113,7 @@ export const companies: Company[] = [
     pitch:
       "PerSyniX applies AI and automation to the parts of a business that eat time: follow-ups, data entry, reports and customer questions. It connects the tools you already use and adds AI where it pays off.",
     promise: "Automations you can see, test and switch off, with a human in charge.",
-    services: ["workflow-automation", "ai-chatbots-and-assistants", "ai-and-data-solutions"],
+    services: ["ai-agents", "rag-assistants", "ai-chatbots-and-assistants", "ai-integration", "workflow-automation", "machine-learning", "computer-vision", "ai-and-data-solutions"],
     outcomes: ["Automated workflows", "WhatsApp and web chatbots", "AI assistants", "Dashboards from your data"],
     lead: "Daksha Bordekar",
   },
@@ -123,7 +129,7 @@ export const companies: Company[] = [
     pitch:
       "Grovia handles the marketing that brings customers in: search, AI search, Google and Meta ads, social media and your Google Business Profile. Clear reports, no vanity numbers.",
     promise: "Monthly reports in plain language: what we spent, what it brought, what we change next.",
-    services: ["seo-and-geo", "google-and-meta-ads", "social-media-marketing", "google-business-profile"],
+    services: ["seo-and-geo", "google-and-meta-ads", "social-media-marketing", "google-business-profile", "content-and-copywriting", "email-and-whatsapp-marketing", "analytics-and-tracking", "reviews-and-reputation", "creator-campaigns"],
     outcomes: ["Higher search rankings", "Visibility in AI answers", "Leads from ads", "More local enquiries"],
     lead: "Yazhini Phalanivel", // CHECK: taken from the current site
   },
@@ -175,7 +181,7 @@ export const services: Service[] = [
     includes: ["Post and carousel designs", "Story and reel cover templates", "Ad creatives for Meta and Google", "Festival and offer campaigns", "Editable templates for your team"],
     idealFor: ["Brands posting every week", "Businesses running paid ads", "Teams without an in-house designer"],
     faqs: [
-      { q: "Can you also post them for us?", a: "Yes. Grovia, our marketing company, can plan, schedule and manage your social media using the same designs." },
+      { q: "Do you design ready-to-post sets?", a: "Yes. We deliver each month's designs as a ready set with captions space and sizes for every platform, plus editable templates for your team." },
     ],
     keywords: ["social media post design", "Instagram creatives Chennai"],
   },
@@ -197,10 +203,10 @@ export const services: Service[] = [
     company: "design-studio",
     summary: "Interfaces for websites and apps that look premium and are easy to use.",
     intro:
-      "We design how your website or app looks and works, screen by screen, in Figma. Designs are handed to Fenixa, our software company, so what gets built matches what you approved.",
+      "We design how your website or app looks and works, screen by screen, in Figma, and hand over developer-ready specs and components so what gets built matches what you approved.",
     includes: ["User flows and wireframes", "High-fidelity screens in Figma", "Clickable prototype", "Design system and components", "Developer handoff"],
     idealFor: ["New apps and websites", "Products that feel dated or confusing"],
-    faqs: [{ q: "Can you design and build?", a: "Yes. The studio designs it and Fenixa builds it, with one point of contact for you." }],
+    faqs: [{ q: "Do you test designs with users?", a: "Yes. We can run quick tests with a clickable prototype before development, so problems are fixed while they are cheap to fix." }],
     keywords: ["UI UX design Chennai", "app design agency"],
   },
   // ---------------- Fenixa ----------------
@@ -301,12 +307,12 @@ export const services: Service[] = [
   },
   {
     slug: "ai-and-data-solutions",
-    name: "AI & Data Solutions",
+    name: "Data Pipelines & Dashboards",
     company: "persynix",
-    summary: "Machine learning, analytics and dashboards that turn your data into decisions.",
+    summary: "Clean data pipelines and live dashboards that turn scattered data into decisions.",
     intro:
       "From clean dashboards to custom machine learning models, we help you use the data you already have: forecasting, classification, document processing and analytics.",
-    includes: ["Data cleanup and pipelines", "Dashboards and reports", "Custom ML models", "Document and image processing", "AI features inside your product"],
+    includes: ["Data cleanup and pipelines", "Warehouse or database setup", "Live dashboards and reports", "Document and form data extraction", "Scheduled reports by email or WhatsApp"],
     idealFor: ["Companies sitting on unused data", "Products adding AI features"],
     faqs: [{ q: "Do we need a lot of data?", a: "Not always. We check what you have first and tell you honestly whether AI is worth it." }],
     keywords: ["AI ML development company India", "data analytics services Chennai"],
@@ -334,7 +340,7 @@ export const services: Service[] = [
     summary: "Paid campaigns on Google, Instagram and Facebook that bring measurable leads.",
     intro:
       "We plan, run and improve ad campaigns with clear goals and tracking from the first day, so you know what each rupee or dollar brought in.",
-    includes: ["Campaign strategy and targeting", "Ad copy and creatives with the Design Studio", "Conversion tracking", "Weekly optimisation", "Plain-language monthly reports"],
+    includes: ["Campaign strategy and targeting", "Ad copy and creatives", "Conversion tracking", "Weekly optimisation", "Plain-language monthly reports"],
     idealFor: ["Launches and offers", "Businesses wanting leads this month"],
     faqs: [{ q: "Is the ad budget included in your fee?", a: "No. You pay ad platforms directly and keep full ownership of your ad accounts." }],
     keywords: ["Google Ads agency Chennai", "Meta ads management India"],
@@ -363,6 +369,262 @@ export const services: Service[] = [
     faqs: [{ q: "Can you get us more reviews?", a: "We set up simple ways for happy customers to leave reviews. We never buy or fake reviews." }],
     keywords: ["Google My Business optimisation Chennai", "local SEO for shops"],
   },
+  // ---------------- Design Studio (added) ----------------
+  {
+    slug: "packaging-design",
+    name: "Packaging & Label Design",
+    company: "design-studio",
+    summary: "Boxes, pouches, labels and bottle wraps that stand out on a shelf and print correctly.",
+    intro:
+      "Packaging is often the first thing a customer touches. We design boxes, pouches, labels and wraps around your brand, with the dielines, barcodes and regulatory text placed correctly so the printer gets files that just work.",
+    includes: ["Packaging concepts and mockups", "Labels, stickers and bottle wraps", "Dielines and print specifications", "Barcode and mandatory label areas", "Print-ready files for your converter"],
+    idealFor: ["Food, cosmetic and consumer brands", "Products moving into retail or e-commerce", "Brands refreshing tired packaging"],
+    faqs: [
+      { q: "Do you work from my printer's dieline?", a: "Yes. Send us the dieline from your printer and we design to it exactly. If you don't have one yet, we can draft it with you." },
+      { q: "Can you show it in 3D before printing?", a: "Yes. You see realistic mockups of the box or label before anything goes to print." },
+    ],
+    keywords: ["packaging design Chennai", "label design India", "product packaging designer"],
+  },
+  {
+    slug: "pitch-decks",
+    name: "Pitch Decks & Presentations",
+    company: "design-studio",
+    summary: "Investor decks, sales decks and company profiles that read clearly and look premium.",
+    intro:
+      "We turn your story and numbers into a deck people actually follow: clear structure, one idea per slide, charts that make the point, and a design system your team can keep using.",
+    includes: ["Story structure and slide outline", "Slide design in Google Slides, PowerPoint or Keynote", "Charts, diagrams and icons", "Company profile and sales deck versions", "Editable master template"],
+    idealFor: ["Founders raising funds", "Sales teams pitching clients", "Companies preparing a company profile"],
+    faqs: [{ q: "Can you work in our existing template?", a: "Yes. We can polish your current template or design a new master that your team can reuse." }],
+    keywords: ["pitch deck design India", "presentation design Chennai", "investor deck designer"],
+  },
+  {
+    slug: "motion-and-video",
+    name: "Motion Graphics & Video Editing",
+    company: "design-studio",
+    summary: "Reels, explainers, logo animations and edited videos that keep people watching.",
+    intro:
+      "Short-form video is where attention is. We edit reels and ads, animate logos and explainers, and add captions and motion graphics in your brand style, sized for every platform.",
+    includes: ["Reels and short ad edits", "Logo animation and intros", "Explainer and product videos", "Captions, subtitles and motion text", "Exports for Instagram, YouTube and LinkedIn"],
+    idealFor: ["Brands posting reels every week", "Product launches and campaigns", "Event highlight videos"],
+    faqs: [{ q: "Do you shoot the video too?", a: "We focus on editing and motion graphics. Share your raw footage, or we can create animated videos that need no shoot at all." }],
+    keywords: ["motion graphics Chennai", "reel editing services", "logo animation India"],
+  },
+  {
+    slug: "illustration-and-icons",
+    name: "Illustration & Icon Sets",
+    company: "design-studio",
+    summary: "Custom illustrations, mascots and icon sets that make your brand feel your own.",
+    intro:
+      "Stock images make every brand look the same. We draw custom illustrations, characters and icon families for websites, apps, packaging and social media, all in one consistent style.",
+    includes: ["Spot and hero illustrations", "Mascots and characters", "Icon sets for web and apps", "Infographics", "Vector source files"],
+    idealFor: ["Apps and SaaS products", "Brands building a distinct look", "Education and children's content"],
+    faqs: [{ q: "Will I get vector files?", a: "Yes. Every illustration and icon is delivered as editable vector files plus web-ready exports." }],
+    keywords: ["custom illustration India", "icon set design", "mascot design Chennai"],
+  },
+  // ---------------- Fenixa (added) ----------------
+  {
+    slug: "devsecops",
+    name: "DevSecOps & CI/CD",
+    company: "fenixa-solutions",
+    summary: "Automated build, test and deploy pipelines with security checks built in.",
+    intro:
+      "Every change you ship should be tested, scanned and deployed the same way, every time. We set up pipelines that build and test your code, scan dependencies and containers for known vulnerabilities, keep secrets out of the repository and deploy with one click or automatically.",
+    includes: ["CI/CD pipelines on GitHub Actions, GitLab or similar", "Automated tests in the pipeline", "Dependency, container and secret scanning", "Infrastructure as code", "Staging and production environments", "Rollback and release process"],
+    idealFor: ["Teams deploying by hand today", "Products that need audit-ready security", "Startups scaling their engineering"],
+    faqs: [
+      { q: "What is DevSecOps, in plain words?", a: "It means security checks run automatically every time code changes, instead of once a year. Problems are caught before they reach your customers." },
+      { q: "Can you work with our existing repository?", a: "Yes. We add pipelines and checks to your current codebase without changing how your developers write code." },
+    ],
+    keywords: ["DevSecOps services India", "CI/CD pipeline setup", "DevOps company Chennai"],
+  },
+  {
+    slug: "cloud-migration",
+    name: "Cloud Migration & Cost Optimisation",
+    company: "fenixa-solutions",
+    summary: "Move to the cloud safely, then stop paying for what you don't use.",
+    intro:
+      "We plan and carry out moves from shared hosting or on-premise servers to AWS, Google Cloud or Azure, with backups and a rollback plan. For teams already in the cloud, we review the bill line by line and right-size what's running.",
+    includes: ["Current setup and cost review", "Migration plan with downtime window", "Data and application migration", "Right-sizing and reserved capacity", "Cost alerts and monthly review"],
+    idealFor: ["Businesses outgrowing shared hosting", "Teams with a rising cloud bill", "Companies moving off old servers"],
+    faqs: [{ q: "Will my site go down during the move?", a: "We plan the move to avoid downtime, and where a short switchover is needed, we schedule it at a time you choose." }],
+    keywords: ["cloud migration services India", "AWS cost optimisation", "cloud consulting Chennai"],
+  },
+  {
+    slug: "security-testing",
+    name: "Security Testing (VAPT)",
+    company: "fenixa-solutions",
+    summary: "Vulnerability assessment and penetration testing for websites, apps, APIs and cloud.",
+    intro:
+      "We test your systems the way an attacker would, with your written permission and within an agreed scope, then give you a clear report: what we found, how serious it is, and exactly how to fix it. After you fix, we retest.",
+    includes: ["Scope and rules of engagement in writing", "Web, mobile app and API testing", "Cloud and network configuration review", "Report with severity and fix steps", "Retest after fixes"],
+    idealFor: ["Products handling customer data", "Companies preparing for client security reviews", "Apps before a major launch"],
+    faqs: [
+      { q: "Is the testing safe for my live system?", a: "We agree the scope, timing and methods with you first, and can test a staging copy instead of production." },
+      { q: "Is the report confidential?", a: "Yes. We sign an NDA and share the report only with the people you name." },
+    ],
+    keywords: ["VAPT services Chennai", "penetration testing India", "web application security testing"],
+  },
+  {
+    slug: "api-integrations",
+    name: "APIs & System Integrations",
+    company: "fenixa-solutions",
+    summary: "Connect your website, apps, payment gateways, CRM and ERP so data flows on its own.",
+    intro:
+      "When systems don't talk to each other, people copy data by hand. We design and build APIs and integrations between your software, payment gateways, logistics partners, accounting tools and CRMs, with logging so you can see every sync.",
+    includes: ["REST and webhook APIs", "Payment gateway integration", "CRM, ERP and accounting integrations", "Shipping and logistics partner APIs", "Logging, retries and alerts"],
+    idealFor: ["Businesses copying data between tools", "Products adding payments or partners", "Companies replacing spreadsheets"],
+    faqs: [{ q: "Can you integrate with a tool that has no public API?", a: "Often yes, through exports, webhooks or the tool's partner options. We check what's possible before we quote." }],
+    keywords: ["API development India", "payment gateway integration", "system integration Chennai"],
+  },
+  {
+    slug: "ecommerce-development",
+    name: "E-commerce Stores",
+    company: "fenixa-solutions",
+    summary: "Online stores with payments, inventory and delivery, ready to sell from day one.",
+    intro:
+      "We build online stores on Shopify, WooCommerce or a custom stack, with Indian and international payment gateways, inventory, coupons, shipping integrations and an admin your team can run without help.",
+    includes: ["Store design and product setup", "Payment gateway and COD options", "Inventory, coupons and offers", "Shipping and delivery integrations", "Order notifications by email and WhatsApp"],
+    idealFor: ["Brands selling online for the first time", "Shops moving off marketplaces", "D2C brands scaling up"],
+    faqs: [{ q: "Shopify or custom?", a: "Shopify is fastest for most stores. We recommend custom only when your business needs something a platform can't do, and explain why." }],
+    keywords: ["ecommerce website development Chennai", "Shopify developer India", "online store development"],
+  },
+  {
+    slug: "maintenance-and-support",
+    name: "Maintenance & Support Plans",
+    company: "fenixa-solutions",
+    summary: "Updates, backups, monitoring and fixes on a simple monthly plan.",
+    intro:
+      "Software needs care after launch. Our plans cover security updates, backups, uptime monitoring, small changes and a clear way to reach us when something breaks, for websites and apps we built or ones built by someone else.",
+    includes: ["Security and dependency updates", "Daily backups and restore tests", "Uptime monitoring and alerts", "Monthly hours for changes", "Priority support channel"],
+    idealFor: ["Businesses without an in-house developer", "Sites built by a previous agency", "Apps that must stay online"],
+    faqs: [{ q: "Can you support a site you didn't build?", a: "Yes. We start with a short audit so we know what we're taking on, then put it on a plan." }],
+    keywords: ["website maintenance Chennai", "app support services India", "AMC website"],
+  },
+  // ---------------- PerSyniX (added) ----------------
+  {
+    slug: "ai-agents",
+    name: "AI Agents",
+    company: "persynix",
+    summary: "AI that carries out multi-step work: research, drafting, updating systems, with you in control.",
+    intro:
+      "An AI agent doesn't just answer; it acts. We build agents that read emails and documents, look things up, draft replies, update your CRM or sheets and hand anything uncertain to a person, with logs of every step and limits on what they're allowed to do.",
+    includes: ["Use-case and risk review", "Agents connected to your tools", "Approval steps for anything important", "Action logs and monitoring", "Cost and usage controls"],
+    idealFor: ["Teams drowning in repetitive admin", "Sales and support operations", "Back-office processes with clear rules"],
+    faqs: [{ q: "Will the agent act without asking?", a: "Only where you allow it. Anything that sends, pays or changes important data can be set to wait for a person's approval." }],
+    keywords: ["AI agent development India", "agentic AI services", "AI automation Chennai"],
+  },
+  {
+    slug: "rag-assistants",
+    name: "RAG Knowledge Assistants",
+    company: "persynix",
+    summary: "Assistants that answer from your own documents, with sources, not from guesswork.",
+    intro:
+      "Retrieval-augmented generation (RAG) lets an AI answer using your manuals, policies, contracts and knowledge base, and show where each answer came from. We build these for internal teams and for customers, with access controls so people only see what they're allowed to.",
+    includes: ["Document ingestion and cleanup", "Search index and embeddings", "Answers with source links", "Role-based access to documents", "Quality testing and feedback loop"],
+    idealFor: ["Support teams answering the same questions", "Companies with large policy or product documents", "Training and onboarding"],
+    faqs: [
+      { q: "What is RAG?", a: "It's a way of making an AI look up the right passages in your documents first, then answer from them, so answers are grounded in your content." },
+      { q: "Is our data used to train public models?", a: "No. We use providers and settings that don't train on your data, or can host models privately when needed." },
+    ],
+    keywords: ["RAG development India", "AI knowledge base assistant", "document chatbot Chennai"],
+  },
+  {
+    slug: "ai-integration",
+    name: "AI Integration for Existing Apps",
+    company: "persynix",
+    summary: "Add AI features to the software you already have: summaries, search, extraction, writing help.",
+    intro:
+      "You don't need a new product to use AI. We add features like smart search, document extraction, summaries, classification and writing assistance to your existing website, app or internal tool, using the right model for the job and keeping costs predictable.",
+    includes: ["Feature and model selection", "Integration with OpenAI, Anthropic, Google or open models", "Prompt design and evaluation", "Guardrails and fallback behaviour", "Usage and cost monitoring"],
+    idealFor: ["SaaS products adding AI features", "Internal tools with lots of text", "Teams processing forms and documents"],
+    faqs: [{ q: "Which AI model do you use?", a: "Whichever fits the task, budget and privacy needs. We compare options on your real examples before choosing." }],
+    keywords: ["LLM integration services", "AI features for apps", "generative AI development India"],
+  },
+  {
+    slug: "machine-learning",
+    name: "Custom Machine Learning Models",
+    company: "persynix",
+    summary: "Forecasting, prediction and classification models trained on your data.",
+    intro:
+      "When the answer is in your data, a custom model can find it: demand forecasts, churn and risk prediction, lead scoring, anomaly detection. We clean the data, train and test the model honestly, and deploy it where your team can use it.",
+    includes: ["Data review and feasibility check", "Feature engineering and training", "Honest accuracy testing", "Deployment as an API or dashboard", "Monitoring and retraining plan"],
+    idealFor: ["Businesses with years of sales or operations data", "Teams making repeated predictions by hand", "Products that need scoring or ranking"],
+    faqs: [{ q: "How much data do we need?", a: "It depends on the problem. We look at your data first and tell you plainly whether a model will help before you invest." }],
+    keywords: ["machine learning development India", "forecasting model services", "ML consulting Chennai"],
+  },
+  {
+    slug: "computer-vision",
+    name: "Computer Vision",
+    company: "persynix",
+    summary: "Software that sees: detection, counting, inspection and reading text from images and video.",
+    intro:
+      "We build vision systems that detect objects, count items, check quality, read number plates and documents, or watch camera feeds for events, running in the cloud or on edge devices on site.",
+    includes: ["Use-case and camera review", "Dataset collection and labelling", "Detection and recognition models", "Edge or cloud deployment", "Alerts and dashboards"],
+    idealFor: ["Manufacturing and quality checks", "Retail and footfall analytics", "Fleet, safety and site monitoring"],
+    faqs: [{ q: "Can it run without internet?", a: "Yes. Models can run on edge devices on site and send only results or alerts." }],
+    keywords: ["computer vision development India", "object detection services", "OCR solutions Chennai"],
+  },
+  // ---------------- Grovia (added) ----------------
+  {
+    slug: "content-and-copywriting",
+    name: "Content & Copywriting",
+    company: "grovia",
+    summary: "Website copy, blogs and posts written to rank, persuade and sound like you.",
+    intro:
+      "Words sell. We write website pages, blogs, product descriptions, ads and social captions that answer real customer questions, use the terms people search for, and keep your brand voice consistent everywhere.",
+    includes: ["Website and landing page copy", "SEO blog articles", "Product and service descriptions", "Ad and social captions", "Brand voice guide"],
+    idealFor: ["New websites needing copy", "Brands that want to rank with content", "Teams without a writer"],
+    faqs: [{ q: "Do you write in Tamil and other languages?", a: "Tell us the languages you need and we'll confirm what we can deliver before we start." }],
+    keywords: ["content writing services Chennai", "SEO copywriting India", "website copywriter"],
+  },
+  {
+    slug: "email-and-whatsapp-marketing",
+    name: "Email & WhatsApp Marketing",
+    company: "grovia",
+    summary: "Campaigns and automated messages that bring customers back, sent with their consent.",
+    intro:
+      "Your existing customers are your cheapest growth. We set up email and WhatsApp Business campaigns, welcome and follow-up sequences and offer broadcasts, only to people who opted in, and measure what each message earns.",
+    includes: ["List setup and opt-in forms", "Welcome and follow-up sequences", "Offer and festival campaigns", "WhatsApp Business templates", "Open, click and sales reports"],
+    idealFor: ["Shops and restaurants with repeat customers", "E-commerce brands", "Service businesses with follow-ups"],
+    faqs: [{ q: "Is bulk WhatsApp messaging allowed?", a: "We only message people who opted in, through approved WhatsApp Business tools and templates, so your number stays in good standing." }],
+    keywords: ["WhatsApp marketing services India", "email marketing Chennai", "customer retention campaigns"],
+  },
+  {
+    slug: "analytics-and-tracking",
+    name: "Analytics & Conversion Tracking",
+    company: "grovia",
+    summary: "Know exactly which channel, page and ad brings your enquiries and sales.",
+    intro:
+      "Most businesses can't say where their customers come from. We set up Google Analytics, Tag Manager, ad pixels and call and WhatsApp tracking properly, then build one simple dashboard that shows what's working.",
+    includes: ["Google Analytics 4 and Tag Manager setup", "Meta and Google Ads conversion tracking", "Form, call and WhatsApp click tracking", "Looker Studio dashboard", "Monthly insights"],
+    idealFor: ["Businesses running ads", "Sites with forms or online sales", "Owners who want one clear report"],
+    faqs: [{ q: "Is tracking privacy-friendly?", a: "We set up consent where required and track actions, not personal details." }],
+    keywords: ["GA4 setup services", "conversion tracking India", "marketing analytics Chennai"],
+  },
+  {
+    slug: "reviews-and-reputation",
+    name: "Reviews & Reputation",
+    company: "grovia",
+    summary: "More genuine reviews, thoughtful replies and a reputation that wins the click.",
+    intro:
+      "People read reviews before they call. We set up simple ways for happy customers to leave genuine reviews, reply to every review professionally, and watch what's said about you online so nothing goes unanswered.",
+    includes: ["Review request links, QR codes and messages", "Replies to Google and social reviews", "Monitoring of mentions", "Handling of negative feedback", "Monthly reputation report"],
+    idealFor: ["Restaurants, clinics and shops", "Service businesses competing locally", "Brands with unanswered reviews"],
+    faqs: [{ q: "Do you post fake reviews?", a: "Never. We only help real customers leave honest reviews, which is also what Google's rules require." }],
+    keywords: ["online reputation management India", "Google review management", "review replies Chennai"],
+  },
+  {
+    slug: "creator-campaigns",
+    name: "Creator & Influencer Campaigns",
+    company: "grovia",
+    summary: "Campaigns with creators who actually reach your customers, planned and measured.",
+    intro:
+      "We find creators whose audience matches your customers, agree clear deliverables, brief them on your brand and track the results with codes and links, so you pay for reach that converts, not just followers.",
+    includes: ["Creator search and shortlisting", "Briefs and agreements", "Content review before posting", "Tracking links and codes", "Results report"],
+    idealFor: ["Consumer brands and launches", "Restaurants and local events", "D2C products"],
+    faqs: [{ q: "Do you work with small creators?", a: "Yes. Smaller local creators often bring better results for local businesses than large accounts." }],
+    keywords: ["influencer marketing Chennai", "creator campaigns India", "influencer agency"],
+  },
 ];
 
 export const serviceBySlug = (slug: string) => services.find((s) => s.slug === slug);
@@ -385,6 +647,16 @@ export const needs: { id: string; label: string; company: CompanySlug; service: 
   { id: "ads", label: "Google & Meta ads", company: "grovia", service: "google-and-meta-ads" },
   { id: "social", label: "Manage our social media", company: "grovia", service: "social-media-marketing" },
   { id: "maps", label: "Show up on Google Maps", company: "grovia", service: "google-business-profile" },
+  { id: "packaging", label: "Packaging or labels", company: "design-studio", service: "packaging-design" },
+  { id: "deck", label: "Pitch deck", company: "design-studio", service: "pitch-decks" },
+  { id: "video", label: "Reels & motion graphics", company: "design-studio", service: "motion-and-video" },
+  { id: "devsecops", label: "DevOps & DevSecOps", company: "fenixa-solutions", service: "devsecops" },
+  { id: "vapt", label: "Penetration testing", company: "fenixa-solutions", service: "security-testing" },
+  { id: "agent", label: "AI agent", company: "persynix", service: "ai-agents" },
+  { id: "rag", label: "AI on our documents (RAG)", company: "persynix", service: "rag-assistants" },
+  { id: "ml", label: "ML model or forecasting", company: "persynix", service: "machine-learning" },
+  { id: "content", label: "Content & copywriting", company: "grovia", service: "content-and-copywriting" },
+  { id: "whatsapp", label: "WhatsApp & email campaigns", company: "grovia", service: "email-and-whatsapp-marketing" },
 ];
 
 export const process = [
@@ -429,8 +701,8 @@ export const people = [
 ];
 
 /**
- * Work. CHECK: client projects are written without client names.
- * Get each client's permission before naming them or adding screenshots.
+ * Work. ICMS and Kunti Rolls named with Santhosh's OK (21 Dec 2026).
+ * Add screenshots only with each client's permission.
  */
 export const work = [
   {
@@ -443,20 +715,20 @@ export const work = [
     tags: ["SaaS", "Role-based access", "AI-ready (MCP)"],
   },
   {
-    title: "Courier management platform",
-    client: "International courier business",
+    title: "ICMS",
+    client: "International Courier Management System",
     company: "fenixa-solutions" as CompanySlug,
     category: "Logistics SaaS",
     summary:
-      "Shipment booking, tracking and an admin console for an international courier operation, built as a multi-user web platform.",
-    tags: ["Web platform", "Admin console", "Integrations"],
+      "A courier management platform for international shipping: shipment booking, carrier integration, tracking, customer KYC and a multi-role admin console, with super-admin controls and mobile apps on the roadmap.",
+    tags: ["Web platform", "Carrier integration", "KYC", "Admin console"],
   },
   {
-    title: "Food brand app & website",
-    client: "Restaurant brand, Chennai",
+    title: "Kunti Rolls",
+    client: "Food brand",
     company: "fenixa-solutions" as CompanySlug,
-    category: "Ordering app",
-    summary: "A website and ordering app for a local food brand, designed so regulars can reorder in a few taps.",
+    category: "Ordering app & website",
+    summary: "A website and ordering app for Kunti Rolls, designed so regulars can browse the menu and reorder in a few taps. In progress.",
     tags: ["Mobile app", "Website", "Local business"],
   },
   {
@@ -533,3 +805,11 @@ export const nav = [
   { href: "/about/", label: "About" },
   { href: "/careers/", label: "Careers" },
 ];
+
+/** Tools the teams work with, by company. Names only, no logos. */
+export const tools: Record<CompanySlug, string[]> = {
+  "design-studio": ["Figma", "Adobe Illustrator", "Photoshop", "After Effects", "Premiere Pro", "InDesign", "Canva", "Blender"],
+  "fenixa-solutions": ["Next.js", "React", "Node.js", "Python", "Django", "Flutter", "PostgreSQL", "Supabase", "Docker", "AWS", "Google Cloud", "GitHub Actions", "Cloudflare", "Shopify"],
+  persynix: ["OpenAI", "Claude", "Gemini", "LangChain", "PyTorch", "Hugging Face", "n8n", "Zapier", "OpenCV", "Vector databases"],
+  grovia: ["Google Ads", "Meta Ads", "Google Analytics 4", "Tag Manager", "Search Console", "Looker Studio", "WhatsApp Business", "Mailchimp"],
+};

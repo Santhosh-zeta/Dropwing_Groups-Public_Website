@@ -9,6 +9,7 @@ import { ArrowRight, ArrowUpRight, Button, Icon, SectionHeading } from "@/compon
 import { companies, companyBySlug, needs, people, servicesFor, site } from "@/content/site";
 import { pageMeta } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
+import { ToolStack } from "@/components/ToolStack";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -95,6 +96,8 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
               </li>
             ))}
           </ul>
+          <p className="eyebrow mt-12 text-muted">Tools we use</p>
+          <div className="mt-4"><ToolStack only={c.slug} /></div>
           {lead && (
             <div className="mt-10 flex items-center gap-4 rounded-2xl bg-paper-2 p-5">
               <span className="grid h-14 w-14 place-items-center rounded-full text-lg font-semibold text-white" style={{ background: c.accent }}>
