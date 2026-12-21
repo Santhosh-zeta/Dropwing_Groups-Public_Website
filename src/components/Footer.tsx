@@ -4,6 +4,8 @@ import { Logo } from "./Logo";
 import { ArrowUpRight } from "./ui";
 import { Year } from "./Year";
 
+const socialLabel: Record<string, string> = { linkedin: "LinkedIn", instagram: "Instagram", facebook: "Facebook", x: "X", youtube: "YouTube" };
+
 export function Footer() {
   const year = new Date().getFullYear();
   return (
@@ -37,18 +39,26 @@ export function Footer() {
           />
         </div>
 
-        <div aria-hidden className="pointer-events-none mt-16 select-none sm:mt-24 bg-gradient-to-b from-white/25 to-white/0 bg-clip-text text-center font-display text-[15vw] font-semibold leading-[0.85] tracking-[0.02em] text-transparent lg:text-[12.5rem]">
-          DROPWING
-        </div>
+        <svg aria-hidden viewBox="0 0 1000 132" className="pointer-events-none mt-16 block w-full select-none sm:mt-24">
+          <defs>
+            <linearGradient id="fw" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stopColor="#fff" stopOpacity="0.25" />
+              <stop offset="1" stopColor="#fff" stopOpacity="0" />
+            </linearGradient>
+          </defs>
+          <text x="0" y="122" textLength="1000" lengthAdjust="spacingAndGlyphs" fill="url(#fw)" className="font-display" style={{ fontSize: 150, fontWeight: 600 }}>
+            DROPWING
+          </text>
+        </svg>
 
         <div className="mt-6 flex flex-col gap-6 border-t border-white/10 pt-8 text-sm text-muted-dark md:flex-row md:items-center md:justify-between">
-          <p>
+          <p className="md:max-w-[28rem]">
             © <Year initial={year} /> {site.name}. Registered MSME, {site.udyam}. Est. {site.founded}, {site.city}.
           </p>
-          <div className="flex flex-wrap items-center gap-5">
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-3 md:shrink-0">
             {Object.entries(site.social).map(([k, v]) => (
-              <a key={k} href={v} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 capitalize hover:text-white">
-                {k} <ArrowUpRight className="h-3.5 w-3.5" />
+              <a key={k} href={v} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:text-white">
+                {socialLabel[k] ?? k} <ArrowUpRight className="h-3.5 w-3.5" />
               </a>
             ))}
             <Link href="/privacy/" className="hover:text-white">Privacy</Link>

@@ -3,7 +3,7 @@ import { cn } from "./ui";
 
 export function Faq({ items, dark, schema = true }: { items: { q: string; a: string }[]; dark?: boolean; schema?: boolean }) {
   return (
-    <div className={cn("faq divide-y border-y", dark ? "divide-white/10 border-white/10" : "divide-ink/10 border-ink/10")}>
+    <div className={cn("faq self-start divide-y border-y", dark ? "divide-white/10 border-white/10" : "divide-ink/10 border-ink/10")}>
       {items.map((f) => (
         <details key={f.q} className="group py-2 [&_summary::-webkit-details-marker]:hidden">
           <summary className={cn("flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-left text-lg font-medium tracking-[-0.02em] transition-colors sm:text-xl", dark ? "text-white hover:text-violet-3" : "text-ink hover:text-violet")}>

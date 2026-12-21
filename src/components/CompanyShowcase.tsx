@@ -47,7 +47,7 @@ export function CompanyShowcase() {
               </div>
             </div>
           </div>
-          <motion.div ref={track} style={{ x }} className="mt-10 flex flex-1 gap-6 pb-14 pl-[max(1.25rem,calc((100vw-1240px)/2+2rem))]">
+          <motion.div ref={track} style={{ x }} className="mt-10 flex flex-1 gap-6 pb-14 pl-[max(1.25rem,calc((100%-1240px)/2+2rem))]">
             {companies.map((c, i) => (
               <Panel key={c.slug} c={c} i={i} />
             ))}

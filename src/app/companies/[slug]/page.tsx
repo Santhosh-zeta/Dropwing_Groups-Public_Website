@@ -64,7 +64,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
           <SectionHeading eyebrow="Services" title={<>What {c.short} <span className="serif-accent" style={{ color: c.accent }}>does.</span></>} />
           <div className="mt-12 grid gap-4 md:grid-cols-2">
             {list.map((s, i) => (
-              <Reveal key={s.slug} delay={(i % 2) * 0.06}>
+              <Reveal key={s.slug} delay={(i % 2) * 0.06} className={list.length % 2 === 1 && i === list.length - 1 ? "md:col-span-2" : undefined}>
                 <Link href={`/services/${s.slug}/`} className="group block h-full">
                   <Spotlight className="h-full card-light lift rounded-[1.5rem] p-6 sm:p-8" color={`${c.accent}22`}>
                     <div className="flex items-start justify-between gap-6">

@@ -3,6 +3,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { Reveal } from "@/components/motion";
 import { companies, work } from "@/content/site";
 import { pageMeta } from "@/lib/seo";
+import { WorkMock } from "@/components/WorkMock";
 
 export const metadata = pageMeta({
   title: "Our Work",
@@ -25,12 +26,8 @@ export default function WorkPage() {
                   <div aria-hidden className="absolute -right-16 -top-16 h-80 w-80 rounded-full opacity-50 blur-[90px] transition-transform duration-700 group-hover:scale-125" style={{ background: co.accent }} />
                   <div aria-hidden className="absolute -bottom-20 left-10 h-60 w-60 rounded-full bg-violet opacity-30 blur-[90px]" />
                   <p className="glass absolute left-8 top-8 rounded-full px-3 py-1 text-xs text-white/75">{w.category}</p>
-                  <div aria-hidden className="absolute inset-x-10 bottom-0 h-[58%] translate-y-6 rounded-t-2xl border border-white/10 bg-ink-3/90 p-4 shadow-2xl transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:translate-y-2">
-                    <div className="flex gap-1.5">{["#ff5f57", "#febc2e", "#28c840"].map((c) => <span key={c} className="h-2 w-2 rounded-full" style={{ background: c }} />)}</div>
-                    <div className="mt-4 grid grid-cols-[0.3fr_1fr] gap-3">
-                      <div className="space-y-2">{[0, 1, 2, 3].map((k) => <span key={k} className="block h-2 rounded bg-white/10" />)}</div>
-                      <div className="grid grid-cols-3 gap-2">{[0, 1, 2, 3, 4, 5].map((k) => <span key={k} className="h-10 rounded-lg" style={{ background: k === i % 6 ? co.accent : "rgba(255,255,255,0.06)" }} />)}</div>
-                    </div>
+                  <div aria-hidden className="absolute inset-x-10 bottom-0 h-[58%] translate-y-6 transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:translate-y-2">
+                    <WorkMock title={w.title} accent={co.accent} />
                   </div>
                 </div>
                 <div className="p-8 sm:p-10">

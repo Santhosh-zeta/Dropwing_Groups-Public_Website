@@ -666,7 +666,7 @@ export const needs: { id: string; label: string; company: CompanySlug; service: 
 export const process = [
   { n: "01", title: "Talk", text: "A short call or WhatsApp chat about your business, goals and budget. No jargon, no obligation." },
   { n: "02", title: "Plan & quote", text: "A written scope, timeline and fixed quote, with the right companies from the group on your team." },
-  { n: "03", title: "Design", text: "You see the look and feel before anything is built, and changes are part of the plan." },
+  { n: "03", title: "Design", text: "You see the designs, screens or architecture before anything is built, and changes are part of the plan." },
   { n: "04", title: "Build", text: "Regular updates you can actually follow. One point of contact owns your project end to end." },
   { n: "05", title: "Launch & grow", text: "We launch, hand over everything you own, then stay on for support, marketing and improvements." },
 ];

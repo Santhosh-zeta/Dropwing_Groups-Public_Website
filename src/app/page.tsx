@@ -11,6 +11,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { ToolStack } from "@/components/ToolStack";
 import { Aurora } from "@/components/Wings";
 import { Reveal, Counter, Spotlight } from "@/components/motion";
+import { WorkMock } from "@/components/WorkMock";
 import { SectionHeading, ArrowRight, ArrowUpRight, Icon, principleIcons } from "@/components/ui";
 import { audiences, companies, faqs, industries, principles, services, site, work } from "@/content/site";
 
@@ -173,12 +174,8 @@ export default function Home() {
                   <div className="relative h-48 overflow-hidden sm:h-80">
                     <div aria-hidden className="grid-lines absolute inset-0" />
                     <div aria-hidden className="absolute -right-10 -top-10 h-80 w-80 rounded-full opacity-50 blur-[90px] transition-transform duration-1000 group-hover:scale-150" style={{ background: co.accent }} />
-                    <div className="absolute inset-x-8 bottom-0 h-[62%] translate-y-6 rounded-t-2xl border border-white/10 bg-ink-3/90 p-4 shadow-2xl transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:translate-y-2">
-                      <div className="flex gap-1.5">{["#ff5f57", "#febc2e", "#28c840"].map((c) => <span key={c} className="h-2 w-2 rounded-full" style={{ background: c }} />)}</div>
-                      <div className="mt-4 grid grid-cols-[0.3fr_1fr] gap-3">
-                        <div className="space-y-2">{[0, 1, 2, 3].map((k) => <span key={k} className="block h-2 rounded bg-white/10" />)}</div>
-                        <div className="grid grid-cols-3 gap-2">{[0, 1, 2, 3, 4, 5].map((k) => <span key={k} className="h-10 rounded-lg" style={{ background: k === 0 ? co.accent : "rgba(255,255,255,0.06)" }} />)}</div>
-                      </div>
+                    <div aria-hidden className="absolute inset-x-8 bottom-0 h-[62%] translate-y-6 transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:translate-y-2">
+                      <WorkMock title={w.title} accent={co.accent} />
                     </div>
                   </div>
                   <div className="p-8 sm:p-10">
@@ -195,7 +192,7 @@ export default function Home() {
 
       {/* FAQ */}
       <section className="container-x grid gap-12 pb-16 sm:pb-36 lg:grid-cols-[0.8fr_1.2fr]">
-        <SectionHeading eyebrow="Questions" title={<>Good to <span className="serif-accent text-violet">know.</span></>} lead={<>Something else on your mind? <Link href="/contact/" className="text-ink underline underline-offset-4">Ask us directly.</Link></>} />
+        <SectionHeading eyebrow="Questions" title={<>Good to <span className="serif-accent text-violet">know.</span></>} lead={<>Something else on your mind? <Link href="/contact/" className="whitespace-nowrap text-ink underline underline-offset-4">Ask us directly.</Link></>} />
         <Faq items={faqs.slice(0, 6)} />
       </section>
 

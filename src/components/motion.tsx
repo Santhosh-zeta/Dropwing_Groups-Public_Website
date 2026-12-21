@@ -91,6 +91,7 @@ export function Counter({ to, suffix = "", className }: { to: number; suffix?: s
   const [armed, setArmed] = useState(false);
   useEffect(() => {
     const r = ref.current?.getBoundingClientRect();
+    if (document.documentElement.classList.contains("qa")) return;
     if (r && r.top > window.innerHeight) {
       setV(0);
       setArmed(true);
