@@ -20,7 +20,11 @@ export function metaDesc(...parts: string[]) {
     if (next.length > 160) break;
     out = next;
   }
-  return out || sentences[0].trim().slice(0, 157) + "…";
+  if (out.length >= 110) return out;
+  const all = parts.join(" ").replace(/\s+/g, " ").trim();
+  if (all.length <= 160) return all;
+  const cut = all.slice(0, 157);
+  return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:]$/, "") + "…";
 }
 
 export const orgId = `${site.url}/#organization`;

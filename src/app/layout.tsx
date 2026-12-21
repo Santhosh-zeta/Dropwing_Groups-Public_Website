@@ -47,7 +47,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en-IN" suppressHydrationWarning>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: `try{if(sessionStorage.getItem('dw-seen'))document.documentElement.classList.add('seen');else sessionStorage.setItem('dw-seen','1')}catch(e){}` }} />
+        <script dangerouslySetInnerHTML={{ __html: `try{var h=document.documentElement;if(/[?&]qa\b/.test(location.search))h.classList.add('qa','seen');if(sessionStorage.getItem('dw-seen'))h.classList.add('seen');else sessionStorage.setItem('dw-seen','1')}catch(e){}` }} />
       </head>
       <body>
         <div className="intro" aria-hidden>

@@ -17,7 +17,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const s = serviceBySlug((await params).slug)!;
-  return pageMeta({ title: s.name.length <= 28 ? `${s.name} in Chennai & Worldwide` : `${s.name} in Chennai`, description: metaDesc(s.summary, s.intro), path: `/services/${s.slug}/` });
+  return pageMeta({ title: s.name.length <= 24 ? `${s.name} in Chennai & Worldwide` : `${s.name} in Chennai`, description: metaDesc(s.summary, s.intro), path: `/services/${s.slug}/` });
 }
 
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
