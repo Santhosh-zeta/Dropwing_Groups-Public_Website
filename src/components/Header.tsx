@@ -74,7 +74,7 @@ export function Header() {
                   transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
                   className="absolute inset-x-0 top-full mx-auto w-[min(1100px,calc(100vw-48px))] origin-top pt-3"
                 >
-                  <div className="overflow-hidden rounded-[1.75rem] border border-white/10 bg-ink/90 p-3 shadow-[0_40px_80px_-30px_rgba(0,0,0,0.8)] backdrop-blur-2xl">
+                  <div className="overflow-hidden rounded-[1.75rem] border border-white/10 bg-ink/95 p-3 shadow-[0_40px_80px_-30px_rgba(0,0,0,0.8)] backdrop-blur-2xl">
                     {menu === "/services/" ? (
                       <div className="grid grid-cols-4 gap-2">
                         {companies.map((c) => (
