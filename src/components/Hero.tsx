@@ -23,7 +23,7 @@ export function Hero() {
         <Aurora />
         <div aria-hidden className="grid-lines absolute inset-0 [mask-image:radial-gradient(ellipse_70%_60%_at_50%_45%,black,transparent)]" />
 
-        <motion.div style={{ y: wingsY }} className="pointer-events-none absolute inset-x-0 top-[6%] mx-auto w-[min(1500px,170vw)] -translate-x-[0%] sm:top-[2%]">
+        <motion.div style={{ y: wingsY }} className="pointer-events-none absolute left-1/2 top-[10%] w-[min(1500px,190vw)] -translate-x-1/2 sm:top-[2%]">
           <Wings className="mx-auto w-full opacity-60" />
 
         </motion.div>
