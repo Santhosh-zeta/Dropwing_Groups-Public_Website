@@ -24,17 +24,8 @@ export function Hero() {
         <div aria-hidden className="grid-lines absolute inset-0 [mask-image:radial-gradient(ellipse_70%_60%_at_50%_45%,black,transparent)]" />
 
         <motion.div style={{ y: wingsY }} className="pointer-events-none absolute inset-x-0 top-[6%] mx-auto w-[min(1500px,170vw)] -translate-x-[0%] sm:top-[2%]">
-          <Wings className="mx-auto w-full opacity-70" />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <motion.img
-            src="/brand/emblem-white.webp"
-            alt=""
-            aria-hidden
-            className="absolute left-1/2 top-[66%] w-[12%] min-w-16 -translate-x-1/2 -translate-y-1/2 drop-shadow-[0_0_50px_rgba(139,92,246,0.7)]"
-            initial={{ opacity: 0, scale: 0.8 }}
-            animate={{ opacity: 0.95, scale: 1 }}
-            transition={{ duration: 1.4, delay: 0.9, ease }}
-          />
+          <Wings className="mx-auto w-full opacity-60" />
+
         </motion.div>
 
         <motion.div style={{ opacity }} className="container-x relative z-10 mt-auto flex flex-col items-center pb-[13vh] text-center sm:pb-[11vh]">

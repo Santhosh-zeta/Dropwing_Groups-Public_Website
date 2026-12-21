@@ -146,10 +146,10 @@
 /* Intro (first visit per session). Pure CSS so it never blocks without JS. */
 .intro {
   position: fixed; inset: 0; z-index: 100; display: grid; place-items: center;
-  background: #07070a; pointer-events: none;
+  background: #07070a; pointer-events: none; text-align: center;
   animation: intro-out 0.9s cubic-bezier(0.76, 0, 0.24, 1) 1.15s forwards;
 }
-.intro img { width: 92px; opacity: 0; animation: intro-in 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards; }
+.intro img { width: 92px; margin: 0 auto; opacity: 0; animation: intro-in 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards; }
 .intro span { display:block; margin-top: 18px; font-family: var(--font-display); letter-spacing: 0.4em; color: rgb(255 255 255 / 0.7); font-size: 12px; opacity: 0; animation: intro-in 0.8s ease 0.35s forwards; text-align:center; }
 html.seen .intro { display: none; }
 @keyframes intro-in { from { opacity: 0; transform: translateY(10px) scale(0.96); } to { opacity: 1; transform: none; } }
