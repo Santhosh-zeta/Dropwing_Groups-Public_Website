@@ -5,7 +5,7 @@ import { CompanyMark } from "@/components/CompanyMark";
 import { CtaBand } from "@/components/CtaBand";
 import { Faq } from "@/components/Faq";
 import { Reveal, Spotlight } from "@/components/motion";
-import { ArrowRight, ArrowUpRight, Button, SectionHeading } from "@/components/ui";
+import { ArrowRight, ArrowUpRight, Button, Icon, SectionHeading } from "@/components/ui";
 import { companies, companyBySlug, needs, people, servicesFor, site } from "@/content/site";
 import { pageMeta } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
@@ -49,9 +49,11 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
             {c.promise}
           </p>
         </Reveal>
-        <Reveal delay={0.1} className="relative flex min-h-72 items-center justify-center overflow-hidden rounded-[1.75rem] bg-ink p-10">
-          <div aria-hidden className="grid-lines absolute inset-0" />
+        <Reveal delay={0.1} className="noise relative flex min-h-80 items-center justify-center overflow-hidden rounded-[1.75rem] bg-ink p-10 ring-hairline">
+          <div aria-hidden className="grid-lines absolute inset-0 [mask-image:radial-gradient(circle,black,transparent_70%)]" />
           <div aria-hidden className="absolute h-72 w-72 rounded-full opacity-40 blur-[90px]" style={{ background: c.accent }} />
+          <div aria-hidden className="absolute h-64 w-64 animate-spin-slow rounded-full p-px" style={{ background: `conic-gradient(from 0deg, transparent, ${c.accent}, transparent 40%)` }}><div className="h-full w-full rounded-full bg-ink" /></div>
+          <div aria-hidden className="absolute h-80 w-80 rounded-full border border-white/[0.06]" />
           <CompanyMark c={c} size="lg" className="relative" />
         </Reveal>
       </section>
@@ -63,7 +65,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
             {list.map((s, i) => (
               <Reveal key={s.slug} delay={(i % 2) * 0.06}>
                 <Link href={`/services/${s.slug}/`} className="group block h-full">
-                  <Spotlight className="h-full card-light rounded-[1.5rem] p-8" color={`${c.accent}22`}>
+                  <Spotlight className="h-full card-light lift rounded-[1.5rem] p-8" color={`${c.accent}22`}>
                     <div className="flex items-start justify-between gap-6">
                       <h3 className="text-2xl font-medium tracking-[-0.03em]">{s.name}</h3>
                       <ArrowUpRight className="h-5 w-5 shrink-0 text-ink/40 transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-ink" />
@@ -87,7 +89,10 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
           <SectionHeading eyebrow="What you get" title="Outcomes, not hours." />
           <ul className="mt-10 grid gap-3 sm:grid-cols-2">
             {c.outcomes.map((o) => (
-              <li key={o} className="rounded-2xl border border-ink/[0.07] bg-white shadow-[0_12px_30px_-22px_rgba(7,7,10,0.3)] px-5 py-4 font-medium">{o}</li>
+              <li key={o} className="flex items-start gap-3 rounded-2xl border border-ink/[0.07] bg-white px-5 py-4 font-medium shadow-[0_12px_30px_-22px_rgba(7,7,10,0.3)]">
+                <span className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full text-white" style={{ background: c.accent }}><Icon name="check" className="h-3.5 w-3.5" /></span>
+                {o}
+              </li>
             ))}
           </ul>
           {lead && (
@@ -114,7 +119,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
         <p className="eyebrow text-muted">Also in the group</p>
         <div className="mt-5 grid gap-3 sm:grid-cols-3">
           {others.map((o) => (
-            <Link key={o.slug} href={`/companies/${o.slug}/`} className="group flex items-center justify-between rounded-2xl border border-ink/[0.07] bg-white shadow-[0_12px_30px_-22px_rgba(7,7,10,0.3)] px-5 py-5 transition-colors hover:border-ink/30">
+            <Link key={o.slug} href={`/companies/${o.slug}/`} className="group lift card-light flex items-center justify-between rounded-2xl px-5 py-5">
               <span className="flex items-center gap-3"><span className="h-2.5 w-2.5 rounded-full" style={{ background: o.accent }} />{o.name}</span>
               <ArrowRight className="transition-transform group-hover:translate-x-1" />
             </Link>

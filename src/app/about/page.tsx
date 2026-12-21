@@ -2,7 +2,7 @@ import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 import { CtaBand } from "@/components/CtaBand";
 import { Reveal } from "@/components/motion";
-import { ArrowUpRight, SectionHeading } from "@/components/ui";
+import { ArrowUpRight, Icon, SectionHeading, principleIcons } from "@/components/ui";
 import { companies, people, principles, site } from "@/content/site";
 import { pageMeta } from "@/lib/seo";
 
@@ -61,9 +61,11 @@ export default function AboutPage() {
               const co = companies.find((c) => c.name === p.org);
               return (
                 <Reveal key={p.name} delay={(i % 3) * 0.06}>
-                  <a href={p.linkedin} target="_blank" rel="noopener noreferrer" className="group flex h-full flex-col rounded-[1.5rem] border border-white/10 bg-white/[0.03] p-7 transition-colors hover:border-white/30 hover:bg-white/[0.06]">
-                    <span className="grid h-16 w-16 place-items-center rounded-full text-xl font-semibold" style={{ background: co?.accent ?? "#5b2bd6" }}>
-                      {p.name.split(" ").map((x) => x[0]).slice(0, 2).join("")}
+                  <a href={p.linkedin} target="_blank" rel="noopener noreferrer" className="group flex h-full flex-col rounded-[1.5rem] border border-white/10 bg-white/[0.03] p-7 transition-all duration-500 hover:-translate-y-1 hover:border-white/30 hover:bg-white/[0.06]">
+                    <span className="relative grid h-16 w-16 place-items-center rounded-full p-[2px]" style={{ background: `conic-gradient(from 200deg, ${co?.accent ?? "#5b2bd6"}, #c4b5fd, ${co?.accent ?? "#5b2bd6"})` }}>
+                      <span className="grid h-full w-full place-items-center rounded-full bg-ink text-lg font-semibold tracking-wide">
+                        {p.name.split(" ").map((x) => x[0]).slice(0, 2).join("")}
+                      </span>
                     </span>
                     <span className="mt-8 text-xl font-medium tracking-[-0.03em]">{p.name}</span>
                     <span className="mt-1 text-white/60">{p.role}, {p.org}</span>
@@ -79,9 +81,10 @@ export default function AboutPage() {
       <section className="container-x py-20 sm:py-28">
         <SectionHeading eyebrow="What we stand for" title={<>Values we <span className="serif-accent text-violet">work by.</span></>} />
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {principles.map((p) => (
-            <div key={p.title} className="card-light rounded-[1.5rem] p-7">
-              <h3 className="text-xl font-medium tracking-[-0.03em]">{p.title}</h3>
+          {principles.map((p, i) => (
+            <div key={p.title} className="card-light lift rounded-[1.5rem] p-7">
+              <span className="grid h-11 w-11 place-items-center rounded-2xl bg-violet-soft text-violet"><Icon name={principleIcons[i]} /></span>
+              <h3 className="mt-6 text-xl font-medium tracking-[-0.03em]">{p.title}</h3>
               <p className="mt-2 text-muted">{p.text}</p>
             </div>
           ))}

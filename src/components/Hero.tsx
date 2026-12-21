@@ -27,7 +27,7 @@ export function Hero() {
         <div className="container-x relative z-10 flex flex-1 flex-col pt-[84px] lg:grid lg:grid-cols-[1.1fr_1fr] lg:items-center lg:gap-6 lg:pt-20">
           {/* Emblem made of light */}
           <motion.div style={{ y: artY }} className="relative flex min-h-[120px] flex-1 items-center justify-center lg:order-2 lg:h-[min(72vh,640px)] lg:flex-none">
-            <div aria-hidden className="absolute left-1/2 top-1/2 h-[70%] w-[70%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-violet/40 blur-[90px]" />
+            <div aria-hidden className="absolute left-1/2 top-1/2 h-[70%] w-[70%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-violet/25 blur-[100px]" />
             <div aria-hidden className="absolute left-1/2 top-1/2 aspect-square h-[92%] max-h-[640px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/[0.06]" />
             <div aria-hidden className="absolute left-1/2 top-1/2 aspect-square h-[70%] max-h-[480px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/[0.05]" />
             <EmblemField className="absolute inset-0" delay={0.9} />
@@ -41,9 +41,9 @@ export function Hero() {
               </span>
               Taking on new projects · {site.city}, {site.country}
             </motion.p>
-            <h1 className="h-display text-[3.1rem] min-[400px]:text-[3.6rem] sm:text-[5rem] lg:text-[5.4rem] xl:text-[6.4rem]">
+            <h1 className="h-display text-[3.1rem] min-[400px]:text-[3.6rem] sm:text-[5rem] lg:text-[4.6rem] xl:text-[5.4rem]">
               <RiseText text="One group." className="block" delay={1.25} />
-              <RiseText text="Every capability." className="serif-accent text-gradient block pr-[0.06em] text-[1.06em] leading-[1]" delay={1.4} />
+              <RiseText text="Every capability." className="serif-accent text-gradient block pr-[0.06em] sm:whitespace-nowrap text-[1.06em] leading-[1]" delay={1.4} />
             </h1>
             <motion.p className="mt-7 max-w-xl text-base leading-relaxed text-white/65 sm:text-lg" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1, delay: 1.7, ease }}>
               Brand design, websites and apps, AI automation and digital marketing. Four specialist companies, one team, one point of contact.

@@ -5,7 +5,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { Faq } from "@/components/Faq";
 import { Reveal } from "@/components/motion";
 import { ProcessSteps } from "@/components/ProcessSteps";
-import { ArrowRight, Button, SectionHeading, WhatsAppIcon } from "@/components/ui";
+import { ArrowRight, Button, Icon, SectionHeading, WhatsAppIcon } from "@/components/ui";
 import { companyBySlug, needs, serviceBySlug, services, servicesFor, site, waLink } from "@/content/site";
 import { pageMeta } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
@@ -49,22 +49,35 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             <p className="eyebrow text-violet"><span className="h-px w-6 bg-violet" />Ideal for</p>
             <ul className="mt-5 flex flex-wrap gap-2">
               {s.idealFor.map((x) => (
-                <li key={x} className="rounded-full border border-ink/15 bg-white px-4 py-2 text-[0.95rem]">{x}</li>
+                <li key={x} className="inline-flex items-center gap-2 rounded-full border border-ink/10 bg-white px-4 py-2 text-[0.95rem] shadow-[0_8px_20px_-16px_rgba(7,7,10,0.4)]"><Icon name="check" className="h-4 w-4 text-violet" />{x}</li>
               ))}
             </ul>
           </div>
+          <ul className="mt-12 grid gap-3 sm:grid-cols-3">
+            {[
+              { i: "quote", t: "Fixed written quote" },
+              { i: "contact", t: "One point of contact" },
+              { i: "key", t: "You own everything" },
+            ].map((x) => (
+              <li key={x.t} className="flex items-center gap-3 rounded-2xl bg-paper-2 px-4 py-3.5 text-sm font-medium">
+                <span className="grid h-8 w-8 shrink-0 place-items-center rounded-xl bg-white text-violet"><Icon name={x.i} className="h-4 w-4" /></span>
+                {x.t}
+              </li>
+            ))}
+          </ul>
         </Reveal>
-        <Reveal delay={0.1} className="rounded-[1.75rem] bg-ink p-8 text-white sm:p-10">
-          <p className="eyebrow text-violet-3">What&apos;s included</p>
-          <ul className="mt-6 space-y-4">
-            {s.includes.map((x) => (
-              <li key={x} className="flex gap-4 border-b border-white/10 pb-4 last:border-0 last:pb-0">
-                <svg viewBox="0 0 20 20" className="mt-0.5 h-5 w-5 shrink-0" aria-hidden><circle cx="10" cy="10" r="9" fill={c.accent} opacity=".2" /><path d="m6 10.5 2.5 2.5L14 7.5" stroke={c.accent} strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
+        <Reveal delay={0.1} className="noise relative overflow-hidden rounded-[1.75rem] bg-ink p-8 text-white ring-hairline sm:p-10">
+          <div aria-hidden className="absolute -right-20 -top-20 h-60 w-60 rounded-full opacity-40 blur-[80px]" style={{ background: c.accent }} />
+          <p className="eyebrow relative text-violet-3">What&apos;s included</p>
+          <ul className="relative mt-6 space-y-4">
+            {s.includes.map((x, i) => (
+              <li key={x} className="flex items-baseline gap-4 border-b border-white/10 pb-4 last:border-0 last:pb-0">
+                <span className="w-6 shrink-0 font-mono text-xs" style={{ color: c.accent }}>{String(i + 1).padStart(2, "0")}</span>
                 <span className="text-white/85">{x}</span>
               </li>
             ))}
           </ul>
-          <p className="mt-8 text-sm text-white/50">Delivered by {c.name}, part of {site.name}.</p>
+          <p className="relative mt-8 text-sm text-white/50">Delivered by {c.name}, part of {site.name}.</p>
         </Reveal>
       </section>
 
@@ -88,7 +101,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           <p className="eyebrow text-muted">Related services</p>
           <div className="mt-5 grid gap-3 sm:grid-cols-3">
             {related.map((r) => (
-              <Link key={r.slug} href={`/services/${r.slug}/`} className="group rounded-2xl border border-ink/[0.07] bg-white shadow-[0_12px_30px_-22px_rgba(7,7,10,0.3)] p-6 transition-colors hover:border-ink/30">
+              <Link key={r.slug} href={`/services/${r.slug}/`} className="group lift card-light relative overflow-hidden rounded-2xl p-6">
+                <span aria-hidden className="absolute inset-x-0 top-0 h-[3px] origin-left scale-x-0 transition-transform duration-500 group-hover:scale-x-100" style={{ background: c.accent }} />
                 <span className="flex items-center justify-between font-semibold">{r.name}<ArrowRight className="transition-transform group-hover:translate-x-1" /></span>
                 <span className="mt-2 block text-sm text-muted">{r.summary}</span>
               </Link>

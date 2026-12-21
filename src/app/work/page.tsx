@@ -19,7 +19,7 @@ export default function WorkPage() {
           const co = companies.find((c) => c.slug === w.company)!;
           return (
             <Reveal key={w.title} delay={(i % 2) * 0.08} as="article">
-              <div className="group h-full overflow-hidden card-light">
+              <div className="group lift h-full overflow-hidden card-light">
                 <div className="relative h-64 overflow-hidden bg-ink sm:h-80">
                   <div aria-hidden className="grid-lines absolute inset-0" />
                   <div aria-hidden className="absolute -right-16 -top-16 h-80 w-80 rounded-full opacity-50 blur-[90px] transition-transform duration-700 group-hover:scale-125" style={{ background: co.accent }} />
@@ -36,8 +36,7 @@ export default function WorkPage() {
                 <div className="p-8 sm:p-10">
                   <p className="text-sm text-muted">{w.client} · <span style={{ color: co.accent }}>{co.name}</span></p>
                   <h2 className="mt-3 text-3xl font-medium tracking-[-0.03em] sm:text-4xl">{w.title}</h2>
-                  <h2 className="mt-3 text-3xl font-medium tracking-[-0.03em] sm:text-4xl">{w.title}</h2>
-                  <p className="mt-4 text-lg leading-relaxed">{w.summary}</p>
+                  <p className="mt-4 text-lg leading-relaxed text-ink/75">{w.summary}</p>
                   <ul className="mt-6 flex flex-wrap gap-2">
                     {w.tags.map((t) => (
                       <li key={t} className="rounded-full bg-paper-2 px-3 py-1.5 text-sm">{t}</li>

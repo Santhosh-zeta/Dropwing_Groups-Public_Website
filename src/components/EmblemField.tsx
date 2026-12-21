@@ -42,14 +42,14 @@ export function EmblemField({
     img.src = "/brand/emblem-white.png";
 
     function sample() {
-      const sw = 150;
+      const sw = 220;
       const sh = Math.round((img.height / img.width) * sw);
       const off = document.createElement("canvas");
       off.width = sw; off.height = sh;
       const o = off.getContext("2d")!;
       o.drawImage(img, 0, 0, sw, sh);
       const d = o.getImageData(0, 0, sw, sh).data;
-      const step = (small ? 2.6 : 1.85) / Math.sqrt(density);
+      const step = (small ? 2.3 : 1.55) / Math.sqrt(density);
       const out: { x: number; y: number; h: number }[] = [];
       for (let y = 0; y < sh; y += step) {
         for (let x = 0; x < sw; x += step) {
@@ -84,7 +84,7 @@ export function EmblemField({
           x: reduce ? tx : cx + Math.cos(a) * rr,
           y: reduce ? ty : cy + Math.sin(a) * rr,
           tx, ty, vx: 0, vy: 0,
-          s: (0.55 + Math.random() * 0.9) * (small ? 1.15 : 1),
+          s: (1.1 + Math.random() * 1.1) * (small ? 1.1 : 1),
           h: n.h,
           ph: Math.random() * Math.PI * 2,
         };
@@ -122,8 +122,8 @@ export function EmblemField({
 
         const fx = (p.tx - (cx - unit / 2)) / unit; // 0..1 across the emblem
         const band = Math.max(0, 1 - Math.abs(fx - sweep) * 5);
-        const tw = 0.55 + 0.45 * Math.sin(t * 2.2 + p.ph * 3);
-        const a = Math.min(1, (0.28 + p.h * 0.45) * tw + band * 0.55) * intensity;
+        const tw = 0.7 + 0.3 * Math.sin(t * 2.2 + p.ph * 3);
+        const a = Math.min(1, (0.5 + p.h * 0.35) * tw + band * 0.5) * intensity;
         // white at the core, violet towards the edges and the lower half
         const vy = (p.ty - (cy - unit / 2)) / unit;
         const r = Math.round(196 + (255 - 196) * (1 - vy) * 0.6 + band * 40);

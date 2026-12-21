@@ -10,7 +10,7 @@ import { Faq } from "@/components/Faq";
 import { CtaBand } from "@/components/CtaBand";
 import { Aurora } from "@/components/Wings";
 import { Reveal, Counter, Spotlight } from "@/components/motion";
-import { SectionHeading, ArrowRight, ArrowUpRight } from "@/components/ui";
+import { SectionHeading, ArrowRight, ArrowUpRight, Icon, principleIcons } from "@/components/ui";
 import { audiences, companies, faqs, industries, principles, services, site, work } from "@/content/site";
 
 export default function Home() {
@@ -130,8 +130,11 @@ export default function Home() {
           <div className="mt-14 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {principles.map((p, i) => (
               <Reveal key={p.title} delay={(i % 3) * 0.07}>
-                <Spotlight className="card-light h-full p-8 sm:p-10" color="rgba(91,43,214,0.08)">
-                  <span className="grid h-11 w-11 place-items-center rounded-full bg-ink font-mono text-xs text-white">0{i + 1}</span>
+                <Spotlight className="card-light lift group h-full p-8 sm:p-10" color="rgba(91,43,214,0.08)">
+                  <div className="flex items-center justify-between">
+                    <span className="grid h-12 w-12 place-items-center rounded-2xl bg-ink text-white transition-colors duration-500 group-hover:bg-violet"><Icon name={principleIcons[i]} /></span>
+                    <span className="font-mono text-xs text-ink/30">0{i + 1}</span>
+                  </div>
                   <h3 className="mt-10 text-2xl font-medium tracking-[-0.03em]">{p.title}</h3>
                   <p className="mt-3 leading-relaxed text-muted">{p.text}</p>
                 </Spotlight>
@@ -154,7 +157,7 @@ export default function Home() {
             const co = companies.find((c) => c.slug === w.company)!;
             return (
               <Reveal key={w.title} delay={i * 0.08}>
-                <Link href="/work/" className="group block h-full overflow-hidden rounded-[2rem] bg-ink text-white">
+                <Link href="/work/" className="group block h-full overflow-hidden rounded-[2rem] bg-ink text-white ring-hairline transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-1">
                   <div className="relative h-64 overflow-hidden sm:h-80">
                     <div aria-hidden className="grid-lines absolute inset-0" />
                     <div aria-hidden className="absolute -right-10 -top-10 h-80 w-80 rounded-full opacity-50 blur-[90px] transition-transform duration-1000 group-hover:scale-150" style={{ background: co.accent }} />

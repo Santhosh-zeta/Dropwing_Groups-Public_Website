@@ -21,8 +21,8 @@ export default function IndustriesPage() {
         {industries.map((ind, i) => (
           <Reveal key={ind.slug} delay={(i % 2) * 0.06}>
             <article id={ind.slug} className="h-full scroll-mt-28">
-              <Spotlight className="h-full card-light p-8 sm:p-10">
-                <span className="font-mono text-sm text-violet">0{i + 1}</span>
+              <Spotlight className="h-full card-light lift p-8 sm:p-10">
+                <span className="grid h-10 w-10 place-items-center rounded-full bg-violet-soft font-mono text-xs text-violet">0{i + 1}</span>
                 <h2 className="mt-4 text-3xl font-medium tracking-[-0.03em]">{ind.name}</h2>
                 <p className="mt-4 text-muted"><span className="font-medium text-ink">The challenge. </span>{ind.problem}</p>
                 <p className="mt-3 text-muted"><span className="font-medium text-ink">What we do. </span>{ind.solution}</p>
@@ -46,9 +46,9 @@ export default function IndustriesPage() {
         ))}
       </section>
       <section className="container-x pb-20">
-        <Link href="/contact/" className="group flex flex-col justify-between gap-4 rounded-[1.75rem] bg-paper-2 p-8 sm:flex-row sm:items-center sm:p-10">
+        <Link href="/contact/" className="group noise relative flex flex-col justify-between gap-4 overflow-hidden rounded-[1.75rem] bg-ink p-8 text-white sm:flex-row sm:items-center sm:p-10">
           <span className="text-2xl font-medium tracking-[-0.03em]">Don&apos;t see your industry? We probably still fit.</span>
-          <span className="inline-flex items-center gap-2 font-medium">Tell us about it <ArrowRight className="transition-transform group-hover:translate-x-1" /></span>
+          <span className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-3 font-medium text-ink transition-colors group-hover:bg-violet-3">Tell us about it <ArrowRight className="transition-transform group-hover:translate-x-1" /></span>
         </Link>
       </section>
       <CtaBand />

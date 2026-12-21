@@ -12,6 +12,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { organizationLd } from "@/lib/seo";
 import { WhatsAppIcon } from "@/components/ui";
 import { SmoothScroll } from "@/components/SmoothScroll";
+import { ScrollProgress } from "@/components/ScrollProgress";
 
 // Set NEXT_PUBLIC_PREVIEW=1 when building for preview.dropwinggroups.com so it never competes with the live site in search.
 const isPreview = process.env.NEXT_PUBLIC_PREVIEW === "1";
@@ -55,6 +56,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </div>
         </div>
         <SmoothScroll />
+        <ScrollProgress />
         <MotionProvider>
           <Header />
           <main id="main">{children}</main>

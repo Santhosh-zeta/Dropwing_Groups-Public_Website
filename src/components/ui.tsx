@@ -29,6 +29,26 @@ export function WhatsAppIcon({ className = "" }: { className?: string }) {
   );
 }
 
+const ICONS: Record<string, string> = {
+  contact: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 8a7 7 0 0 1 14 0",
+  quote: "M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6",
+  key: "M15 9a4 4 0 1 1-3.9 4.9L4 14v3h3v2h3l1.1-1.1M15 9h.01",
+  lock: "M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3M12 15v2",
+  search: "M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm9 2-4-4",
+  support: "M4 13a8 8 0 0 1 16 0M4 13v3a2 2 0 0 0 2 2h1v-6H6a2 2 0 0 0-2 2Zm16 0v3a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2ZM17 18c0 2-2 3-5 3",
+  check: "m5 12.5 4.5 4.5L19 7.5",
+  spark: "M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6",
+};
+export const principleIcons = ["contact", "quote", "key", "lock", "search", "support"];
+
+export function Icon({ name, className = "" }: { name: string; className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden className={cn("h-5 w-5", className)}>
+      <path d={ICONS[name] ?? ICONS.spark} stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
 type BtnProps = {
   href: string;
   children: ReactNode;
@@ -41,7 +61,7 @@ export function Button({ href, children, variant = "primary", className, externa
   const base =
     "group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full px-7 py-4 text-[0.95rem] font-medium transition-all duration-300 will-change-transform active:scale-[0.98]";
   const styles = {
-    primary: "bg-gradient-to-b from-[#7c55ea] to-violet text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.3),0_14px_40px_-12px_rgba(91,43,214,0.9)] hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.35),0_20px_50px_-12px_rgba(124,85,234,1)]",
+    primary: "btn-shine bg-gradient-to-b from-[#7c55ea] to-violet text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.3),0_14px_40px_-12px_rgba(91,43,214,0.9)] hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.35),0_20px_50px_-12px_rgba(124,85,234,1)]",
     light: "bg-white text-ink hover:bg-paper-2",
     dark: "bg-ink text-white hover:bg-ink-3",
     ghost: "border border-white/15 bg-white/[0.04] text-white backdrop-blur hover:border-white/40 hover:bg-white/10",

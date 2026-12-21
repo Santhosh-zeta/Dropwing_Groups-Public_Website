@@ -52,6 +52,9 @@ export function Footer() {
             ))}
             <Link href="/privacy/" className="hover:text-white">Privacy</Link>
             <Link href="/terms/" className="hover:text-white">Terms</Link>
+            <a href="#main" className="group inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-white/80 transition-colors hover:border-white/40 hover:text-white">
+              Back to top <ArrowUpRight className="h-3.5 w-3.5 -rotate-45 transition-transform group-hover:-translate-y-0.5" />
+            </a>
           </div>
         </div>
       </div>

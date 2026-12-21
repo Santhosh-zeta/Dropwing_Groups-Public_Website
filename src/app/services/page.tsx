@@ -19,7 +19,7 @@ export default function ServicesPage() {
       <section className="container-x py-20 sm:py-28">
         {companies.map((c) => (
           <div key={c.slug} className="grid gap-8 border-t border-ink/10 py-14 first:border-t-0 first:pt-0 lg:grid-cols-[0.8fr_1.2fr]">
-            <Reveal>
+            <Reveal className="lg:sticky lg:top-32 lg:self-start">
               <p className="eyebrow" style={{ color: c.accent }}>{c.discipline}</p>
               <h2 className="mt-4 text-3xl font-medium tracking-[-0.03em] sm:text-4xl">{c.name}</h2>
               <p className="mt-3 max-w-sm text-muted">{c.oneLiner}</p>
