@@ -2,6 +2,7 @@ import Link from "next/link";
 import { companies, site, services, waLink } from "@/content/site";
 import { Logo } from "./Logo";
 import { ArrowUpRight } from "./ui";
+import { Year } from "./Year";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -42,7 +43,7 @@ export function Footer() {
 
         <div className="mt-6 flex flex-col gap-6 border-t border-white/10 pt-8 text-sm text-muted-dark md:flex-row md:items-center md:justify-between">
           <p>
-            © {year} {site.name}. Registered MSME, {site.udyam}. Est. {site.founded}, {site.city}.
+            © <Year initial={year} /> {site.name}. Registered MSME, {site.udyam}. Est. {site.founded}, {site.city}.
           </p>
           <div className="flex flex-wrap items-center gap-5">
             {Object.entries(site.social).map(([k, v]) => (

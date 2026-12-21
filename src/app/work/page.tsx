@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Our Work",
-  description: "Selected projects from Dropwing Groups: operations platforms, logistics software, ordering apps and brand identities, built by Fenixa Solutions and Dropwing Design Studio.",
+  description: "Projects by Dropwing Groups, including InternalX, the ICMS courier platform, the Kunti Rolls ordering app and event brand identities.",
   path: "/work/",
 });
 

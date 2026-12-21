@@ -7,7 +7,7 @@ import { Reveal } from "@/components/motion";
 import { ProcessSteps } from "@/components/ProcessSteps";
 import { ArrowRight, Button, Icon, SectionHeading, WhatsAppIcon } from "@/components/ui";
 import { companyBySlug, needs, serviceBySlug, services, servicesFor, site, waLink } from "@/content/site";
-import { pageMeta } from "@/lib/seo";
+import { metaDesc, pageMeta } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
 
 export const dynamicParams = false;
@@ -17,7 +17,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const s = serviceBySlug((await params).slug)!;
-  return pageMeta({ title: `${s.name} in Chennai & Worldwide`, description: `${s.summary} ${s.intro}`.slice(0, 158), path: `/services/${s.slug}/` });
+  return pageMeta({ title: s.name.length <= 28 ? `${s.name} in Chennai & Worldwide` : `${s.name} in Chennai`, description: metaDesc(s.summary, s.intro), path: `/services/${s.slug}/` });
 }
 
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {

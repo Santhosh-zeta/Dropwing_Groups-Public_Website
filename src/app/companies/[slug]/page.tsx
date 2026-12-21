@@ -7,7 +7,7 @@ import { Faq } from "@/components/Faq";
 import { Reveal, Spotlight } from "@/components/motion";
 import { ArrowRight, ArrowUpRight, Button, Icon, SectionHeading } from "@/components/ui";
 import { companies, companyBySlug, needs, people, servicesFor, site } from "@/content/site";
-import { pageMeta } from "@/lib/seo";
+import { metaDesc, pageMeta } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
 import { ToolStack } from "@/components/ToolStack";
 
@@ -18,7 +18,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const c = companyBySlug((await params).slug)!;
-  return pageMeta({ title: `${c.name}: ${c.discipline}`, description: `${c.oneLiner} ${c.pitch}`.slice(0, 158), path: `/companies/${c.slug}/` });
+  return pageMeta({ title: `${c.name}: ${c.discipline}`, description: metaDesc(c.oneLiner, c.pitch), path: `/companies/${c.slug}/` });
 }
 
 export default async function CompanyPage({ params }: { params: Promise<{ slug: string }> }) {

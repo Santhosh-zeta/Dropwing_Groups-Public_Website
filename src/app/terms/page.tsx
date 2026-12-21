@@ -2,7 +2,7 @@ import { PageHero } from "@/components/PageHero";
 import { site } from "@/content/site";
 import { pageMeta } from "@/lib/seo";
 
-export const metadata = pageMeta({ title: "Terms of Use", description: "Terms for using the Dropwing Groups website.", path: "/terms/" });
+export const metadata = pageMeta({ title: "Terms of Use", description: "The terms that apply when you use the Dropwing Groups website, including content, intellectual property, links and liability.", path: "/terms/" });
 
 export default function Terms() {
   return (

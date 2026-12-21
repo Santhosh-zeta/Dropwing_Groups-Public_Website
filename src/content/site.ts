@@ -12,7 +12,7 @@ export const site = {
   url: "https://dropwinggroups.com",
   tagline: "One group. Every capability your business needs to grow.",
   description:
-    "Dropwing Groups is a Chennai-based group of four companies covering brand design, software and apps, AI automation and digital marketing, with one team and one point of contact for businesses in India and worldwide.",
+    "Dropwing Groups is a Chennai group of four companies for brand design, software and apps, AI and automation, and digital marketing, with one point of contact.",
   founded: "2025",
   foundingMonth: "January 2025",
   city: "Chennai",

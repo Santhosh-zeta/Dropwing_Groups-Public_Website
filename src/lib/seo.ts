@@ -11,6 +11,18 @@ export function pageMeta({ title, description, path, image = "/og.png" }: { titl
   };
 }
 
+/** Meta description from whole sentences only, kept under ~160 characters. */
+export function metaDesc(...parts: string[]) {
+  const sentences = parts.join(" ").match(/[^.!?]+[.!?]+/g) ?? [parts.join(" ")];
+  let out = "";
+  for (const s of sentences) {
+    const next = (out + " " + s.trim()).trim();
+    if (next.length > 160) break;
+    out = next;
+  }
+  return out || sentences[0].trim().slice(0, 157) + "…";
+}
+
 export const orgId = `${site.url}/#organization`;
 
 export const organizationLd = {
@@ -33,8 +45,8 @@ export const organizationLd = {
       areaServed: [{ "@type": "City", name: "Chennai" }, { "@type": "Country", name: "India" }, "Worldwide"],
       identifier: { "@type": "PropertyValue", propertyID: "Udyam Registration Number", value: site.udyam },
       sameAs: Object.values(site.social),
-      contactPoint: [{ "@type": "ContactPoint", contactType: "sales", email: site.email, telephone: `+${site.whatsapp}`, availableLanguage: ["English", "Tamil", "Hindi"] }],
-      knowsAbout: ["Brand identity design", "Website development", "Mobile app development", "Custom software", "Cybersecurity", "AI automation", "Chatbots", "SEO", "Generative engine optimisation", "Digital marketing"],
+      contactPoint: [{ "@type": "ContactPoint", contactType: "sales", email: site.email, telephone: `+${site.whatsapp}`, availableLanguage: ["English"] }],
+      knowsAbout: ["Brand identity design", "Packaging design", "UI/UX design", "Website development", "Mobile app development", "Custom software", "DevSecOps", "Cloud migration", "Penetration testing", "AI agents", "Retrieval-augmented generation", "Machine learning", "Computer vision", "Workflow automation", "SEO", "Generative engine optimisation", "Digital marketing"],
       subOrganization: companies.map((c) => ({
         "@type": "Organization",
         "@id": `${site.url}/companies/${c.slug}/#org`,

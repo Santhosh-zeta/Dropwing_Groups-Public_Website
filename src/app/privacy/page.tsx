@@ -2,7 +2,7 @@ import { PageHero } from "@/components/PageHero";
 import { site } from "@/content/site";
 import { pageMeta } from "@/lib/seo";
 
-export const metadata = pageMeta({ title: "Privacy Policy", description: "How Dropwing Groups collects, uses and protects your information.", path: "/privacy/" });
+export const metadata = pageMeta({ title: "Privacy Policy", description: "How Dropwing Groups collects, uses and protects the information you share through this website, our contact form, WhatsApp and email.", path: "/privacy/" });
 
 export default function Privacy() {
   return (

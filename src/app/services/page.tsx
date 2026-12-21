@@ -7,8 +7,8 @@ import { companies, servicesFor } from "@/content/site";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Services: Branding, Websites, Apps, AI & Marketing",
-  description: "Every service from Dropwing Groups in one place: logo and brand design, website and app development, custom software, cybersecurity, AI chatbots, automation, SEO, GEO, ads and social media.",
+  title: "Services: Branding, Web, Apps, AI & Marketing",
+  description: "All 36 Dropwing Groups services: branding and design, websites and apps, DevSecOps and cloud, AI agents and RAG, SEO, ads and social media.",
   path: "/services/",
 });
 
