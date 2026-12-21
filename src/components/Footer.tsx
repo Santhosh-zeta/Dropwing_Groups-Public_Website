@@ -53,7 +53,7 @@ export function Footer() {
 
         <div className="mt-6 flex flex-col gap-6 border-t border-white/10 pt-8 text-sm text-muted-dark md:flex-row md:items-center md:justify-between">
           <p className="md:max-w-[28rem]">
-            © <Year initial={year} /> {site.name}. Registered MSME, {site.udyam}. Est. {site.founded}, {site.city}.
+            © <Year initial={year} /> {site.name}. Registered MSME, <span className="whitespace-nowrap">{site.udyam}</span>. Est. {site.founded}, {site.city}.
           </p>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-3 md:shrink-0">
             {Object.entries(site.social).map(([k, v]) => (

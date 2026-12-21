@@ -14,6 +14,7 @@ export function ContactForm() {
   const [picked, setPicked] = useState<string[]>([]);
   const [state, setState] = useState<State>("idle");
   const [summary, setSummary] = useState("");
+  const [all, setAll] = useState(false);
 
   useEffect(() => {
     const n = params.get("needs");
@@ -65,7 +66,7 @@ export function ContactForm() {
       <fieldset>
         <legend className="flex items-center gap-3 text-sm font-medium"><span className="grid h-7 w-7 place-items-center rounded-full bg-ink font-mono text-[11px] text-white">01</span>What do you need? <span className="text-muted">(pick any)</span></legend>
         <div className="mt-4 flex flex-wrap gap-2">
-          {needs.map((n) => {
+          {needs.map((n, idx) => {
             const on = picked.includes(n.id);
             const co = companies.find((c) => c.slug === n.company)!;
             return (
@@ -74,13 +75,18 @@ export function ContactForm() {
                 type="button"
                 aria-pressed={on}
                 onClick={() => toggle(n.id)}
-                className={cn("inline-flex items-center gap-2 rounded-full border px-3.5 py-2 text-sm transition-colors", on ? "border-ink bg-ink text-white shadow-[0_10px_24px_-12px_rgba(7,7,10,0.6)]" : "border-ink/15 bg-paper hover:border-ink/40 hover:bg-white")}
+                className={cn("items-center gap-2 rounded-full border px-3.5 py-2 text-sm transition-colors sm:inline-flex", idx < 10 || all || on ? "inline-flex" : "hidden", on ? "border-ink bg-ink text-white shadow-[0_10px_24px_-12px_rgba(7,7,10,0.6)]" : "border-ink/15 bg-paper hover:border-ink/40 hover:bg-white")}
               >
                 <span className="h-1.5 w-1.5 rounded-full" style={{ background: co.accent }} />
                 {n.label}
               </button>
             );
           })}
+          {!all && (
+            <button type="button" onClick={() => setAll(true)} className="inline-flex items-center rounded-full border border-dashed border-ink/25 px-3.5 py-2 text-sm text-muted sm:hidden">
+              +{needs.length - 10} more
+            </button>
+          )}
         </div>
       </fieldset>
 

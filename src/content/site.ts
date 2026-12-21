@@ -29,7 +29,7 @@ export const site = {
     instagram: "https://www.instagram.com/dropwinggroups",
     facebook: "https://www.facebook.com/dropwinggroups",
   },
-  hours: "Monday to Saturday, 10:00 to 19:00 IST",
+  hours: "Monday to Saturday, 10:00 to 19:00 IST", // CHECK: confirm working hours and the "reply within one working day" promise
 };
 
 export const waLink = (text = "Hi Dropwing Groups, I'd like to discuss a project.") =>

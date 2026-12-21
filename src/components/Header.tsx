@@ -135,7 +135,7 @@ export function Header() {
       <AnimatePresence>
         {open && (
           <motion.div
-            className="fixed inset-0 -z-10 overflow-y-auto bg-ink lg:hidden"
+            className="fixed inset-0 -z-10 overflow-y-auto overflow-x-hidden bg-ink lg:hidden"
             initial={{ clipPath: "circle(0% at 92% 6%)" }}
             animate={{ clipPath: "circle(150% at 92% 6%)" }}
             exit={{ clipPath: "circle(0% at 92% 6%)" }}

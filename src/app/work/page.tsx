@@ -31,7 +31,7 @@ export default function WorkPage() {
                   </div>
                 </div>
                 <div className="p-8 sm:p-10">
-                  <p className="text-sm text-muted">{w.client} · <span style={{ color: co.accent }}>{co.name}</span></p>
+                  <p className="text-sm text-muted">{w.client}{!w.client.includes(co.name) && <> · <span style={{ color: co.accent }}>{co.name}</span></>}</p>
                   <h2 className="mt-3 text-3xl font-medium tracking-[-0.03em] sm:text-4xl">{w.title}</h2>
                   <p className="mt-4 text-lg leading-relaxed text-ink/75">{w.summary}</p>
                   <ul className="mt-6 flex flex-wrap gap-2">
