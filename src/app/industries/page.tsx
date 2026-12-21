@@ -17,7 +17,7 @@ export default function IndustriesPage() {
   return (
     <>
       <PageHero eyebrow="Industries" title="Made for how" accent="your business works." crumbs={[{ href: "/industries/", label: "Industries" }]} lead="Different businesses need different things. Here is what we usually build for each, and which companies in the group handle it." />
-      <section className="container-x grid gap-4 py-20 sm:py-28 md:grid-cols-2">
+      <section className="container-x grid gap-4 py-14 sm:py-28 md:grid-cols-2">
         {industries.map((ind, i) => (
           <Reveal key={ind.slug} delay={(i % 2) * 0.06}>
             <article id={ind.slug} className="h-full scroll-mt-28">

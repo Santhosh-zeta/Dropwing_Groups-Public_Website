@@ -25,7 +25,7 @@ export default function AboutPage() {
     <>
       <PageHero eyebrow="About us" title="Built in Chennai." accent="Built to last." crumbs={[{ href: "/about/", label: "About" }]} lead="Dropwing Groups brings design, software, AI and marketing under one roof, so businesses get one dependable team instead of five separate vendors." />
 
-      <section className="container-x grid gap-14 py-20 sm:py-28 lg:grid-cols-[1.1fr_0.9fr]">
+      <section className="container-x grid gap-14 py-14 sm:py-28 lg:grid-cols-[1.1fr_0.9fr]">
         <Reveal className="space-y-6 text-lg leading-relaxed text-ink/80">
           <p className="text-[1.6rem] font-medium leading-snug tracking-tight text-ink sm:text-[2.1rem]">
             We started Dropwing Groups in {site.foundingMonth} with a simple observation: good businesses lose time and money coordinating people who never talk to each other.
@@ -78,7 +78,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="container-x py-20 sm:py-28">
+      <section className="container-x py-14 sm:py-28">
         <SectionHeading eyebrow="What we stand for" title={<>Values we <span className="serif-accent text-violet">work by.</span></>} />
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {principles.map((p, i) => (

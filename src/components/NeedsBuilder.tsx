@@ -7,6 +7,7 @@ import { ArrowRight, cn } from "./ui";
 
 export function NeedsBuilder() {
   const [picked, setPicked] = useState<string[]>(["website", "seo"]);
+  const [all, setAll] = useState(false);
   const router = useRouter();
   const team = useMemo(() => companies.filter((c) => needs.some((n) => picked.includes(n.id) && n.company === c.slug)), [picked]);
   const toggle = (id: string) => setPicked((p) => (p.includes(id) ? p.filter((x) => x !== id) : [...p, id]));
@@ -16,7 +17,7 @@ export function NeedsBuilder() {
       <div className="card-light p-6 sm:p-8">
         <p className="text-sm font-medium text-muted">Tap everything you need</p>
         <div className="mt-5 flex flex-wrap gap-2.5">
-          {needs.map((n) => {
+          {needs.map((n, idx) => {
             const on = picked.includes(n.id);
             const co = companies.find((c) => c.slug === n.company)!;
             return (
@@ -26,7 +27,8 @@ export function NeedsBuilder() {
                 aria-pressed={on}
                 onClick={() => toggle(n.id)}
                 className={cn(
-                  "inline-flex items-center gap-2 rounded-full border px-4 py-2.5 text-[0.95rem] transition-all duration-200",
+                  "items-center gap-2 rounded-full border px-3.5 py-2 text-[0.92rem] transition-all duration-200 sm:inline-flex sm:px-4 sm:py-2.5 sm:text-[0.95rem]",
+                  idx < 8 || all || on ? "inline-flex" : "hidden",
                   on ? "border-ink bg-ink text-white" : "border-ink/15 bg-paper text-ink hover:border-ink/40",
                 )}
               >
@@ -35,12 +37,17 @@ export function NeedsBuilder() {
               </button>
             );
           })}
+          {!all && (
+            <button type="button" onClick={() => setAll(true)} className="inline-flex items-center rounded-full border border-dashed border-ink/25 px-3.5 py-2 text-[0.92rem] text-muted sm:hidden">
+              +{needs.length - 8} more
+            </button>
+          )}
         </div>
       </div>
 
       <div className="flex flex-col rounded-[1.75rem] bg-ink p-6 text-white sm:p-8">
         <p className="text-sm text-white/50">Your Dropwing team</p>
-        <div className="mt-5 min-h-[180px] space-y-2">
+        <div className="mt-5 min-h-[120px] space-y-2 sm:min-h-[180px]">
           <AnimatePresence initial={false}>
             {team.length === 0 && (
               <motion.p key="empty" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="text-white/50">

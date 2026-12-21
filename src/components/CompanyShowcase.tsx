@@ -55,24 +55,30 @@ export function CompanyShowcase() {
         </div>
       </div>
 
-      <div className="space-y-3 bg-ink px-3 py-20 lg:hidden">
+      <div className="bg-ink py-16 lg:hidden">
         <div className="container-x mb-8">
           <p className="eyebrow text-violet-3"><span className="h-px w-6 bg-violet-3" />The group</p>
           <h2 className="h-display mt-5 text-[2.6rem] text-white sm:text-6xl">
             Four companies. <span className="serif-accent text-violet-3">One team.</span>
           </h2>
         </div>
-        {companies.map((c, i) => (
-          <div key={c.slug} className="h-[560px] sm:h-[600px]">
-            <Panel c={c} i={i} />
+        <div className="container-x">
+          <div className="rail pb-2">
+            {companies.map((c, i) => (
+              <div key={c.slug} className="w-[86vw] max-w-[440px]">
+                <Panel c={c} i={i} max={4} />
+              </div>
+            ))}
           </div>
-        ))}
+          <p className="mt-5 flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-white/40">Swipe to see all four <ArrowRight className="h-3 w-3" /></p>
+        </div>
       </div>
     </>
   );
 }
 
-function Panel({ c, i }: { c: Company; i: number }) {
+function Panel({ c, i, max = 6 }: { c: Company; i: number; max?: number }) {
+  const list = servicesFor(c.slug);
   return (
     <article className="group relative flex h-full w-full shrink-0 flex-col overflow-hidden rounded-[2rem] border border-white/10 bg-ink-2 p-7 text-white sm:p-10 lg:w-[64vw] lg:max-w-[980px]">
       <div aria-hidden className="absolute -right-24 -top-24 h-[28rem] w-[28rem] rounded-full opacity-40 blur-[110px] transition-opacity duration-700 group-hover:opacity-60" style={{ background: c.accent }} />
@@ -86,11 +92,11 @@ function Panel({ c, i }: { c: Company; i: number }) {
         </div>
         <span className="glass rounded-full px-3 py-1.5 text-xs text-white/70">{c.discipline}</span>
       </div>
-      <div className="relative mt-auto grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
+      <div className="relative mt-10 grid gap-6 sm:gap-8 lg:mt-auto lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
         <div>
-          <h3 className="h-display text-[2.4rem] sm:text-6xl">{c.name}</h3>
-          <p className="mt-4 max-w-md text-lg leading-relaxed text-white/65">{c.oneLiner}</p>
-          <div className="mt-8 flex flex-wrap gap-3">
+          <h3 className="h-display text-[2.1rem] sm:text-6xl">{c.name}</h3>
+          <p className="mt-3 max-w-md text-lg leading-relaxed text-white/65">{c.oneLiner}</p>
+          <div className="mt-6 flex flex-wrap gap-3 sm:mt-8">
             <Link href={`/companies/${c.slug}/`} className="group/b inline-flex items-center gap-2 rounded-full bg-white px-5 py-3 text-sm font-medium text-ink">
               Explore {c.short} <ArrowRight className="transition-transform group-hover/b:translate-x-1" />
             </Link>
@@ -102,7 +108,7 @@ function Panel({ c, i }: { c: Company; i: number }) {
           </div>
         </div>
         <ul className="space-y-0 divide-y divide-white/10 border-y border-white/10">
-          {servicesFor(c.slug).map((s) => (
+          {list.slice(0, max).map((s) => (
             <li key={s.slug}>
               <Link href={`/services/${s.slug}/`} className="group/s flex items-center justify-between py-3 text-[0.95rem] text-white/75 transition-colors hover:text-white">
                 <span className="flex items-center gap-3"><Icon name={s.slug} className="h-4 w-4 text-white/40 transition-colors group-hover/s:text-white" />{s.name}</span>
@@ -110,6 +116,13 @@ function Panel({ c, i }: { c: Company; i: number }) {
               </Link>
             </li>
           ))}
+          {list.length > max && (
+            <li>
+              <Link href={`/companies/${c.slug}/`} className="flex items-center justify-between py-3 text-[0.95rem] font-medium text-white transition-colors hover:text-violet-3">
+                +{list.length - max} more services <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
+            </li>
+          )}
         </ul>
       </div>
     </article>

@@ -149,13 +149,13 @@ const tiles: Tile[] = [
 
 export function ServiceBento() {
   return (
-    <div className="grid gap-3 lg:grid-cols-12">
+    <div className="rail lg:mx-0 lg:grid lg:grid-cols-12 lg:gap-3 lg:overflow-visible lg:px-0">
       {tiles.map((t, i) => {
         const co = companies.find((c) => c.slug === t.company)!;
         return (
           <motion.div
             key={t.title}
-            className={t.span}
+            className={cn("w-[80vw] max-w-[380px] lg:w-auto lg:max-w-none", t.span)}
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-8% 0px" }}
@@ -175,7 +175,7 @@ export function ServiceBento() {
                     <ArrowUpRight />
                   </span>
                 </div>
-                <div className={cn("my-8 h-40 sm:h-44", t.span.includes("12") && "h-16 sm:h-16")}>{t.visual}</div>
+                <div className={cn("my-6 h-36 sm:my-8 sm:h-44", t.span.includes("12") && "lg:h-16")}>{t.visual}</div>
                 <h3 className="mt-auto text-h3 font-medium tracking-[-0.03em] sm:text-[1.7rem]">{t.title}</h3>
                 <p className={cn("mt-2 max-w-sm", t.dark ? "text-white/60" : "text-muted")}>{t.text}</p>
               </Spotlight>

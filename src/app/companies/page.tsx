@@ -17,7 +17,7 @@ export default function CompaniesPage() {
   return (
     <>
       <PageHero eyebrow="The group" title="Four specialist companies." accent="One way of working." crumbs={[{ href: "/companies/", label: "Companies" }]} lead="Each company has its own leaders and depth in one discipline. They share standards, tools and one point of contact for you." />
-      <section className="container-x space-y-4 py-20 sm:py-28">
+      <section className="container-x space-y-4 py-14 sm:py-28">
         {companies.map((c, i) => (
           <Reveal key={c.slug} delay={0.04 * i}>
             <Link href={`/companies/${c.slug}/`} className="group grid overflow-hidden card-light transition-shadow duration-500 hover:shadow-[0_30px_80px_-40px_rgba(10,10,11,0.35)] md:grid-cols-[0.9fr_1.1fr]">

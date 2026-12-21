@@ -8,9 +8,9 @@ export function Footer() {
   return (
     <footer className="noise relative overflow-hidden bg-ink text-white">
       <div aria-hidden className="absolute bottom-[-30%] left-1/2 h-[40rem] w-[60rem] -translate-x-1/2 rounded-full bg-violet opacity-25 blur-[160px]" />
-      <div className="container-x relative pt-20 pb-10">
-        <div className="grid gap-12 lg:grid-cols-[1.3fr_1fr_1fr_1fr]">
-          <div>
+      <div className="container-x relative pb-10 pt-16 sm:pt-20">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-[1.3fr_1fr_1fr_1fr] lg:gap-12">
+          <div className="col-span-2 lg:col-span-1">
             <Logo />
             <p className="mt-6 max-w-sm leading-relaxed text-muted-dark">
               Four companies, one team: brand design, software, AI automation and digital marketing for businesses in Chennai and around the world.
@@ -36,7 +36,7 @@ export function Footer() {
           />
         </div>
 
-        <div aria-hidden className="pointer-events-none mt-24 select-none bg-gradient-to-b from-white/25 to-white/0 bg-clip-text text-center font-display text-[15vw] font-semibold leading-[0.85] tracking-[0.02em] text-transparent lg:text-[12.5rem]">
+        <div aria-hidden className="pointer-events-none mt-16 select-none sm:mt-24 bg-gradient-to-b from-white/25 to-white/0 bg-clip-text text-center font-display text-[15vw] font-semibold leading-[0.85] tracking-[0.02em] text-transparent lg:text-[12.5rem]">
           DROPWING
         </div>
 

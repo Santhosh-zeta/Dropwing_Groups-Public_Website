@@ -14,7 +14,7 @@ export default function WorkPage() {
   return (
     <>
       <PageHero eyebrow="Work" title="Real projects," accent="real businesses." crumbs={[{ href: "/work/", label: "Work" }]} lead="A selection of what the group has designed and built. Some clients prefer not to be named, so we describe the work rather than the logo." />
-      <section className="container-x grid gap-4 py-20 sm:py-28 md:grid-cols-2">
+      <section className="container-x grid gap-4 py-14 sm:py-28 md:grid-cols-2">
         {work.map((w, i) => {
           const co = companies.find((c) => c.slug === w.company)!;
           return (

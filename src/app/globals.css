@@ -170,6 +170,20 @@
     transition: transform 0.9s var(--ease-out-expo);
   }
   .btn-shine:hover::before { transform: translateX(120%) skewX(-20deg); }
+  /* Swipeable row on phones; normal grid from the breakpoint that sets display:grid */
+  .rail {
+    display: flex;
+    gap: 0.75rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    margin-inline: -1.25rem;
+    padding-inline: 1.25rem;
+    scroll-padding-inline: 1.25rem;
+    overscroll-behavior-x: contain;
+  }
+  .rail::-webkit-scrollbar { display: none; }
+  .rail > * { scroll-snap-align: start; flex: 0 0 auto; }
   .link-underline {
     background-image: linear-gradient(currentColor, currentColor);
     background-size: 0% 1px;

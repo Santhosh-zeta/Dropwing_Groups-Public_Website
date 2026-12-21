@@ -5,9 +5,9 @@ import { Reveal } from "./motion";
 export function ToolStack({ only }: { only?: CompanySlug }) {
   const list = only ? companies.filter((c) => c.slug === only) : companies;
   return (
-    <div className={only ? "" : "grid gap-3 md:grid-cols-2 xl:grid-cols-4"}>
+    <div className={only ? "" : "rail md:mx-0 md:grid md:grid-cols-2 md:gap-3 md:overflow-visible md:px-0 xl:grid-cols-4"}>
       {list.map((c, i) => (
-        <Reveal key={c.slug} delay={i * 0.06} className={only ? "" : "rounded-[1.5rem] border border-white/10 bg-white/[0.03] p-6"}>
+        <Reveal key={c.slug} delay={i * 0.06} className={only ? "" : "w-[78vw] max-w-[340px] rounded-[1.5rem] border border-white/10 bg-white/[0.03] p-6 md:w-auto md:max-w-none"}>
           {!only && (
             <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-white/50">
               <span className="h-1.5 w-1.5 rounded-full" style={{ background: c.accent, boxShadow: `0 0 10px ${c.accent}` }} />

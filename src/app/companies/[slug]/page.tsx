@@ -42,7 +42,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
         </div>
       </PageHero>
 
-      <section className="container-x grid gap-12 py-20 sm:py-28 lg:grid-cols-[1.1fr_0.9fr]">
+      <section className="container-x grid gap-12 py-14 sm:py-28 lg:grid-cols-[1.1fr_0.9fr]">
         <Reveal>
           <p className="text-[clamp(1.5rem,1.15rem+1.3vw,2.25rem)] font-medium leading-[1.25] tracking-[-0.03em]">{c.pitch}</p>
           <p className="mt-8 flex items-start gap-3 text-lg text-muted">
@@ -59,20 +59,20 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
         </Reveal>
       </section>
 
-      <section className="bg-paper-2 py-20 sm:py-28">
+      <section className="bg-paper-2 py-14 sm:py-28">
         <div className="container-x">
           <SectionHeading eyebrow="Services" title={<>What {c.short} <span className="serif-accent" style={{ color: c.accent }}>does.</span></>} />
           <div className="mt-12 grid gap-4 md:grid-cols-2">
             {list.map((s, i) => (
               <Reveal key={s.slug} delay={(i % 2) * 0.06}>
                 <Link href={`/services/${s.slug}/`} className="group block h-full">
-                  <Spotlight className="h-full card-light lift rounded-[1.5rem] p-8" color={`${c.accent}22`}>
+                  <Spotlight className="h-full card-light lift rounded-[1.5rem] p-6 sm:p-8" color={`${c.accent}22`}>
                     <div className="flex items-start justify-between gap-6">
                       <div className="flex items-center gap-4"><span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl text-white" style={{ background: c.accent }}><Icon name={s.slug} /></span><h3 className="text-h3 font-medium tracking-[-0.03em]">{s.name}</h3></div>
                       <ArrowUpRight className="h-5 w-5 shrink-0 text-ink/40 transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-ink" />
                     </div>
                     <p className="mt-3 leading-relaxed text-muted">{s.summary}</p>
-                    <ul className="mt-6 space-y-2 text-[0.95rem]">
+                    <ul className="mt-6 hidden space-y-2 text-[0.95rem] sm:block">
                       {s.includes.slice(0, 4).map((x) => (
                         <li key={x} className="flex gap-3"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full" style={{ background: c.accent }} />{x}</li>
                       ))}
@@ -85,7 +85,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
         </div>
       </section>
 
-      <section className="container-x grid gap-12 py-20 sm:py-28 lg:grid-cols-2">
+      <section className="container-x grid gap-12 py-14 sm:py-28 lg:grid-cols-2">
         <div>
           <SectionHeading eyebrow="What you get" title="Outcomes, not hours." />
           <ul className="mt-10 grid gap-3 sm:grid-cols-2">

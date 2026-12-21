@@ -25,7 +25,7 @@ export default function Home() {
         <div className="mt-10">
           <ScrollStatement text="Most businesses juggle a designer, a developer, an ads agency and an IT friend. We put them all in one group, so everything is planned together and" accent="actually works together." />
         </div>
-        <div className="mt-20 grid grid-cols-2 border-t border-ink/10 md:grid-cols-4">
+        <div className="mt-12 grid grid-cols-2 sm:mt-20 border-t border-ink/10 md:grid-cols-4">
           {[
             { k: <Counter to={4} />, v: "Specialist companies" },
             { k: <><Counter to={30} />+</>, v: "People across the group" },
@@ -33,7 +33,7 @@ export default function Home() {
             { k: <>{site.founded}</>, v: `Founded in ${site.city}` },
           ].map((s, i) => (
             <Reveal key={i} delay={i * 0.07} className="border-b border-ink/10 py-8 pr-6 md:border-b-0 md:border-r md:pl-6 md:first:pl-0 md:last:border-r-0">
-              <p className="text-6xl font-medium tracking-[-0.05em] sm:text-7xl">{s.k}</p>
+              <p className="text-5xl font-medium tracking-[-0.05em] sm:text-7xl">{s.k}</p>
               <p className="mt-3 text-sm text-muted">{s.v}</p>
             </Reveal>
           ))}
@@ -43,7 +43,7 @@ export default function Home() {
       <CompanyShowcase />
 
       {/* Services bento */}
-      <section className="container-x py-24 sm:py-36">
+      <section className="container-x py-16 sm:py-36">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
           <SectionHeading eyebrow="What we do" title={<>Everything to <span className="serif-accent text-violet">grow online.</span></>} lead="From the first logo sketch to the hundredth customer from Google, handled by people who specialise in each step." />
           <Link href="/services/" className="group inline-flex shrink-0 items-center gap-2 font-medium">
@@ -58,7 +58,7 @@ export default function Home() {
       <Marquee items={["Logos & branding", "Websites", "Mobile apps", "Custom software", "Cybersecurity", "AI chatbots", "Automation", "SEO & GEO", "Google & Meta ads", "Social media"]} />
 
       {/* Needs builder */}
-      <section className="container-x py-24 sm:py-36">
+      <section className="container-x py-16 sm:py-36">
         <SectionHeading eyebrow="Build your team" title={<>What do you <span className="serif-accent text-violet">need?</span></>} lead="Tap what you're looking for and see which parts of the group will handle it. Send it as a brief in one tap." />
         <Reveal className="mt-14">
           <NeedsBuilder />
@@ -66,7 +66,7 @@ export default function Home() {
       </section>
 
       {/* Audiences */}
-      <section className="container-x pb-24 sm:pb-36">
+      <section className="container-x pb-16 sm:pb-36">
         <div className="grid gap-3 lg:grid-cols-2">
           {audiences.map((a, i) => (
             <Reveal key={a.title} delay={i * 0.08}>
@@ -100,7 +100,7 @@ export default function Home() {
       </section>
 
       {/* Industries */}
-      <section className="container-x py-24 sm:py-36">
+      <section className="container-x py-16 sm:py-36">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <SectionHeading eyebrow="Industries" title={<>Who we <span className="serif-accent text-violet">build for.</span></>} />
           <Link href="/industries/" className="group inline-flex shrink-0 items-center gap-2 font-medium">
@@ -136,18 +136,18 @@ export default function Home() {
       </section>
 
       {/* Principles */}
-      <section className="bg-paper-2 py-24 sm:py-36">
+      <section className="bg-paper-2 py-16 sm:py-36">
         <div className="container-x">
           <SectionHeading eyebrow="Our promises" title={<>The way we <span className="serif-accent text-violet">do business.</span></>} />
-          <div className="mt-14 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="rail mt-10 sm:mx-0 sm:mt-14 sm:grid sm:grid-cols-2 sm:gap-3 sm:overflow-visible sm:px-0 lg:grid-cols-3">
             {principles.map((p, i) => (
-              <Reveal key={p.title} delay={(i % 3) * 0.07}>
+              <Reveal key={p.title} delay={(i % 3) * 0.07} className="w-[78vw] max-w-[340px] sm:w-auto sm:max-w-none">
                 <Spotlight className="card-light lift group h-full p-8 sm:p-10" color="rgba(91,43,214,0.08)">
                   <div className="flex items-center justify-between">
                     <span className="grid h-12 w-12 place-items-center rounded-2xl bg-ink text-white transition-colors duration-500 group-hover:bg-violet"><Icon name={principleIcons[i]} /></span>
                     <span className="font-mono text-xs text-ink/30">0{i + 1}</span>
                   </div>
-                  <h3 className="mt-10 text-h3 font-medium tracking-[-0.03em]">{p.title}</h3>
+                  <h3 className="mt-8 text-h3 sm:mt-10 font-medium tracking-[-0.03em]">{p.title}</h3>
                   <p className="mt-3 leading-relaxed text-muted">{p.text}</p>
                 </Spotlight>
               </Reveal>
@@ -157,7 +157,7 @@ export default function Home() {
       </section>
 
       {/* Work preview */}
-      <section className="container-x py-24 sm:py-36">
+      <section className="container-x py-16 sm:py-36">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
           <SectionHeading eyebrow="Selected work" title={<>Built by the <span className="serif-accent text-violet">group.</span></>} />
           <Link href="/work/" className="group inline-flex shrink-0 items-center gap-2 font-medium">
@@ -170,7 +170,7 @@ export default function Home() {
             return (
               <Reveal key={w.title} delay={i * 0.08}>
                 <Link href="/work/" className="group block h-full overflow-hidden rounded-[2rem] bg-ink text-white ring-hairline transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-1">
-                  <div className="relative h-64 overflow-hidden sm:h-80">
+                  <div className="relative h-48 overflow-hidden sm:h-80">
                     <div aria-hidden className="grid-lines absolute inset-0" />
                     <div aria-hidden className="absolute -right-10 -top-10 h-80 w-80 rounded-full opacity-50 blur-[90px] transition-transform duration-1000 group-hover:scale-150" style={{ background: co.accent }} />
                     <div className="absolute inset-x-8 bottom-0 h-[62%] translate-y-6 rounded-t-2xl border border-white/10 bg-ink-3/90 p-4 shadow-2xl transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:translate-y-2">
@@ -194,7 +194,7 @@ export default function Home() {
       </section>
 
       {/* FAQ */}
-      <section className="container-x grid gap-12 pb-24 sm:pb-36 lg:grid-cols-[0.8fr_1.2fr]">
+      <section className="container-x grid gap-12 pb-16 sm:pb-36 lg:grid-cols-[0.8fr_1.2fr]">
         <SectionHeading eyebrow="Questions" title={<>Good to <span className="serif-accent text-violet">know.</span></>} lead={<>Something else on your mind? <Link href="/contact/" className="text-ink underline underline-offset-4">Ask us directly.</Link></>} />
         <Faq items={faqs.slice(0, 6)} />
       </section>

@@ -43,7 +43,7 @@ export default function CareersPage() {
         </div>
       </PageHero>
 
-      <section className="container-x py-20 sm:py-28">
+      <section className="container-x py-14 sm:py-28">
         <SectionHeading eyebrow="Tracks" title={<>Pick your <span className="serif-accent text-violet">track.</span></>} />
         <div className="mt-12 grid gap-4 md:grid-cols-2">
           {tracks.map((t, i) => (
@@ -73,7 +73,7 @@ export default function CareersPage() {
         </div>
       </section>
 
-      <section className="container-x grid gap-12 py-20 sm:py-28 lg:grid-cols-[0.8fr_1.2fr]">
+      <section className="container-x grid gap-12 py-14 sm:py-28 lg:grid-cols-[0.8fr_1.2fr]">
         <SectionHeading eyebrow="FAQ" title="Before you apply." />
         <Faq items={faqs} />
       </section>

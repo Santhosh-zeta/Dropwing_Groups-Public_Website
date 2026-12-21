@@ -42,7 +42,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </div>
       </PageHero>
 
-      <section className="container-x grid gap-14 py-20 sm:py-28 lg:grid-cols-[1.1fr_0.9fr]">
+      <section className="container-x grid gap-14 py-14 sm:py-28 lg:grid-cols-[1.1fr_0.9fr]">
         <Reveal>
           <p className="text-[clamp(1.5rem,1.15rem+1.3vw,2.25rem)] font-medium leading-[1.25] tracking-[-0.03em]">{s.intro}</p>
           <div className="mt-12">
@@ -91,7 +91,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </div>
       </section>
 
-      <section className="container-x grid gap-12 py-20 sm:py-28 lg:grid-cols-[0.8fr_1.2fr]">
+      <section className="container-x grid gap-12 py-14 sm:py-28 lg:grid-cols-[0.8fr_1.2fr]">
         <SectionHeading eyebrow="FAQ" title={<>{s.name}: <span className="serif-accent text-violet">questions.</span></>} />
         <Faq items={s.faqs} />
       </section>

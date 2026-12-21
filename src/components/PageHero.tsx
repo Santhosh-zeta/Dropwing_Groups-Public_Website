@@ -24,12 +24,12 @@ export function PageHero({
 }) {
   const all = [{ href: "/", label: "Home" }, ...crumbs];
   return (
-    <section className="noise relative overflow-hidden rounded-b-[2rem] bg-ink pb-20 pt-36 text-white sm:rounded-b-[3rem] sm:pb-28 sm:pt-48">
+    <section className="noise relative overflow-hidden rounded-b-[2rem] bg-ink pb-14 pt-28 text-white sm:rounded-b-[3rem] sm:pb-28 sm:pt-48">
       <div aria-hidden className="grid-lines absolute inset-0 [mask-image:radial-gradient(ellipse_at_top_right,black_20%,transparent_70%)]" />
       <div aria-hidden className="absolute -right-40 -top-40 h-[640px] w-[640px] animate-aurora rounded-full opacity-50 blur-[130px]" style={{ background: glow }} />
       <EmblemField className="absolute -right-[18%] top-16 h-[300px] w-[300px] opacity-40 sm:-right-[6%] sm:top-24 sm:h-[440px] sm:w-[440px] sm:opacity-60 lg:right-[2%] lg:top-28 lg:h-[540px] lg:w-[540px] lg:opacity-60" density={0.7} intensity={0.85} />
       <div className="container-x relative">
-        <nav aria-label="Breadcrumb" className="mb-12">
+        <nav aria-label="Breadcrumb" className="mb-8 sm:mb-12">
           <ol className="flex flex-wrap items-center gap-2 text-sm text-white/45">
             {all.map((c, i) => (
               <li key={c.href} className="flex items-center gap-2">
@@ -39,7 +39,7 @@ export function PageHero({
             ))}
           </ol>
         </nav>
-        <p className="eyebrow mb-7 text-violet-3"><span className="h-px w-6 bg-violet-3" />{eyebrow}</p>
+        <p className="eyebrow mb-5 text-violet-3 sm:mb-7"><span className="h-px w-6 bg-violet-3" />{eyebrow}</p>
         <h1 className="h-display max-w-5xl text-h1">
           <RiseText text={title} />
           {accent && (

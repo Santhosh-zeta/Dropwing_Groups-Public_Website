@@ -114,7 +114,7 @@ export const companies: Company[] = [
       "PerSyniX applies AI and automation to the parts of a business that eat time: follow-ups, data entry, reports and customer questions. It connects the tools you already use and adds AI where it pays off.",
     promise: "Automations you can see, test and switch off, with a human in charge.",
     services: ["ai-agents", "rag-assistants", "ai-chatbots-and-assistants", "ai-integration", "workflow-automation", "machine-learning", "computer-vision", "ai-and-data-solutions"],
-    outcomes: ["Automated workflows", "WhatsApp and web chatbots", "AI assistants", "Dashboards from your data"],
+    outcomes: ["AI agents with approvals", "Answers from your own documents", "Automated workflows", "Forecasts and predictions", "Vision systems on site", "Dashboards from your data"],
     lead: "Daksha Bordekar",
   },
   {
@@ -629,7 +629,11 @@ export const services: Service[] = [
 
 export const serviceBySlug = (slug: string) => services.find((s) => s.slug === slug);
 export const companyBySlug = (slug: string) => companies.find((c) => c.slug === slug);
-export const servicesFor = (c: CompanySlug) => services.filter((s) => s.company === c);
+export const servicesFor = (c: CompanySlug) => {
+  const order = companies.find((x) => x.slug === c)?.services ?? [];
+  const list = services.filter((s) => s.company === c);
+  return [...order.map((slug) => list.find((s) => s.slug === slug)).filter((s): s is Service => !!s), ...list.filter((s) => !order.includes(s.slug))];
+};
 
 /** Needs a visitor can pick in the "What do you need?" builder. */
 export const needs: { id: string; label: string; company: CompanySlug; service: string }[] = [
