@@ -67,7 +67,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
                 <Link href={`/services/${s.slug}/`} className="group block h-full">
                   <Spotlight className="h-full card-light lift rounded-[1.5rem] p-8" color={`${c.accent}22`}>
                     <div className="flex items-start justify-between gap-6">
-                      <h3 className="text-2xl font-medium tracking-[-0.03em]">{s.name}</h3>
+                      <div className="flex items-center gap-4"><span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl text-white" style={{ background: c.accent }}><Icon name={s.slug} /></span><h3 className="text-2xl font-medium tracking-[-0.03em]">{s.name}</h3></div>
                       <ArrowUpRight className="h-5 w-5 shrink-0 text-ink/40 transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-ink" />
                     </div>
                     <p className="mt-3 leading-relaxed text-muted">{s.summary}</p>

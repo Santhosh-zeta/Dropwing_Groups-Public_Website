@@ -2,7 +2,7 @@ import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 import { CtaBand } from "@/components/CtaBand";
 import { Reveal } from "@/components/motion";
-import { ArrowUpRight } from "@/components/ui";
+import { ArrowUpRight, Icon } from "@/components/ui";
 import { companies, servicesFor } from "@/content/site";
 import { pageMeta } from "@/lib/seo";
 
@@ -30,8 +30,8 @@ export default function ServicesPage() {
                 <Reveal as="li" key={s.slug} delay={i * 0.04}>
                   <Link href={`/services/${s.slug}/`} className="group flex items-start justify-between gap-6 py-6">
                     <span>
-                      <span className="flex items-center gap-3 text-xl font-medium tracking-[-0.03em] transition-colors group-hover:text-violet sm:text-2xl">{s.name}</span>
-                      <span className="mt-1.5 block text-muted">{s.summary}</span>
+                      <span className="flex items-center gap-4 text-xl font-medium tracking-[-0.03em] transition-colors group-hover:text-violet sm:text-2xl"><span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-ink/10 bg-white text-ink transition-colors duration-300 group-hover:border-transparent group-hover:bg-[var(--a)] group-hover:text-white" style={{ ["--a" as string]: c.accent }}><Icon name={s.slug} className="h-[18px] w-[18px]" /></span>{s.name}</span>
+                      <span className="mt-1.5 block pl-14 text-muted">{s.summary}</span>
                     </span>
                     <span className="relative mt-1 grid h-10 w-10 shrink-0 place-items-center overflow-hidden rounded-full border border-ink/15 transition-all duration-300 group-hover:border-transparent group-hover:text-white" style={{ ["--c" as string]: c.accent }}>
                       <span className="absolute inset-0 scale-0 rounded-full transition-transform duration-300 group-hover:scale-100" style={{ background: c.accent }} />

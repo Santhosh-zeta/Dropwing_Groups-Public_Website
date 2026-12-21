@@ -18,6 +18,7 @@
   --font-sans: "Geist Variable", "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
   --font-display: "Cinzel", ui-serif, Georgia, serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, SFMono-Regular, Menlo, monospace;
 
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
   --animate-marquee: marquee 38s linear infinite;
@@ -84,7 +85,7 @@
     @apply mx-auto w-full max-w-[1240px] px-5 sm:px-8;
   }
   .eyebrow {
-    @apply inline-flex items-center gap-2 text-[0.72rem] font-semibold uppercase tracking-[0.22em];
+    @apply inline-flex items-center gap-2 font-mono text-[0.7rem] font-medium uppercase tracking-[0.18em];
   }
   .h-display {
     @apply font-sans font-medium tracking-[-0.045em] leading-[0.95];
@@ -158,6 +159,21 @@
   .prose-legal ul { @apply list-disc pl-5 space-y-1.5; }
   .prose-legal p + p { @apply mt-3; }
 }
+
+/* Smooth FAQ open/close where the browser supports it */
+:root { interpolate-size: allow-keywords; }
+.faq details::details-content {
+  block-size: 0;
+  overflow: hidden;
+  transition: block-size 0.5s cubic-bezier(0.16, 1, 0.3, 1), content-visibility 0.5s allow-discrete;
+}
+.faq details[open]::details-content { block-size: auto; }
+
+/* Cursor follower (fine pointers only) */
+.cursor-ring { position: fixed; left: 0; top: 0; z-index: 90; pointer-events: none; width: 36px; height: 36px; margin: -18px 0 0 -18px; border-radius: 9999px; border: 1px solid rgb(255 255 255 / 0.9); mix-blend-mode: difference; transition: width .35s var(--ease-out-expo), height .35s var(--ease-out-expo), margin .35s var(--ease-out-expo), background-color .35s ease, opacity .3s ease; opacity: 0; }
+.cursor-ring.on { opacity: 1; }
+.cursor-ring.hover { width: 64px; height: 64px; margin: -32px 0 0 -32px; background-color: rgb(255 255 255 / 1); }
+@media (pointer: coarse), (prefers-reduced-motion: reduce) { .cursor-ring { display: none; } }
 
 /* Intro (first visit per session). Pure CSS so it never blocks without JS. */
 .intro {

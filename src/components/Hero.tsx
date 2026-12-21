@@ -4,7 +4,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { companies, site, waLink } from "@/content/site";
 import { RiseText, Magnetic } from "./motion";
-import { Button, ArrowRight, WhatsAppIcon } from "./ui";
+import { Button, ArrowRight, WhatsAppIcon, Icon } from "./ui";
 import { Aurora } from "./Wings";
 import { EmblemField } from "./EmblemField";
 
@@ -31,6 +31,27 @@ export function Hero() {
             <div aria-hidden className="absolute left-1/2 top-1/2 aspect-square h-[92%] max-h-[640px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/[0.06]" />
             <div aria-hidden className="absolute left-1/2 top-1/2 aspect-square h-[70%] max-h-[480px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/[0.05]" />
             <EmblemField className="absolute inset-0" delay={0.9} />
+            <div className="absolute inset-0 hidden lg:block">
+              {companies.map((c, i) => (
+                <motion.div
+                  key={c.slug}
+                  className={"absolute " + ["left-[-2%] top-[16%]", "right-[-4%] top-[10%]", "left-[0%] bottom-[14%]", "right-[-2%] bottom-[8%]"][i]}
+                  initial={{ opacity: 0, y: 14, scale: 0.92 }}
+                  animate={{ opacity: 1, y: 0, scale: 1 }}
+                  transition={{ delay: 2.3 + i * 0.12, duration: 0.9, ease }}
+                >
+                  <Link href={`/companies/${c.slug}/`} className="glass group flex animate-float items-center gap-3 rounded-full py-2 pl-2 pr-5 text-sm text-white/85 shadow-[0_20px_40px_-20px_rgba(0,0,0,0.8)] transition-colors hover:border-white/30 hover:text-white" style={{ animationDelay: `${i * -1.8}s` }}>
+                    <span className="grid h-8 w-8 place-items-center rounded-full text-white transition-transform duration-500 group-hover:rotate-[-12deg]" style={{ background: c.accent, boxShadow: `0 0 24px ${c.accent}88` }}>
+                      <Icon name={["brand-identity", "custom-software-and-saas", "spark", "ai-and-data-solutions"][i]} className="h-4 w-4" />
+                    </span>
+                    <span>
+                      <span className="block font-medium leading-tight">{c.name}</span>
+                      <span className="block font-mono text-[10px] uppercase tracking-[0.14em] text-white/45">{c.discipline}</span>
+                    </span>
+                  </Link>
+                </motion.div>
+              ))}
+            </div>
           </motion.div>
 
           <motion.div style={{ opacity }} className="relative flex flex-col items-center pb-[9vh] pt-4 text-center sm:pb-[8vh] lg:order-1 lg:items-start lg:pb-0 lg:pt-0 lg:text-left">

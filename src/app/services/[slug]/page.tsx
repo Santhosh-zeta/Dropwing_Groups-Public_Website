@@ -68,7 +68,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </Reveal>
         <Reveal delay={0.1} className="noise relative overflow-hidden rounded-[1.75rem] bg-ink p-8 text-white ring-hairline sm:p-10">
           <div aria-hidden className="absolute -right-20 -top-20 h-60 w-60 rounded-full opacity-40 blur-[80px]" style={{ background: c.accent }} />
-          <p className="eyebrow relative text-violet-3">What&apos;s included</p>
+          <div className="relative flex items-center justify-between"><p className="eyebrow text-violet-3">What&apos;s included</p><span className="grid h-11 w-11 place-items-center rounded-xl text-white" style={{ background: c.accent }}><Icon name={s.slug} /></span></div>
           <ul className="relative mt-6 space-y-4">
             {s.includes.map((x, i) => (
               <li key={x} className="flex items-baseline gap-4 border-b border-white/10 pb-4 last:border-0 last:pb-0">
@@ -103,7 +103,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             {related.map((r) => (
               <Link key={r.slug} href={`/services/${r.slug}/`} className="group lift card-light relative overflow-hidden rounded-2xl p-6">
                 <span aria-hidden className="absolute inset-x-0 top-0 h-[3px] origin-left scale-x-0 transition-transform duration-500 group-hover:scale-x-100" style={{ background: c.accent }} />
-                <span className="flex items-center justify-between font-semibold">{r.name}<ArrowRight className="transition-transform group-hover:translate-x-1" /></span>
+                <span className="flex items-center justify-between font-semibold"><span className="flex items-center gap-3"><Icon name={r.slug} className="h-[18px] w-[18px] text-ink/50" />{r.name}</span><ArrowRight className="transition-transform group-hover:translate-x-1" /></span>
                 <span className="mt-2 block text-sm text-muted">{r.summary}</span>
               </Link>
             ))}

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { BlurIn } from "./motion";
 
 export function cn(...c: (string | false | null | undefined)[]) {
   return c.filter(Boolean).join(" ");
@@ -37,6 +38,22 @@ const ICONS: Record<string, string> = {
   search: "M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm9 2-4-4",
   support: "M4 13a8 8 0 0 1 16 0M4 13v3a2 2 0 0 0 2 2h1v-6H6a2 2 0 0 0-2 2Zm16 0v3a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2ZM17 18c0 2-2 3-5 3",
   check: "m5 12.5 4.5 4.5L19 7.5",
+  "brand-identity": "M12 20 5 13l7-10 7 10-7 7ZM12 3v8M12 13.5h.01",
+  "social-media-creatives": "M4 5h16v14H4zM4 15l4-4 4 4 3-3 5 5M9 9h.01",
+  "print-and-event-design": "M7 9V3h10v6M7 17H4V9h16v8h-3M7 14h10v7H7z",
+  "ui-ux-design": "M4 4h16v16H4zM4 9h16M9 9v11",
+  "website-development": "M3 5h18v14H3zM3 9h18M6.5 7h.01M9 7h.01",
+  "mobile-app-development": "M8 3h8a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1ZM11 18h2",
+  "custom-software-and-saas": "M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14",
+  "cloud-and-devops": "M7 18a4 4 0 0 1-.5-7.97A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9Z",
+  cybersecurity: "M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6ZM9 12l2 2 4-4",
+  "workflow-automation": "M4 5h6v6H4zM14 13h6v6h-6zM10 8h4a3 3 0 0 1 3 3v2",
+  "ai-chatbots-and-assistants": "M4 5h16v11H9l-5 4ZM9 10.5h.01M12 10.5h.01M15 10.5h.01",
+  "ai-and-data-solutions": "M5 20v-8M10 20V5M15 20v-6M20 20V9",
+  "seo-and-geo": "M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm9 2-4-4M8 11l2 2 4-4",
+  "google-and-meta-ads": "M4 10v4h3l6 4V6l-6 4ZM17 9a4 4 0 0 1 0 6",
+  "social-media-marketing": "M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10Z",
+  "google-business-profile": "M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11Zm0-9a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z",
   spark: "M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6",
 };
 export const principleIcons = ["contact", "quote", "key", "lock", "search", "support"];
@@ -109,7 +126,7 @@ export function SectionHeading({
           {eyebrow}
         </p>
       )}
-      <h2 className={cn("h-display text-[2.6rem] sm:text-6xl md:text-[4.2rem]", dark ? "text-white" : "text-ink")}>{title}</h2>
+      <BlurIn className={cn("h-display text-[2.6rem] sm:text-6xl md:text-[4.2rem]", dark ? "text-white" : "text-ink")}>{title}</BlurIn>
       {lead && <p className={cn("mt-6 text-lg leading-relaxed", dark ? "text-muted-dark" : "text-muted", align === "center" && "mx-auto max-w-2xl")}>{lead}</p>}
     </div>
   );

@@ -4,7 +4,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 import { companies, servicesFor, type Company } from "@/content/site";
 import { CompanyMark } from "./CompanyMark";
-import { ArrowRight, ArrowUpRight } from "./ui";
+import { ArrowRight, ArrowUpRight, Icon } from "./ui";
 
 /** Desktop: the four companies glide past horizontally while the page scrolls. Phones: stacked panels. */
 export function CompanyShowcase() {
@@ -105,7 +105,7 @@ function Panel({ c, i }: { c: Company; i: number }) {
           {servicesFor(c.slug).map((s) => (
             <li key={s.slug}>
               <Link href={`/services/${s.slug}/`} className="group/s flex items-center justify-between py-3 text-[0.95rem] text-white/75 transition-colors hover:text-white">
-                {s.name}
+                <span className="flex items-center gap-3"><Icon name={s.slug} className="h-4 w-4 text-white/40 transition-colors group-hover/s:text-white" />{s.name}</span>
                 <ArrowUpRight className="h-3.5 w-3.5 opacity-40 transition-all group-hover/s:translate-x-0.5 group-hover/s:opacity-100" />
               </Link>
             </li>

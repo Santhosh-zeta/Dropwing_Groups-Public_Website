@@ -132,3 +132,18 @@ export function Spotlight({ children, className, color = "rgba(124,85,234,0.22)"
     </div>
   );
 }
+
+/** Section titles: rise in with a soft blur as they enter the screen. */
+export function BlurIn({ children, className }: { children: ReactNode; className?: string }) {
+  return (
+    <motion.h2
+      className={className}
+      initial={{ opacity: 0, y: 24, filter: "blur(10px)" }}
+      whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+      viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+      transition={{ duration: 1.1, ease }}
+    >
+      {children}
+    </motion.h2>
+  );
+}

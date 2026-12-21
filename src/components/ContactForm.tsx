@@ -63,7 +63,7 @@ export function ContactForm() {
   return (
     <form onSubmit={onSubmit} className="card-light p-6 sm:p-10" noValidate={false}>
       <fieldset>
-        <legend className="text-sm font-medium text-muted">What do you need? (pick any)</legend>
+        <legend className="flex items-center gap-3 text-sm font-medium"><span className="grid h-7 w-7 place-items-center rounded-full bg-ink font-mono text-[11px] text-white">01</span>What do you need? <span className="text-muted">(pick any)</span></legend>
         <div className="mt-4 flex flex-wrap gap-2">
           {needs.map((n) => {
             const on = picked.includes(n.id);
@@ -74,7 +74,7 @@ export function ContactForm() {
                 type="button"
                 aria-pressed={on}
                 onClick={() => toggle(n.id)}
-                className={cn("inline-flex items-center gap-2 rounded-full border px-3.5 py-2 text-sm transition-colors", on ? "border-ink bg-ink text-white" : "border-ink/15 bg-paper hover:border-ink/40")}
+                className={cn("inline-flex items-center gap-2 rounded-full border px-3.5 py-2 text-sm transition-colors", on ? "border-ink bg-ink text-white shadow-[0_10px_24px_-12px_rgba(7,7,10,0.6)]" : "border-ink/15 bg-paper hover:border-ink/40 hover:bg-white")}
               >
                 <span className="h-1.5 w-1.5 rounded-full" style={{ background: co.accent }} />
                 {n.label}
@@ -84,14 +84,15 @@ export function ContactForm() {
         </div>
       </fieldset>
 
-      <div className="mt-8 grid gap-5 sm:grid-cols-2">
+      <p className="mt-10 flex items-center gap-3 text-sm font-medium"><span className="grid h-7 w-7 place-items-center rounded-full bg-ink font-mono text-[11px] text-white">02</span>About you and the project</p>
+      <div className="mt-5 grid gap-5 sm:grid-cols-2">
         <Field name="name" label="Your name" required autoComplete="name" />
         <Field name="company" label="Business or company" autoComplete="organization" />
         <Field name="email" label="Email" type="email" required autoComplete="email" />
         <Field name="phone" label="Phone or WhatsApp" type="tel" autoComplete="tel" />
         <label className="sm:col-span-2">
           <span className="mb-2 block text-sm font-medium">Budget</span>
-          <select name="budget" defaultValue={budgets[0]} className="w-full rounded-xl border border-ink/15 bg-paper px-4 py-3.5 outline-none transition-colors focus:border-violet">
+          <select name="budget" defaultValue={budgets[0]} className="w-full rounded-xl border border-ink/15 bg-paper px-4 py-3.5 outline-none transition-all focus:border-violet focus:bg-white focus:ring-4 focus:ring-violet/10">
             {budgets.map((b) => (
               <option key={b}>{b}</option>
             ))}
@@ -99,7 +100,7 @@ export function ContactForm() {
         </label>
         <label className="sm:col-span-2">
           <span className="mb-2 block text-sm font-medium">Tell us about the project</span>
-          <textarea name="message" required rows={5} placeholder="What are you trying to achieve, and by when?" className="w-full resize-y rounded-xl border border-ink/15 bg-paper px-4 py-3.5 outline-none transition-colors placeholder:text-ink/35 focus:border-violet" />
+          <textarea name="message" required rows={5} placeholder="What are you trying to achieve, and by when?" className="w-full resize-y rounded-xl border border-ink/15 bg-paper px-4 py-3.5 outline-none transition-all placeholder:text-ink/35 focus:border-violet focus:bg-white focus:ring-4 focus:ring-violet/10" />
         </label>
         {/* Honeypot: hidden from people, bots fill it in */}
         <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden />
@@ -107,7 +108,7 @@ export function ContactForm() {
 
       <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-sm text-muted">We reply within one working day. Happy to sign an NDA first.</p>
-        <button type="submit" disabled={state === "sending"} className="group inline-flex items-center justify-center gap-2 rounded-full bg-violet px-7 py-4 font-medium text-white transition-colors hover:bg-violet-2 disabled:opacity-60">
+        <button type="submit" disabled={state === "sending"} className="btn-shine group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full bg-gradient-to-b from-[#7c55ea] to-violet px-7 py-4 font-medium text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.3),0_14px_40px_-12px_rgba(91,43,214,0.9)] transition-shadow disabled:opacity-60">
           {state === "sending" ? "Sending…" : "Send message"} <ArrowRight className="transition-transform group-hover:translate-x-1" />
         </button>
       </div>
@@ -138,7 +139,7 @@ function Field({ name, label, type = "text", required, autoComplete }: { name: s
       <span className="mb-2 block text-sm font-medium">
         {label} {required && <span className="text-violet">*</span>}
       </span>
-      <input name={name} type={type} required={required} autoComplete={autoComplete} className="w-full rounded-xl border border-ink/15 bg-paper px-4 py-3.5 outline-none transition-colors focus:border-violet" />
+      <input name={name} type={type} required={required} autoComplete={autoComplete} className="w-full rounded-xl border border-ink/15 bg-paper px-4 py-3.5 outline-none transition-all focus:border-violet focus:bg-white focus:ring-4 focus:ring-violet/10" />
     </label>
   );
 }
