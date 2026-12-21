@@ -99,7 +99,7 @@ export const companies: Company[] = [
     ],
     outcomes: ["Fast, SEO-ready websites", "iOS and Android apps", "Dashboards and portals", "Automated, secure deployments", "Security testing reports", "Lower cloud bills"],
     externalUrl: "https://fenixasolutions.com",
-    lead: "Ashwin Kumaran", // CHECK: confirm who is listed for Fenixa
+    lead: "Ashwin Kumaran", // Confirmed by Santhosh, 21 Dec 2026
   },
   {
     slug: "persynix",
