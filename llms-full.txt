@@ -633,7 +633,7 @@ A: Yes. Smaller local creators often bring better results for local businesses t
 ## How we work
 01. Talk: A short call or WhatsApp chat about your business, goals and budget. No jargon, no obligation.
 02. Plan & quote: A written scope, timeline and fixed quote, with the right companies from the group on your team.
-03. Design: You see the look and feel before anything is built, and changes are part of the plan.
+03. Design: You see the designs, screens or architecture before anything is built, and changes are part of the plan.
 04. Build: Regular updates you can actually follow. One point of contact owns your project end to end.
 05. Launch & grow: We launch, hand over everything you own, then stay on for support, marketing and improvements.
 
