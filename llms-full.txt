@@ -44,8 +44,8 @@ Includes:
 
 Ideal for: Brands posting every week; Businesses running paid ads; Teams without an in-house designer
 
-Q: Can you also post them for us?
-A: Yes. Grovia, our marketing company, can plan, schedule and manage your social media using the same designs.
+Q: Do you design ready-to-post sets?
+A: Yes. We deliver each month's designs as a ready set with captions space and sizes for every platform, plus editable templates for your team.
 
 ### Print, Event & Collateral Design
 
@@ -65,7 +65,7 @@ A: We prepare print-ready files and can coordinate with a printer you choose.
 
 ### UI/UX Design
 
-We design how your website or app looks and works, screen by screen, in Figma. Designs are handed to Fenixa, our software company, so what gets built matches what you approved.
+We design how your website or app looks and works, screen by screen, in Figma, and hand over developer-ready specs and components so what gets built matches what you approved.
 
 Includes:
 - User flows and wireframes
@@ -76,8 +76,75 @@ Includes:
 
 Ideal for: New apps and websites; Products that feel dated or confusing
 
-Q: Can you design and build?
-A: Yes. The studio designs it and Fenixa builds it, with one point of contact for you.
+Q: Do you test designs with users?
+A: Yes. We can run quick tests with a clickable prototype before development, so problems are fixed while they are cheap to fix.
+
+### Packaging & Label Design
+
+Packaging is often the first thing a customer touches. We design boxes, pouches, labels and wraps around your brand, with the dielines, barcodes and regulatory text placed correctly so the printer gets files that just work.
+
+Includes:
+- Packaging concepts and mockups
+- Labels, stickers and bottle wraps
+- Dielines and print specifications
+- Barcode and mandatory label areas
+- Print-ready files for your converter
+
+Ideal for: Food, cosmetic and consumer brands; Products moving into retail or e-commerce; Brands refreshing tired packaging
+
+Q: Do you work from my printer's dieline?
+A: Yes. Send us the dieline from your printer and we design to it exactly. If you don't have one yet, we can draft it with you.
+
+Q: Can you show it in 3D before printing?
+A: Yes. You see realistic mockups of the box or label before anything goes to print.
+
+### Pitch Decks & Presentations
+
+We turn your story and numbers into a deck people actually follow: clear structure, one idea per slide, charts that make the point, and a design system your team can keep using.
+
+Includes:
+- Story structure and slide outline
+- Slide design in Google Slides, PowerPoint or Keynote
+- Charts, diagrams and icons
+- Company profile and sales deck versions
+- Editable master template
+
+Ideal for: Founders raising funds; Sales teams pitching clients; Companies preparing a company profile
+
+Q: Can you work in our existing template?
+A: Yes. We can polish your current template or design a new master that your team can reuse.
+
+### Motion Graphics & Video Editing
+
+Short-form video is where attention is. We edit reels and ads, animate logos and explainers, and add captions and motion graphics in your brand style, sized for every platform.
+
+Includes:
+- Reels and short ad edits
+- Logo animation and intros
+- Explainer and product videos
+- Captions, subtitles and motion text
+- Exports for Instagram, YouTube and LinkedIn
+
+Ideal for: Brands posting reels every week; Product launches and campaigns; Event highlight videos
+
+Q: Do you shoot the video too?
+A: We focus on editing and motion graphics. Share your raw footage, or we can create animated videos that need no shoot at all.
+
+### Illustration & Icon Sets
+
+Stock images make every brand look the same. We draw custom illustrations, characters and icon families for websites, apps, packaging and social media, all in one consistent style.
+
+Includes:
+- Spot and hero illustrations
+- Mascots and characters
+- Icon sets for web and apps
+- Infographics
+- Vector source files
+
+Ideal for: Apps and SaaS products; Brands building a distinct look; Education and children's content
+
+Q: Will I get vector files?
+A: Yes. Every illustration and icon is delivered as editable vector files plus web-ready exports.
 
 ## Fenixa Solutions (Software & Technology)
 
@@ -170,6 +237,109 @@ Ideal for: Businesses handling customer data; Startups preparing for clients or 
 Q: Will testing break our live site?
 A: No. Testing is agreed in writing beforehand and planned so your customers are not affected.
 
+### DevSecOps & CI/CD
+
+Every change you ship should be tested, scanned and deployed the same way, every time. We set up pipelines that build and test your code, scan dependencies and containers for known vulnerabilities, keep secrets out of the repository and deploy with one click or automatically.
+
+Includes:
+- CI/CD pipelines on GitHub Actions, GitLab or similar
+- Automated tests in the pipeline
+- Dependency, container and secret scanning
+- Infrastructure as code
+- Staging and production environments
+- Rollback and release process
+
+Ideal for: Teams deploying by hand today; Products that need audit-ready security; Startups scaling their engineering
+
+Q: What is DevSecOps, in plain words?
+A: It means security checks run automatically every time code changes, instead of once a year. Problems are caught before they reach your customers.
+
+Q: Can you work with our existing repository?
+A: Yes. We add pipelines and checks to your current codebase without changing how your developers write code.
+
+### Cloud Migration & Cost Optimisation
+
+We plan and carry out moves from shared hosting or on-premise servers to AWS, Google Cloud or Azure, with backups and a rollback plan. For teams already in the cloud, we review the bill line by line and right-size what's running.
+
+Includes:
+- Current setup and cost review
+- Migration plan with downtime window
+- Data and application migration
+- Right-sizing and reserved capacity
+- Cost alerts and monthly review
+
+Ideal for: Businesses outgrowing shared hosting; Teams with a rising cloud bill; Companies moving off old servers
+
+Q: Will my site go down during the move?
+A: We plan the move to avoid downtime, and where a short switchover is needed, we schedule it at a time you choose.
+
+### Security Testing (VAPT)
+
+We test your systems the way an attacker would, with your written permission and within an agreed scope, then give you a clear report: what we found, how serious it is, and exactly how to fix it. After you fix, we retest.
+
+Includes:
+- Scope and rules of engagement in writing
+- Web, mobile app and API testing
+- Cloud and network configuration review
+- Report with severity and fix steps
+- Retest after fixes
+
+Ideal for: Products handling customer data; Companies preparing for client security reviews; Apps before a major launch
+
+Q: Is the testing safe for my live system?
+A: We agree the scope, timing and methods with you first, and can test a staging copy instead of production.
+
+Q: Is the report confidential?
+A: Yes. We sign an NDA and share the report only with the people you name.
+
+### APIs & System Integrations
+
+When systems don't talk to each other, people copy data by hand. We design and build APIs and integrations between your software, payment gateways, logistics partners, accounting tools and CRMs, with logging so you can see every sync.
+
+Includes:
+- REST and webhook APIs
+- Payment gateway integration
+- CRM, ERP and accounting integrations
+- Shipping and logistics partner APIs
+- Logging, retries and alerts
+
+Ideal for: Businesses copying data between tools; Products adding payments or partners; Companies replacing spreadsheets
+
+Q: Can you integrate with a tool that has no public API?
+A: Often yes, through exports, webhooks or the tool's partner options. We check what's possible before we quote.
+
+### E-commerce Stores
+
+We build online stores on Shopify, WooCommerce or a custom stack, with Indian and international payment gateways, inventory, coupons, shipping integrations and an admin your team can run without help.
+
+Includes:
+- Store design and product setup
+- Payment gateway and COD options
+- Inventory, coupons and offers
+- Shipping and delivery integrations
+- Order notifications by email and WhatsApp
+
+Ideal for: Brands selling online for the first time; Shops moving off marketplaces; D2C brands scaling up
+
+Q: Shopify or custom?
+A: Shopify is fastest for most stores. We recommend custom only when your business needs something a platform can't do, and explain why.
+
+### Maintenance & Support Plans
+
+Software needs care after launch. Our plans cover security updates, backups, uptime monitoring, small changes and a clear way to reach us when something breaks, for websites and apps we built or ones built by someone else.
+
+Includes:
+- Security and dependency updates
+- Daily backups and restore tests
+- Uptime monitoring and alerts
+- Monthly hours for changes
+- Priority support channel
+
+Ideal for: Businesses without an in-house developer; Sites built by a previous agency; Apps that must stay online
+
+Q: Can you support a site you didn't build?
+A: Yes. We start with a short audit so we know what we're taking on, then put it on a plan.
+
 ## PerSyniX (AI & Automation)
 
 PerSyniX applies AI and automation to the parts of a business that eat time: follow-ups, data entry, reports and customer questions. It connects the tools you already use and adds AI where it pays off.
@@ -208,21 +378,104 @@ Ideal for: Businesses with repeat customer questions; Teams missing enquiries af
 Q: Will the bot make things up?
 A: We limit it to your approved information and set clear rules for when it should hand over to your team.
 
-### AI & Data Solutions
+### Data Pipelines & Dashboards
 
 From clean dashboards to custom machine learning models, we help you use the data you already have: forecasting, classification, document processing and analytics.
 
 Includes:
 - Data cleanup and pipelines
-- Dashboards and reports
-- Custom ML models
-- Document and image processing
-- AI features inside your product
+- Warehouse or database setup
+- Live dashboards and reports
+- Document and form data extraction
+- Scheduled reports by email or WhatsApp
 
 Ideal for: Companies sitting on unused data; Products adding AI features
 
 Q: Do we need a lot of data?
 A: Not always. We check what you have first and tell you honestly whether AI is worth it.
+
+### AI Agents
+
+An AI agent doesn't just answer; it acts. We build agents that read emails and documents, look things up, draft replies, update your CRM or sheets and hand anything uncertain to a person, with logs of every step and limits on what they're allowed to do.
+
+Includes:
+- Use-case and risk review
+- Agents connected to your tools
+- Approval steps for anything important
+- Action logs and monitoring
+- Cost and usage controls
+
+Ideal for: Teams drowning in repetitive admin; Sales and support operations; Back-office processes with clear rules
+
+Q: Will the agent act without asking?
+A: Only where you allow it. Anything that sends, pays or changes important data can be set to wait for a person's approval.
+
+### RAG Knowledge Assistants
+
+Retrieval-augmented generation (RAG) lets an AI answer using your manuals, policies, contracts and knowledge base, and show where each answer came from. We build these for internal teams and for customers, with access controls so people only see what they're allowed to.
+
+Includes:
+- Document ingestion and cleanup
+- Search index and embeddings
+- Answers with source links
+- Role-based access to documents
+- Quality testing and feedback loop
+
+Ideal for: Support teams answering the same questions; Companies with large policy or product documents; Training and onboarding
+
+Q: What is RAG?
+A: It's a way of making an AI look up the right passages in your documents first, then answer from them, so answers are grounded in your content.
+
+Q: Is our data used to train public models?
+A: No. We use providers and settings that don't train on your data, or can host models privately when needed.
+
+### AI Integration for Existing Apps
+
+You don't need a new product to use AI. We add features like smart search, document extraction, summaries, classification and writing assistance to your existing website, app or internal tool, using the right model for the job and keeping costs predictable.
+
+Includes:
+- Feature and model selection
+- Integration with OpenAI, Anthropic, Google or open models
+- Prompt design and evaluation
+- Guardrails and fallback behaviour
+- Usage and cost monitoring
+
+Ideal for: SaaS products adding AI features; Internal tools with lots of text; Teams processing forms and documents
+
+Q: Which AI model do you use?
+A: Whichever fits the task, budget and privacy needs. We compare options on your real examples before choosing.
+
+### Custom Machine Learning Models
+
+When the answer is in your data, a custom model can find it: demand forecasts, churn and risk prediction, lead scoring, anomaly detection. We clean the data, train and test the model honestly, and deploy it where your team can use it.
+
+Includes:
+- Data review and feasibility check
+- Feature engineering and training
+- Honest accuracy testing
+- Deployment as an API or dashboard
+- Monitoring and retraining plan
+
+Ideal for: Businesses with years of sales or operations data; Teams making repeated predictions by hand; Products that need scoring or ranking
+
+Q: How much data do we need?
+A: It depends on the problem. We look at your data first and tell you plainly whether a model will help before you invest.
+
+### Computer Vision
+
+We build vision systems that detect objects, count items, check quality, read number plates and documents, or watch camera feeds for events, running in the cloud or on edge devices on site.
+
+Includes:
+- Use-case and camera review
+- Dataset collection and labelling
+- Detection and recognition models
+- Edge or cloud deployment
+- Alerts and dashboards
+
+Ideal for: Manufacturing and quality checks; Retail and footfall analytics; Fleet, safety and site monitoring
+
+Q: Can it run without internet?
+A: Yes. Models can run on edge devices on site and send only results or alerts.
 
 ## Grovia (Digital Marketing)
 
@@ -255,7 +508,7 @@ We plan, run and improve ad campaigns with clear goals and tracking from the fir
 
 Includes:
 - Campaign strategy and targeting
-- Ad copy and creatives with the Design Studio
+- Ad copy and creatives
 - Conversion tracking
 - Weekly optimisation
 - Plain-language monthly reports
@@ -296,6 +549,86 @@ Ideal for: Shops and restaurants; Clinics and service businesses; Anyone relying
 
 Q: Can you get us more reviews?
 A: We set up simple ways for happy customers to leave reviews. We never buy or fake reviews.
+
+### Content & Copywriting
+
+Words sell. We write website pages, blogs, product descriptions, ads and social captions that answer real customer questions, use the terms people search for, and keep your brand voice consistent everywhere.
+
+Includes:
+- Website and landing page copy
+- SEO blog articles
+- Product and service descriptions
+- Ad and social captions
+- Brand voice guide
+
+Ideal for: New websites needing copy; Brands that want to rank with content; Teams without a writer
+
+Q: Do you write in Tamil and other languages?
+A: Tell us the languages you need and we'll confirm what we can deliver before we start.
+
+### Email & WhatsApp Marketing
+
+Your existing customers are your cheapest growth. We set up email and WhatsApp Business campaigns, welcome and follow-up sequences and offer broadcasts, only to people who opted in, and measure what each message earns.
+
+Includes:
+- List setup and opt-in forms
+- Welcome and follow-up sequences
+- Offer and festival campaigns
+- WhatsApp Business templates
+- Open, click and sales reports
+
+Ideal for: Shops and restaurants with repeat customers; E-commerce brands; Service businesses with follow-ups
+
+Q: Is bulk WhatsApp messaging allowed?
+A: We only message people who opted in, through approved WhatsApp Business tools and templates, so your number stays in good standing.
+
+### Analytics & Conversion Tracking
+
+Most businesses can't say where their customers come from. We set up Google Analytics, Tag Manager, ad pixels and call and WhatsApp tracking properly, then build one simple dashboard that shows what's working.
+
+Includes:
+- Google Analytics 4 and Tag Manager setup
+- Meta and Google Ads conversion tracking
+- Form, call and WhatsApp click tracking
+- Looker Studio dashboard
+- Monthly insights
+
+Ideal for: Businesses running ads; Sites with forms or online sales; Owners who want one clear report
+
+Q: Is tracking privacy-friendly?
+A: We set up consent where required and track actions, not personal details.
+
+### Reviews & Reputation
+
+People read reviews before they call. We set up simple ways for happy customers to leave genuine reviews, reply to every review professionally, and watch what's said about you online so nothing goes unanswered.
+
+Includes:
+- Review request links, QR codes and messages
+- Replies to Google and social reviews
+- Monitoring of mentions
+- Handling of negative feedback
+- Monthly reputation report
+
+Ideal for: Restaurants, clinics and shops; Service businesses competing locally; Brands with unanswered reviews
+
+Q: Do you post fake reviews?
+A: Never. We only help real customers leave honest reviews, which is also what Google's rules require.
+
+### Creator & Influencer Campaigns
+
+We find creators whose audience matches your customers, agree clear deliverables, brief them on your brand and track the results with codes and links, so you pay for reach that converts, not just followers.
+
+Includes:
+- Creator search and shortlisting
+- Briefs and agreements
+- Content review before posting
+- Tracking links and codes
+- Results report
+
+Ideal for: Consumer brands and launches; Restaurants and local events; D2C products
+
+Q: Do you work with small creators?
+A: Yes. Smaller local creators often bring better results for local businesses than large accounts.
 
 ## How we work
 01. Talk: A short call or WhatsApp chat about your business, goals and budget. No jargon, no obligation.

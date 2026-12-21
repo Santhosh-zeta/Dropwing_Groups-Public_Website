@@ -25,11 +25,31 @@
 - [Cybersecurity](https://dropwinggroups.com/services/cybersecurity/): Security reviews and hardening for your websites, apps, cloud and team.
 - [Workflow Automation](https://dropwinggroups.com/services/workflow-automation/): Connect your apps and automate follow-ups, data entry and reports.
 - [AI Chatbots & Assistants](https://dropwinggroups.com/services/ai-chatbots-and-assistants/): WhatsApp and website assistants that answer customers and capture leads, day and night.
-- [AI & Data Solutions](https://dropwinggroups.com/services/ai-and-data-solutions/): Machine learning, analytics and dashboards that turn your data into decisions.
+- [Data Pipelines & Dashboards](https://dropwinggroups.com/services/ai-and-data-solutions/): Clean data pipelines and live dashboards that turn scattered data into decisions.
 - [SEO & GEO](https://dropwinggroups.com/services/seo-and-geo/): Rank on Google and get recommended in AI answers from ChatGPT, Gemini and Perplexity.
 - [Google & Meta Ads](https://dropwinggroups.com/services/google-and-meta-ads/): Paid campaigns on Google, Instagram and Facebook that bring measurable leads.
 - [Social Media Marketing](https://dropwinggroups.com/services/social-media-marketing/): A steady, on-brand presence on Instagram, LinkedIn and Facebook.
 - [Google Business Profile & Local SEO](https://dropwinggroups.com/services/google-business-profile/): Show up on Google Maps when people nearby search for what you sell.
+- [Packaging & Label Design](https://dropwinggroups.com/services/packaging-design/): Boxes, pouches, labels and bottle wraps that stand out on a shelf and print correctly.
+- [Pitch Decks & Presentations](https://dropwinggroups.com/services/pitch-decks/): Investor decks, sales decks and company profiles that read clearly and look premium.
+- [Motion Graphics & Video Editing](https://dropwinggroups.com/services/motion-and-video/): Reels, explainers, logo animations and edited videos that keep people watching.
+- [Illustration & Icon Sets](https://dropwinggroups.com/services/illustration-and-icons/): Custom illustrations, mascots and icon sets that make your brand feel your own.
+- [DevSecOps & CI/CD](https://dropwinggroups.com/services/devsecops/): Automated build, test and deploy pipelines with security checks built in.
+- [Cloud Migration & Cost Optimisation](https://dropwinggroups.com/services/cloud-migration/): Move to the cloud safely, then stop paying for what you don't use.
+- [Security Testing (VAPT)](https://dropwinggroups.com/services/security-testing/): Vulnerability assessment and penetration testing for websites, apps, APIs and cloud.
+- [APIs & System Integrations](https://dropwinggroups.com/services/api-integrations/): Connect your website, apps, payment gateways, CRM and ERP so data flows on its own.
+- [E-commerce Stores](https://dropwinggroups.com/services/ecommerce-development/): Online stores with payments, inventory and delivery, ready to sell from day one.
+- [Maintenance & Support Plans](https://dropwinggroups.com/services/maintenance-and-support/): Updates, backups, monitoring and fixes on a simple monthly plan.
+- [AI Agents](https://dropwinggroups.com/services/ai-agents/): AI that carries out multi-step work: research, drafting, updating systems, with you in control.
+- [RAG Knowledge Assistants](https://dropwinggroups.com/services/rag-assistants/): Assistants that answer from your own documents, with sources, not from guesswork.
+- [AI Integration for Existing Apps](https://dropwinggroups.com/services/ai-integration/): Add AI features to the software you already have: summaries, search, extraction, writing help.
+- [Custom Machine Learning Models](https://dropwinggroups.com/services/machine-learning/): Forecasting, prediction and classification models trained on your data.
+- [Computer Vision](https://dropwinggroups.com/services/computer-vision/): Software that sees: detection, counting, inspection and reading text from images and video.
+- [Content & Copywriting](https://dropwinggroups.com/services/content-and-copywriting/): Website copy, blogs and posts written to rank, persuade and sound like you.
+- [Email & WhatsApp Marketing](https://dropwinggroups.com/services/email-and-whatsapp-marketing/): Campaigns and automated messages that bring customers back, sent with their consent.
+- [Analytics & Conversion Tracking](https://dropwinggroups.com/services/analytics-and-tracking/): Know exactly which channel, page and ad brings your enquiries and sales.
+- [Reviews & Reputation](https://dropwinggroups.com/services/reviews-and-reputation/): More genuine reviews, thoughtful replies and a reputation that wins the click.
+- [Creator & Influencer Campaigns](https://dropwinggroups.com/services/creator-campaigns/): Campaigns with creators who actually reach your customers, planned and measured.
 
 ## Industries
 - Restaurants & food brands: Menu and brand design, an ordering website or app, Google Business Profile, and Instagram that fills tables.
