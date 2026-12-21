@@ -1,28 +1,48 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink: #0a0a0b;
-  --color-ink-2: #141417;
-  --color-ink-3: #1e1e23;
-  --color-paper: #fafaf7;
-  --color-paper-2: #f2f1ec;
+  --color-ink: #07070a;
+  --color-ink-2: #101014;
+  --color-ink-3: #1a1a20;
+  --color-paper: #f7f6f2;
+  --color-paper-2: #eeece6;
   --color-line: #e5e3dc;
   --color-line-dark: #2a2a30;
   --color-muted: #5f5f66;
   --color-muted-dark: #a1a1aa;
   --color-violet: #5b2bd6;
   --color-violet-2: #7c55ea;
-  --color-violet-3: #b8a4f7;
+  --color-violet-3: #c4b5fd;
   --color-violet-soft: #efe9ff;
 
-  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-serif: "Cormorant Garamond", ui-serif, Georgia, serif;
+  --font-sans: "Geist Variable", "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
   --font-display: "Cinzel", ui-serif, Georgia, serif;
 
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
   --animate-marquee: marquee 38s linear infinite;
   --animate-spin-slow: spin 40s linear infinite;
+  --animate-aurora: aurora 18s ease-in-out infinite alternate;
+  --animate-aurora-2: aurora2 22s ease-in-out infinite alternate;
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-shine: shine 6s linear infinite;
 
+  @keyframes aurora {
+    0% { transform: translate3d(-10%, -6%, 0) scale(1); }
+    100% { transform: translate3d(12%, 8%, 0) scale(1.25); }
+  }
+  @keyframes aurora2 {
+    0% { transform: translate3d(8%, 10%, 0) scale(1.1); }
+    100% { transform: translate3d(-12%, -8%, 0) scale(0.9); }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+  }
+  @keyframes shine {
+    from { background-position: 200% center; }
+    to { background-position: -200% center; }
+  }
   @keyframes marquee {
     from { transform: translateX(0); }
     to { transform: translateX(-50%); }
@@ -67,10 +87,27 @@
     @apply inline-flex items-center gap-2 text-[0.72rem] font-semibold uppercase tracking-[0.22em];
   }
   .h-display {
-    @apply font-sans font-semibold tracking-[-0.035em] leading-[0.98];
+    @apply font-sans font-medium tracking-[-0.045em] leading-[0.95];
   }
   .serif-accent {
-    @apply font-serif italic font-medium tracking-[-0.01em];
+    @apply font-serif italic font-normal tracking-[-0.015em];
+  }
+  .text-gradient {
+    background: linear-gradient(100deg, #ffffff 0%, #c4b5fd 35%, #8b5cf6 55%, #ffffff 80%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: var(--animate-shine);
+  }
+  .glass {
+    @apply border border-white/10 bg-white/[0.04] backdrop-blur-xl;
+  }
+  .ring-hairline {
+    box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.08), 0 30px 80px -40px rgb(0 0 0 / 0.6);
+  }
+  .card-light {
+    @apply rounded-[1.75rem] border border-ink/[0.07] bg-white shadow-[0_1px_0_rgba(255,255,255,0.8)_inset,0_24px_60px_-36px_rgba(7,7,10,0.25)];
   }
   .grid-lines {
     background-image:
@@ -100,8 +137,24 @@
     transition: background-size 0.4s var(--ease-out-expo);
   }
   .link-underline:hover { background-size: 100% 1px; }
-  .prose-legal h2 { @apply mt-10 mb-3 text-xl font-semibold tracking-tight; }
+  .prose-legal h2 { @apply mt-10 mb-3 text-xl font-medium tracking-[-0.03em]; }
   .prose-legal p, .prose-legal li { @apply text-muted leading-relaxed; }
   .prose-legal ul { @apply list-disc pl-5 space-y-1.5; }
   .prose-legal p + p { @apply mt-3; }
 }
+
+/* Intro (first visit per session). Pure CSS so it never blocks without JS. */
+.intro {
+  position: fixed; inset: 0; z-index: 100; display: grid; place-items: center;
+  background: #07070a; pointer-events: none;
+  animation: intro-out 0.9s cubic-bezier(0.76, 0, 0.24, 1) 1.15s forwards;
+}
+.intro img { width: 92px; opacity: 0; animation: intro-in 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards; }
+.intro span { display:block; margin-top: 18px; font-family: var(--font-display); letter-spacing: 0.4em; color: rgb(255 255 255 / 0.7); font-size: 12px; opacity: 0; animation: intro-in 0.8s ease 0.35s forwards; text-align:center; }
+html.seen .intro { display: none; }
+@keyframes intro-in { from { opacity: 0; transform: translateY(10px) scale(0.96); } to { opacity: 1; transform: none; } }
+@keyframes intro-out { to { transform: translateY(-100%); visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) { .intro { display: none; } }
+
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }

@@ -46,9 +46,9 @@ export default function CareersPage() {
         <SectionHeading eyebrow="Tracks" title={<>Pick your <span className="serif-accent text-violet">track.</span></>} />
         <div className="mt-12 grid gap-4 md:grid-cols-2">
           {tracks.map((t, i) => (
-            <Reveal key={t.title} delay={(i % 2) * 0.06} className="rounded-[1.5rem] border border-ink/10 bg-white p-8">
+            <Reveal key={t.title} delay={(i % 2) * 0.06} className="card-light rounded-[1.5rem] p-8">
               <p className="text-sm text-violet">{t.company}</p>
-              <h3 className="mt-3 text-2xl font-semibold tracking-tight">{t.title}</h3>
+              <h3 className="mt-3 text-2xl font-medium tracking-[-0.03em]">{t.title}</h3>
               <p className="mt-3 text-muted">{t.text}</p>
             </Reveal>
           ))}

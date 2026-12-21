@@ -51,7 +51,7 @@ export function ContactForm() {
     return (
       <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} className="rounded-[1.75rem] bg-ink p-10 text-white">
         <p className="eyebrow text-violet-3">Message received</p>
-        <h2 className="mt-4 text-3xl font-semibold tracking-tight">Thank you. We&apos;ll reply within one working day.</h2>
+        <h2 className="mt-4 text-3xl font-medium tracking-[-0.03em]">Thank you. We&apos;ll reply within one working day.</h2>
         <p className="mt-4 text-white/60">If it&apos;s urgent, message us on WhatsApp and mention your name.</p>
         <a href={waLink(summary)} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center gap-2 rounded-full bg-violet px-6 py-3.5 font-medium">
           <WhatsAppIcon className="h-5 w-5" /> WhatsApp {site.whatsappDisplay}
@@ -61,7 +61,7 @@ export function ContactForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="rounded-[1.75rem] border border-ink/10 bg-white p-6 sm:p-10" noValidate={false}>
+    <form onSubmit={onSubmit} className="card-light p-6 sm:p-10" noValidate={false}>
       <fieldset>
         <legend className="text-sm font-medium text-muted">What do you need? (pick any)</legend>
         <div className="mt-4 flex flex-wrap gap-2">

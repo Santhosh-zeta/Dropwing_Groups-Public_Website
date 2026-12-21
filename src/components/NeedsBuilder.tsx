@@ -13,7 +13,7 @@ export function NeedsBuilder() {
 
   return (
     <div className="grid gap-6 lg:grid-cols-[1.25fr_0.75fr]">
-      <div className="rounded-[1.75rem] border border-ink/10 bg-white p-6 sm:p-8">
+      <div className="card-light p-6 sm:p-8">
         <p className="text-sm font-medium text-muted">Tap everything you need</p>
         <div className="mt-5 flex flex-wrap gap-2.5">
           {needs.map((n) => {

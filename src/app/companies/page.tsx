@@ -20,7 +20,7 @@ export default function CompaniesPage() {
       <section className="container-x space-y-4 py-20 sm:py-28">
         {companies.map((c, i) => (
           <Reveal key={c.slug} delay={0.04 * i}>
-            <Link href={`/companies/${c.slug}/`} className="group grid overflow-hidden rounded-[1.75rem] border border-ink/10 bg-white transition-shadow duration-500 hover:shadow-[0_30px_80px_-40px_rgba(10,10,11,0.35)] md:grid-cols-[0.9fr_1.1fr]">
+            <Link href={`/companies/${c.slug}/`} className="group grid overflow-hidden card-light transition-shadow duration-500 hover:shadow-[0_30px_80px_-40px_rgba(10,10,11,0.35)] md:grid-cols-[0.9fr_1.1fr]">
               <div className="relative flex min-h-64 items-center justify-center overflow-hidden bg-ink p-10">
                 <div aria-hidden className="grid-lines absolute inset-0" />
                 <div aria-hidden className="absolute h-64 w-64 rounded-full opacity-40 blur-[80px] transition-transform duration-700 group-hover:scale-125" style={{ background: c.accent }} />
@@ -28,7 +28,7 @@ export default function CompaniesPage() {
               </div>
               <div className="flex flex-col p-8 sm:p-12">
                 <p className="eyebrow" style={{ color: c.accent }}>0{i + 1} · {c.discipline}</p>
-                <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">{c.name}</h2>
+                <h2 className="mt-4 text-3xl font-medium tracking-[-0.03em] sm:text-4xl">{c.name}</h2>
                 <p className="mt-4 text-lg leading-relaxed text-muted">{c.pitch}</p>
                 <p className="mt-6 text-sm text-ink/60">{servicesFor(c.slug).map((s) => s.name).join(" · ")}</p>
                 <span className="mt-8 inline-flex items-center gap-2 font-medium">

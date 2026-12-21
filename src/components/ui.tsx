@@ -39,12 +39,12 @@ type BtnProps = {
 
 export function Button({ href, children, variant = "primary", className, external }: BtnProps) {
   const base =
-    "group relative inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-[0.95rem] font-medium transition-all duration-300 will-change-transform active:scale-[0.98]";
+    "group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full px-7 py-4 text-[0.95rem] font-medium transition-all duration-300 will-change-transform active:scale-[0.98]";
   const styles = {
-    primary: "bg-violet text-white shadow-[0_10px_30px_-10px_rgba(91,43,214,0.8)] hover:bg-violet-2 hover:shadow-[0_16px_40px_-12px_rgba(91,43,214,0.9)]",
+    primary: "bg-gradient-to-b from-[#7c55ea] to-violet text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.3),0_14px_40px_-12px_rgba(91,43,214,0.9)] hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.35),0_20px_50px_-12px_rgba(124,85,234,1)]",
     light: "bg-white text-ink hover:bg-paper-2",
     dark: "bg-ink text-white hover:bg-ink-3",
-    ghost: "border border-white/20 text-white hover:border-white/50 hover:bg-white/5",
+    ghost: "border border-white/15 bg-white/[0.04] text-white backdrop-blur hover:border-white/40 hover:bg-white/10",
     "ghost-dark": "border border-ink/15 text-ink hover:border-ink/40 hover:bg-ink/[0.03]",
   }[variant];
   const inner = (
@@ -89,7 +89,7 @@ export function SectionHeading({
           {eyebrow}
         </p>
       )}
-      <h2 className={cn("h-display text-[2.3rem] sm:text-5xl md:text-[3.4rem]", dark ? "text-white" : "text-ink")}>{title}</h2>
+      <h2 className={cn("h-display text-[2.6rem] sm:text-6xl md:text-[4.2rem]", dark ? "text-white" : "text-ink")}>{title}</h2>
       {lead && <p className={cn("mt-6 text-lg leading-relaxed", dark ? "text-muted-dark" : "text-muted", align === "center" && "mx-auto max-w-2xl")}>{lead}</p>}
     </div>
   );

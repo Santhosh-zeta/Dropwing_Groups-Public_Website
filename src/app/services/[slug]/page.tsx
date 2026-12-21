@@ -88,7 +88,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           <p className="eyebrow text-muted">Related services</p>
           <div className="mt-5 grid gap-3 sm:grid-cols-3">
             {related.map((r) => (
-              <Link key={r.slug} href={`/services/${r.slug}/`} className="group rounded-2xl border border-ink/10 bg-white p-6 transition-colors hover:border-ink/30">
+              <Link key={r.slug} href={`/services/${r.slug}/`} className="group rounded-2xl border border-ink/[0.07] bg-white shadow-[0_12px_30px_-22px_rgba(7,7,10,0.3)] p-6 transition-colors hover:border-ink/30">
                 <span className="flex items-center justify-between font-semibold">{r.name}<ArrowRight className="transition-transform group-hover:translate-x-1" /></span>
                 <span className="mt-2 block text-sm text-muted">{r.summary}</span>
               </Link>

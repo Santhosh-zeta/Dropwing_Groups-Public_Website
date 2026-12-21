@@ -31,7 +31,7 @@ export function CompanySwitcher() {
               <span className="flex items-center gap-5">
                 <span className={cn("font-mono text-xs", active ? "text-white/50" : "text-ink/40")}>0{idx + 1}</span>
                 <span>
-                  <span className="block text-xl font-semibold tracking-tight sm:text-2xl">{co.name}</span>
+                  <span className="block text-xl font-medium tracking-[-0.03em] sm:text-2xl">{co.name}</span>
                   <span className={cn("mt-1 block text-sm", active ? "text-white/60" : "text-muted")}>{co.discipline}</span>
                 </span>
               </span>

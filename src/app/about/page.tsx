@@ -41,7 +41,7 @@ export default function AboutPage() {
           </p>
         </Reveal>
         <Reveal delay={0.1}>
-          <dl className="divide-y divide-ink/10 rounded-[1.75rem] border border-ink/10 bg-white">
+          <dl className="divide-y divide-ink/10 card-light">
             {facts.map((f) => (
               <div key={f.k} className="flex items-baseline justify-between gap-6 px-7 py-5">
                 <dt className="text-sm text-muted">{f.k}</dt>
@@ -65,7 +65,7 @@ export default function AboutPage() {
                     <span className="grid h-16 w-16 place-items-center rounded-full text-xl font-semibold" style={{ background: co?.accent ?? "#5b2bd6" }}>
                       {p.name.split(" ").map((x) => x[0]).slice(0, 2).join("")}
                     </span>
-                    <span className="mt-8 text-xl font-semibold tracking-tight">{p.name}</span>
+                    <span className="mt-8 text-xl font-medium tracking-[-0.03em]">{p.name}</span>
                     <span className="mt-1 text-white/60">{p.role}, {p.org}</span>
                     <span className="mt-auto inline-flex items-center gap-1.5 pt-6 text-sm text-white/50 group-hover:text-white">LinkedIn <ArrowUpRight className="h-3.5 w-3.5" /></span>
                   </a>
@@ -80,8 +80,8 @@ export default function AboutPage() {
         <SectionHeading eyebrow="What we stand for" title={<>Values we <span className="serif-accent text-violet">work by.</span></>} />
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {principles.map((p) => (
-            <div key={p.title} className="rounded-[1.5rem] border border-ink/10 bg-white p-7">
-              <h3 className="text-xl font-semibold tracking-tight">{p.title}</h3>
+            <div key={p.title} className="card-light rounded-[1.5rem] p-7">
+              <h3 className="text-xl font-medium tracking-[-0.03em]">{p.title}</h3>
               <p className="mt-2 text-muted">{p.text}</p>
             </div>
           ))}

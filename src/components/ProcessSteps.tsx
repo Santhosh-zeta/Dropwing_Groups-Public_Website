@@ -22,7 +22,7 @@ export function ProcessSteps() {
         >
           <span aria-hidden className="absolute -left-[7px] top-2 h-3.5 w-3.5 rounded-full border-2 border-violet-3 bg-ink" />
           <span className="font-mono text-sm text-violet-3">{p.n}</span>
-          <h3 className="mt-2 text-3xl font-semibold tracking-tight text-white sm:text-4xl">{p.title}</h3>
+          <h3 className="mt-2 text-4xl font-medium tracking-[-0.04em] text-white sm:text-5xl">{p.title}</h3>
           <p className="mt-3 max-w-lg text-lg leading-relaxed text-white/60">{p.text}</p>
         </motion.li>
       ))}

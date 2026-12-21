@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
-import "@fontsource-variable/inter";
-import "@fontsource/cormorant-garamond/500.css";
-import "@fontsource/cormorant-garamond/500-italic.css";
+import "@fontsource-variable/geist";
+import "@fontsource/instrument-serif/400.css";
+import "@fontsource/instrument-serif/400-italic.css";
 import "@fontsource/cinzel/600.css";
 import "./globals.css";
 import { site, waLink } from "@/content/site";
@@ -11,6 +11,7 @@ import { MotionProvider } from "@/components/motion";
 import { JsonLd } from "@/components/JsonLd";
 import { organizationLd } from "@/lib/seo";
 import { WhatsAppIcon } from "@/components/ui";
+import { SmoothScroll } from "@/components/SmoothScroll";
 
 // Set NEXT_PUBLIC_PREVIEW=1 when building for preview.dropwinggroups.com so it never competes with the live site in search.
 const isPreview = process.env.NEXT_PUBLIC_PREVIEW === "1";
@@ -41,8 +42,19 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-IN">
+    <html lang="en-IN" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: `try{if(sessionStorage.getItem('dw-seen'))document.documentElement.classList.add('seen');else sessionStorage.setItem('dw-seen','1')}catch(e){}` }} />
+      </head>
       <body>
+        <div className="intro" aria-hidden>
+          <div>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/brand/emblem-white.webp" alt="" />
+            <span>DROPWING GROUPS</span>
+          </div>
+        </div>
+        <SmoothScroll />
         <MotionProvider>
           <Header />
           <main id="main">{children}</main>

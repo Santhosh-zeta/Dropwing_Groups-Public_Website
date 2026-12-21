@@ -1,34 +1,50 @@
+"use client";
+import Link from "next/link";
+import { motion, useScroll, useTransform } from "framer-motion";
+import { useRef } from "react";
 import { site, waLink } from "@/content/site";
-import { Button, ArrowRight, WhatsAppIcon } from "./ui";
-import { Magnetic, Reveal } from "./motion";
+import { WhatsAppIcon, ArrowRight } from "./ui";
+import { Magnetic } from "./motion";
+import { Aurora } from "./Wings";
 
-export function CtaBand({ title = "Tell us what you need.", accent = "We'll take it from there." }: { title?: string; accent?: string }) {
+export function CtaBand({ title = "Let's build", accent = "something great." }: { title?: string; accent?: string }) {
+  const ref = useRef<HTMLElement>(null);
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end end"] });
+  const scale = useTransform(scrollYProgress, [0, 1], [0.92, 1]);
+  const radius = useTransform(scrollYProgress, [0, 1], ["64px", "32px"]);
   return (
-    <section className="px-3 pb-3 sm:px-4 sm:pb-4">
-      <div className="noise relative overflow-hidden rounded-[2rem] bg-violet px-6 py-20 text-white sm:px-12 sm:py-28">
-        <div aria-hidden className="grid-lines absolute inset-0 opacity-60" />
-        <div aria-hidden className="absolute -right-20 -top-20 h-96 w-96 rounded-full bg-white/20 blur-[100px]" />
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/brand/emblem-white.webp" alt="" aria-hidden className="pointer-events-none absolute -bottom-16 -right-10 h-[22rem] w-auto opacity-[0.08] sm:h-[30rem]" />
-        <Reveal className="relative max-w-3xl">
-          <h2 className="h-display text-[2.6rem] sm:text-6xl md:text-7xl">
-            {title} <span className="serif-accent text-white/80">{accent}</span>
+    <section ref={ref} className="px-3 pb-3 sm:px-4 sm:pb-4">
+      <motion.div style={{ scale, borderRadius: radius }} className="noise relative overflow-hidden bg-ink px-6 py-24 text-white sm:px-12 sm:py-36">
+        <Aurora />
+        <div aria-hidden className="grid-lines absolute inset-0 opacity-50 [mask-image:radial-gradient(ellipse_at_center,black,transparent_70%)]" />
+        <div className="relative flex flex-col items-center text-center">
+          <p className="eyebrow text-violet-3">Start a project</p>
+          <h2 className="h-display mt-6 text-[3rem] sm:text-7xl lg:text-[7.5rem]">
+            {title}
+            <span className="serif-accent text-gradient block pr-[0.06em] leading-[1.02]">{accent}</span>
           </h2>
-          <p className="mt-6 max-w-xl text-lg text-white/80">
-            A short call or a WhatsApp message is all it takes. You get a written plan and a fixed quote, with no obligation.
-          </p>
-          <div className="mt-10 flex flex-wrap gap-3">
-            <Magnetic>
-              <Button href="/contact/" variant="light">
-                Start a project <ArrowRight className="transition-transform group-hover:translate-x-1" />
-              </Button>
+          <p className="mt-7 max-w-lg text-lg text-white/65">A short call or a WhatsApp message is all it takes. You get a written plan and a fixed quote, with no obligation.</p>
+          <div className="mt-12 flex flex-col items-center gap-6 sm:flex-row">
+            <Magnetic strength={0.4}>
+              <Link href="/contact/" className="group relative grid h-40 w-40 place-items-center rounded-full bg-white text-ink transition-colors duration-500 hover:bg-violet hover:text-white sm:h-44 sm:w-44">
+                <svg viewBox="0 0 100 100" className="absolute inset-0 h-full w-full animate-spin-slow" aria-hidden>
+                  <defs>
+                    <path id="circ" d="M50 50 m-38 0 a38 38 0 1 1 76 0 a38 38 0 1 1 -76 0" />
+                  </defs>
+                  <text className="fill-current text-[7.5px] uppercase tracking-[0.32em]">
+                    <textPath href="#circ">Start a project · Start a project · </textPath>
+                  </text>
+                </svg>
+                <ArrowRight className="h-7 w-7 transition-transform duration-500 group-hover:-rotate-45" />
+                <span className="sr-only">Start a project</span>
+              </Link>
             </Magnetic>
-            <Button href={waLink()} external variant="ghost">
+            <a href={waLink()} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3.5 text-white/85 transition-colors hover:border-white/50 hover:text-white">
               <WhatsAppIcon className="h-5 w-5" /> {site.whatsappDisplay}
-            </Button>
+            </a>
           </div>
-        </Reveal>
-      </div>
+        </div>
+      </motion.div>
     </section>
   );
 }

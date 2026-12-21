@@ -21,7 +21,7 @@ export default function ServicesPage() {
           <div key={c.slug} className="grid gap-8 border-t border-ink/10 py-14 first:border-t-0 first:pt-0 lg:grid-cols-[0.8fr_1.2fr]">
             <Reveal>
               <p className="eyebrow" style={{ color: c.accent }}>{c.discipline}</p>
-              <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">{c.name}</h2>
+              <h2 className="mt-4 text-3xl font-medium tracking-[-0.03em] sm:text-4xl">{c.name}</h2>
               <p className="mt-3 max-w-sm text-muted">{c.oneLiner}</p>
               <Link href={`/companies/${c.slug}/`} className="link-underline mt-5 inline-block text-sm font-medium">About {c.short}</Link>
             </Reveal>
@@ -30,7 +30,7 @@ export default function ServicesPage() {
                 <Reveal as="li" key={s.slug} delay={i * 0.04}>
                   <Link href={`/services/${s.slug}/`} className="group flex items-start justify-between gap-6 py-6">
                     <span>
-                      <span className="flex items-center gap-3 text-xl font-semibold tracking-tight transition-colors group-hover:text-violet sm:text-2xl">{s.name}</span>
+                      <span className="flex items-center gap-3 text-xl font-medium tracking-[-0.03em] transition-colors group-hover:text-violet sm:text-2xl">{s.name}</span>
                       <span className="mt-1.5 block text-muted">{s.summary}</span>
                     </span>
                     <span className="relative mt-1 grid h-10 w-10 shrink-0 place-items-center overflow-hidden rounded-full border border-ink/15 transition-all duration-300 group-hover:border-transparent group-hover:text-white" style={{ ["--c" as string]: c.accent }}>

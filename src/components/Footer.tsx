@@ -6,7 +6,8 @@ import { ArrowUpRight } from "./ui";
 export function Footer() {
   const year = new Date().getFullYear();
   return (
-    <footer className="relative overflow-hidden bg-ink text-white">
+    <footer className="noise relative overflow-hidden bg-ink text-white">
+      <div aria-hidden className="absolute bottom-[-30%] left-1/2 h-[40rem] w-[60rem] -translate-x-1/2 rounded-full bg-violet opacity-25 blur-[160px]" />
       <div className="container-x relative pt-20 pb-10">
         <div className="grid gap-12 lg:grid-cols-[1.3fr_1fr_1fr_1fr]">
           <div>
@@ -35,7 +36,7 @@ export function Footer() {
           />
         </div>
 
-        <div aria-hidden className="pointer-events-none mt-20 select-none font-display text-[15.5vw] font-semibold leading-none tracking-[0.04em] text-white/[0.04] lg:text-[11.5rem]">
+        <div aria-hidden className="pointer-events-none mt-24 select-none bg-gradient-to-b from-white/25 to-white/0 bg-clip-text text-center font-display text-[15vw] font-semibold leading-[0.85] tracking-[0.02em] text-transparent lg:text-[12.5rem]">
           DROPWING
         </div>
 

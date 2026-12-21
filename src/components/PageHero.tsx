@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { RiseText } from "./motion";
 import { JsonLd } from "./JsonLd";
+import { Wings } from "./Wings";
 import { site } from "@/content/site";
 
 export function PageHero({
@@ -23,31 +24,32 @@ export function PageHero({
 }) {
   const all = [{ href: "/", label: "Home" }, ...crumbs];
   return (
-    <section className="noise relative overflow-hidden bg-ink pb-20 pt-36 text-white sm:pb-24 sm:pt-44">
-      <div aria-hidden className="grid-lines absolute inset-0 [mask-image:radial-gradient(ellipse_at_top,black_30%,transparent_75%)]" />
-      <div aria-hidden className="absolute -top-40 right-[-10%] h-[520px] w-[520px] rounded-full opacity-40 blur-[120px]" style={{ background: glow }} />
+    <section className="noise relative overflow-hidden rounded-b-[2rem] bg-ink pb-20 pt-36 text-white sm:rounded-b-[3rem] sm:pb-28 sm:pt-48">
+      <div aria-hidden className="grid-lines absolute inset-0 [mask-image:radial-gradient(ellipse_at_top_right,black_20%,transparent_70%)]" />
+      <div aria-hidden className="absolute -right-40 -top-40 h-[640px] w-[640px] animate-aurora rounded-full opacity-50 blur-[130px]" style={{ background: glow }} />
+      <Wings className="pointer-events-none absolute -right-[30%] top-6 w-[110%] opacity-40 sm:-right-[12%] sm:w-[70%] lg:-right-[6%] lg:w-[58%]" delay={0.1} />
       <div className="container-x relative">
-        <nav aria-label="Breadcrumb" className="mb-10">
-          <ol className="flex flex-wrap items-center gap-2 text-sm text-white/50">
+        <nav aria-label="Breadcrumb" className="mb-12">
+          <ol className="flex flex-wrap items-center gap-2 text-sm text-white/45">
             {all.map((c, i) => (
               <li key={c.href} className="flex items-center gap-2">
-                {i > 0 && <span aria-hidden>/</span>}
-                {i === all.length - 1 ? <span className="text-white/80" aria-current="page">{c.label}</span> : <Link href={c.href} className="hover:text-white">{c.label}</Link>}
+                {i > 0 && <span aria-hidden className="h-1 w-1 rounded-full bg-white/30" />}
+                {i === all.length - 1 ? <span className="text-white/80" aria-current="page">{c.label}</span> : <Link href={c.href} className="transition-colors hover:text-white">{c.label}</Link>}
               </li>
             ))}
           </ol>
         </nav>
-        <p className="eyebrow mb-6 text-violet-3"><span className="h-px w-6 bg-violet-3" />{eyebrow}</p>
-        <h1 className="h-display max-w-5xl text-[2.7rem] sm:text-6xl md:text-7xl">
+        <p className="eyebrow mb-7 text-violet-3"><span className="h-px w-6 bg-violet-3" />{eyebrow}</p>
+        <h1 className="h-display max-w-5xl text-[2.9rem] sm:text-7xl lg:text-[6.2rem]">
           <RiseText text={title} />
           {accent && (
             <>
               {" "}
-              <RiseText text={accent} className="serif-accent text-violet-3" delay={0.25} />
+              <RiseText text={accent} className="serif-accent text-gradient pr-[0.06em]" delay={0.2} />
             </>
           )}
         </h1>
-        {lead && <div className="mt-8 max-w-2xl text-lg leading-relaxed text-white/70 sm:text-xl">{lead}</div>}
+        {lead && <div className="mt-9 max-w-2xl text-lg leading-relaxed text-white/65 sm:text-xl">{lead}</div>}
         {children}
       </div>
       <JsonLd
